@@ -587,9 +587,9 @@
         "id": "fc1",
         "name": "Fancode ",
         "Bearer": null,
-        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-        "k1": "82dfca238e8c4b430a3269db71965db9",
-        "k2": "a00b28caf4ac628e77a553d440c0ddca"
+        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+        "k1": "0e47c9f3fc42508890477a3c08bdbefa",
+        "k2": "f2886951de89b084ef21e4281ec20ab6"
     },
     {
         "id": "indvszimEN",
@@ -795,8 +795,8 @@
         "id": "unite1",
         "name": "Unite8 Sports 1",
         "Bearer": null,
-        "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
-        "k1": "5152dd5304644971b67a86a1c8534515",
-        "k2": "8c5ea12b47f007566c9057195af6d1fb"
+        "url": "https://stream-sprout-proxy.lovable.app/api/proxy?u=https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
+        "k1": "371df2f8c5b84fdb83c2ef1460037740",
+        "k2": "a12aba4fd8b8a07d4cf4612a70950aca"
     }
 ]
