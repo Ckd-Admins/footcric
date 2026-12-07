@@ -2,9 +2,9 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "12:33:01 AM 07-12-2026",
+  "last_update_time": "06:33:11 AM 07-12-2026",
   "total_matches": 191,
-  "live_match": 28,
+  "live_match": 27,
   "matches": [
     {
       "status": "LIVE",
@@ -981,322 +981,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Charlotte FC Vs FC Cincinnati",
-      "eventInfo": {
-        "teamA": "Charlotte FC",
-        "teamB": "FC Cincinnati",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/404108/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/215167/image",
-        "eventName": "MLS",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-        "startTime": "06/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8",
-          "stream_id": "S_A15AC998CD"
-        }
-      ],
-      "match_id": "M_971EB04ECB"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Atlanta Falcons Vs Detroit Lions",
-      "eventInfo": {
-        "teamA": "Atlanta Falcons",
-        "teamB": "Detroit Lions",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4393/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4419/image",
-        "eventName": "NFL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "07/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net",
-          "stream_id": "S_429A47AECF"
-        },
-        {
-          "channel_name": "XTREME FHD",
-          "stream_url": "",
-          "stream_id": "S_B2C149AA6E"
-        },
-        {
-          "channel_name": "XTREME SD",
-          "stream_url": "",
-          "stream_id": "S_C92CB35197"
-        }
-      ],
-      "match_id": "M_646AE6128B"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "New Orleans Saints Vs Green Bay Packers",
-      "eventInfo": {
-        "teamA": "New Orleans Saints",
-        "teamB": "Green Bay Packers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4425/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4420/image",
-        "eventName": "NFL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "07/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net",
-          "stream_id": "S_40B7EF899A"
-        },
-        {
-          "channel_name": "XTREME FHD",
-          "stream_url": "",
-          "stream_id": "S_04B8EE86DC"
-        },
-        {
-          "channel_name": "XTREME SD",
-          "stream_url": "",
-          "stream_id": "S_198CA88AAA"
-        }
-      ],
-      "match_id": "M_38B5E68214"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Cleveland Browns Vs Cincinnati Bengals",
-      "eventInfo": {
-        "teamA": "Cleveland Browns",
-        "teamB": "Cincinnati Bengals",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4417/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4416/image",
-        "eventName": "NFL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "07/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net",
-          "stream_id": "S_6991479BCA"
-        },
-        {
-          "channel_name": "XTREME FHD",
-          "stream_url": "",
-          "stream_id": "S_297B7BE9E7"
-        },
-        {
-          "channel_name": "XTREME SD",
-          "stream_url": "",
-          "stream_id": "S_3EED00C3B6"
-        }
-      ],
-      "match_id": "M_E43BCE7D53"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Chicago Bears Vs Jacksonville Jaguars",
-      "eventInfo": {
-        "teamA": "Chicago Bears",
-        "teamB": "Jacksonville Jaguars",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4391/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4386/image",
-        "eventName": "NFL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "07/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net",
-          "stream_id": "S_13468030B1"
-        },
-        {
-          "channel_name": "XTREME FHD",
-          "stream_url": "",
-          "stream_id": "S_60D384AD2A"
-        },
-        {
-          "channel_name": "XTREME SD",
-          "stream_url": "",
-          "stream_id": "S_E2A8DDC815"
-        }
-      ],
-      "match_id": "M_8F3FB472BE"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "New York Giants Vs San Francisco 49ers",
-      "eventInfo": {
-        "teamA": "New York Giants",
-        "teamB": "San Francisco 49ers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4426/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4389/image",
-        "eventName": "NFL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "07/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net",
-          "stream_id": "S_99C35355FF"
-        },
-        {
-          "channel_name": "XTREME FHD",
-          "stream_url": "",
-          "stream_id": "S_B5410DBEE7"
-        },
-        {
-          "channel_name": "XTREME SD",
-          "stream_url": "",
-          "stream_id": "S_E4134B9E5F"
-        }
-      ],
-      "match_id": "M_A3F6A97007"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Tampa Bay Buccaneers Vs Los Angeles Chargers",
-      "eventInfo": {
-        "teamA": "Tampa Bay Buccaneers",
-        "teamB": "Los Angeles Chargers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4388/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4429/image",
-        "eventName": "NFL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "07/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net",
-          "stream_id": "S_E98623272A"
-        },
-        {
-          "channel_name": "XTREME FHD",
-          "stream_url": "",
-          "stream_id": "S_4D32E99FA3"
-        },
-        {
-          "channel_name": "XTREME SD",
-          "stream_url": "",
-          "stream_id": "S_CFE99D230F"
-        }
-      ],
-      "match_id": "M_F870240749"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Tennessee Titans Vs Washington Commanders",
-      "eventInfo": {
-        "teamA": "Tennessee Titans",
-        "teamB": "Washington Commanders",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4431/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4432/image",
-        "eventName": "NFL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "07/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net",
-          "stream_id": "S_0287634893"
-        },
-        {
-          "channel_name": "XTREME FHD",
-          "stream_url": "",
-          "stream_id": "S_0DD5F09DEA"
-        },
-        {
-          "channel_name": "XTREME SD",
-          "stream_url": "",
-          "stream_id": "S_B103E3333B"
-        }
-      ],
-      "match_id": "M_19A7D6E100"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Once Caldas Vs Independiente Santa Fe",
-      "eventInfo": {
-        "teamA": "Once Caldas",
-        "teamB": "Independiente Santa Fe",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6118/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6116/image",
-        "eventName": "Primera A",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11539/image/dark",
-        "startTime": "07/12/2026 02:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "",
-          "stream_id": "S_DE9F360202"
-        },
-        {
-          "channel_name": "WIN SPORTS+2",
-          "stream_url": "",
-          "stream_id": "S_78A51558BC"
-        },
-        {
-          "channel_name": "WIN SPORTS+",
-          "stream_url": "",
-          "stream_id": "S_74DE66D90B"
-        }
-      ],
-      "match_id": "M_9C98C1A930"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "FC Dallas Vs St.Louis City",
-      "eventInfo": {
-        "teamA": "FC Dallas",
-        "teamB": "St.Louis City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2512/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/407803/image",
-        "eventName": "MLS",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-        "startTime": "07/12/2026 02:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "FOX1 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd",
-          "kid": "5466ebd70704bdeb657f0abf3c5ca4ef",
-          "key": "bdd79b72d8e48ed483aa623cc38a8a16",
-          "stream_id": "S_0A199D2B24"
-        },
-        {
-          "channel_name": "FOX DEPORTES FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-          "kid": "d1a163914db8ffad2c3e94f979896a0d",
-          "key": "9728800a3959aafdd5b0bcfbf3768811",
-          "stream_id": "S_EC26BA336B"
-        }
-      ],
-      "match_id": "M_40AE4A0485"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "American football",
       "event_name": "Arizona Cardinals Vs Philadelphia Eagles",
       "eventInfo": {
@@ -1329,7 +1013,7 @@
       "match_id": "M_A143EC1F2C"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Denver Broncos Vs Miami Dolphins",
       "eventInfo": {
@@ -1362,7 +1046,7 @@
       "match_id": "M_4F673CADFA"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Minnesota Vikings Vs Carolina Panthers",
       "eventInfo": {
@@ -1395,7 +1079,7 @@
       "match_id": "M_E562AEA2A3"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "New England Patriots Vs Buffalo Bills",
       "eventInfo": {
@@ -1428,7 +1112,7 @@
       "match_id": "M_9B040D1BE4"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Independiente Medellín Vs Atlético Nacional",
       "eventInfo": {
@@ -1460,7 +1144,7 @@
       "match_id": "M_2EB7F85AFD"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Vancouver Whitecaps Vs San Jose Earthquakes",
       "eventInfo": {
@@ -1482,7 +1166,7 @@
       "match_id": "M_BCC49EAE1B"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Pittsburgh Steelers Vs Houston Texans",
       "eventInfo": {
@@ -6453,6 +6137,322 @@
         }
       ],
       "match_id": "M_18A8AD24EA"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Charlotte FC Vs FC Cincinnati",
+      "eventInfo": {
+        "teamA": "Charlotte FC",
+        "teamB": "FC Cincinnati",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/404108/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/215167/image",
+        "eventName": "MLS",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
+        "startTime": "06/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8",
+          "stream_id": "S_A15AC998CD"
+        }
+      ],
+      "match_id": "M_971EB04ECB"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "Atlanta Falcons Vs Detroit Lions",
+      "eventInfo": {
+        "teamA": "Atlanta Falcons",
+        "teamB": "Detroit Lions",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4393/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4419/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "07/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net",
+          "stream_id": "S_429A47AECF"
+        },
+        {
+          "channel_name": "XTREME FHD",
+          "stream_url": "",
+          "stream_id": "S_B2C149AA6E"
+        },
+        {
+          "channel_name": "XTREME SD",
+          "stream_url": "",
+          "stream_id": "S_C92CB35197"
+        }
+      ],
+      "match_id": "M_646AE6128B"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "New Orleans Saints Vs Green Bay Packers",
+      "eventInfo": {
+        "teamA": "New Orleans Saints",
+        "teamB": "Green Bay Packers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4425/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4420/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "07/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net",
+          "stream_id": "S_40B7EF899A"
+        },
+        {
+          "channel_name": "XTREME FHD",
+          "stream_url": "",
+          "stream_id": "S_04B8EE86DC"
+        },
+        {
+          "channel_name": "XTREME SD",
+          "stream_url": "",
+          "stream_id": "S_198CA88AAA"
+        }
+      ],
+      "match_id": "M_38B5E68214"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "Cleveland Browns Vs Cincinnati Bengals",
+      "eventInfo": {
+        "teamA": "Cleveland Browns",
+        "teamB": "Cincinnati Bengals",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4417/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4416/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "07/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net",
+          "stream_id": "S_6991479BCA"
+        },
+        {
+          "channel_name": "XTREME FHD",
+          "stream_url": "",
+          "stream_id": "S_297B7BE9E7"
+        },
+        {
+          "channel_name": "XTREME SD",
+          "stream_url": "",
+          "stream_id": "S_3EED00C3B6"
+        }
+      ],
+      "match_id": "M_E43BCE7D53"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "Chicago Bears Vs Jacksonville Jaguars",
+      "eventInfo": {
+        "teamA": "Chicago Bears",
+        "teamB": "Jacksonville Jaguars",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4391/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4386/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "07/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net",
+          "stream_id": "S_13468030B1"
+        },
+        {
+          "channel_name": "XTREME FHD",
+          "stream_url": "",
+          "stream_id": "S_60D384AD2A"
+        },
+        {
+          "channel_name": "XTREME SD",
+          "stream_url": "",
+          "stream_id": "S_E2A8DDC815"
+        }
+      ],
+      "match_id": "M_8F3FB472BE"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "New York Giants Vs San Francisco 49ers",
+      "eventInfo": {
+        "teamA": "New York Giants",
+        "teamB": "San Francisco 49ers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4426/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4389/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "07/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net",
+          "stream_id": "S_99C35355FF"
+        },
+        {
+          "channel_name": "XTREME FHD",
+          "stream_url": "",
+          "stream_id": "S_B5410DBEE7"
+        },
+        {
+          "channel_name": "XTREME SD",
+          "stream_url": "",
+          "stream_id": "S_E4134B9E5F"
+        }
+      ],
+      "match_id": "M_A3F6A97007"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "Tampa Bay Buccaneers Vs Los Angeles Chargers",
+      "eventInfo": {
+        "teamA": "Tampa Bay Buccaneers",
+        "teamB": "Los Angeles Chargers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4388/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4429/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "07/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net",
+          "stream_id": "S_E98623272A"
+        },
+        {
+          "channel_name": "XTREME FHD",
+          "stream_url": "",
+          "stream_id": "S_4D32E99FA3"
+        },
+        {
+          "channel_name": "XTREME SD",
+          "stream_url": "",
+          "stream_id": "S_CFE99D230F"
+        }
+      ],
+      "match_id": "M_F870240749"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "Tennessee Titans Vs Washington Commanders",
+      "eventInfo": {
+        "teamA": "Tennessee Titans",
+        "teamB": "Washington Commanders",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4431/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4432/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "07/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net",
+          "stream_id": "S_0287634893"
+        },
+        {
+          "channel_name": "XTREME FHD",
+          "stream_url": "",
+          "stream_id": "S_0DD5F09DEA"
+        },
+        {
+          "channel_name": "XTREME SD",
+          "stream_url": "",
+          "stream_id": "S_B103E3333B"
+        }
+      ],
+      "match_id": "M_19A7D6E100"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Once Caldas Vs Independiente Santa Fe",
+      "eventInfo": {
+        "teamA": "Once Caldas",
+        "teamB": "Independiente Santa Fe",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6118/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6116/image",
+        "eventName": "Primera A",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11539/image/dark",
+        "startTime": "07/12/2026 02:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "",
+          "stream_id": "S_DE9F360202"
+        },
+        {
+          "channel_name": "WIN SPORTS+2",
+          "stream_url": "",
+          "stream_id": "S_78A51558BC"
+        },
+        {
+          "channel_name": "WIN SPORTS+",
+          "stream_url": "",
+          "stream_id": "S_74DE66D90B"
+        }
+      ],
+      "match_id": "M_9C98C1A930"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "FC Dallas Vs St.Louis City",
+      "eventInfo": {
+        "teamA": "FC Dallas",
+        "teamB": "St.Louis City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2512/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/407803/image",
+        "eventName": "MLS",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
+        "startTime": "07/12/2026 02:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "FOX1 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd",
+          "kid": "5466ebd70704bdeb657f0abf3c5ca4ef",
+          "key": "bdd79b72d8e48ed483aa623cc38a8a16",
+          "stream_id": "S_0A199D2B24"
+        },
+        {
+          "channel_name": "FOX DEPORTES FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+          "kid": "d1a163914db8ffad2c3e94f979896a0d",
+          "key": "9728800a3959aafdd5b0bcfbf3768811",
+          "stream_id": "S_EC26BA336B"
+        }
+      ],
+      "match_id": "M_40AE4A0485"
     }
   ]
 }
