@@ -798,5 +798,21 @@
         "url": "https://stream-sprout-proxy.lovable.app/api/proxy?u=https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
         "k1": "371df2f8c5b84fdb83c2ef1460037740",
         "k2": "a12aba4fd8b8a07d4cf4612a70950aca"
+    },
+    {
+        "id": "pmnt1",
+        "name": "Paramount ",
+        "Bearer": null,
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ithc3fpv3d/out/v1/e743da44eb8c4a2f9748a86f1a2e36d5/cenc.mpd",
+        "k1": "50940476b5f7f79abd26136265bcbe77",
+        "k2": "e211fb6c1ed269e8740b4ea93b8d2cbb"
+    },
+    {
+        "id": "sliv1",
+        "name": "SonyLIV",
+        "Bearer": null,
+        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/foxr32lgj5/out/v1/a6570d7c4151498d8f10e59b32f43044/cenc.mpd",
+        "k1": "ca3a121090d4b004d2494c9ad87ea4e3",
+        "k2": "eb4741a956587355b82e16d0868a7ce3"
     }
 ]
