@@ -2,205 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "11:01:25 AM 11-12-2026",
+  "last_update_time": "04:31:16 AM 12-12-2026",
   "total_matches": 105,
-  "live_match": 11,
+  "live_match": 4,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Los Angeles Clippers Vs Houston Rockets",
-      "eventInfo": {
-        "teamA": "Los Angeles Clippers",
-        "teamB": "Houston Rockets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3425/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
-        "eventName": "NBA",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "11/12/2026 09:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net",
-          "stream_id": "S_E5D67F7FCC"
-        },
-        {
-          "channel_name": "XTREME+ HD",
-          "stream_url": "",
-          "stream_id": "S_472821C346"
-        },
-        {
-          "channel_name": "XTREME+ SD",
-          "stream_url": "",
-          "stream_id": "S_AB5F4D84A9"
-        },
-        {
-          "channel_name": "XTREME+ HD2",
-          "stream_url": "",
-          "stream_id": "S_98ACB2886D"
-        },
-        {
-          "channel_name": "XTREME+ SD2",
-          "stream_url": "",
-          "stream_id": "S_754A8891E6"
-        }
-      ],
-      "match_id": "M_952B55B159"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Sacramento Kings Vs Minnesota Timberwolves",
-      "eventInfo": {
-        "teamA": "Sacramento Kings",
-        "teamB": "Minnesota Timberwolves",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3426/image",
-        "eventName": "NBA",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "11/12/2026 09:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net",
-          "stream_id": "S_69F3B21B1E"
-        },
-        {
-          "channel_name": "XTREME+ HD",
-          "stream_url": "",
-          "stream_id": "S_A9502E221F"
-        },
-        {
-          "channel_name": "XTREME+ SD",
-          "stream_url": "",
-          "stream_id": "S_90AAC31E07"
-        },
-        {
-          "channel_name": "XTREME+ HD2",
-          "stream_url": "",
-          "stream_id": "S_00B8882F0B"
-        },
-        {
-          "channel_name": "XTREME+ SD2",
-          "stream_url": "",
-          "stream_id": "S_C4B4338D93"
-        }
-      ],
-      "match_id": "M_9D9E94D5DE"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Los Angeles Lakers Vs Utah Jazz",
-      "eventInfo": {
-        "teamA": "Los Angeles Lakers",
-        "teamB": "Utah Jazz",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3427/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3434/image",
-        "eventName": "NBA",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "11/12/2026 09:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net",
-          "stream_id": "S_ABE48A2A59"
-        },
-        {
-          "channel_name": "XTREME+ HD",
-          "stream_url": "",
-          "stream_id": "S_C82C9DEA20"
-        },
-        {
-          "channel_name": "XTREME+ SD",
-          "stream_url": "",
-          "stream_id": "S_A38BC44958"
-        },
-        {
-          "channel_name": "XTREME+ HD2",
-          "stream_url": "",
-          "stream_id": "S_76D654A781"
-        },
-        {
-          "channel_name": "XTREME+ SD2",
-          "stream_url": "",
-          "stream_id": "S_0AD7629257"
-        }
-      ],
-      "match_id": "M_B5CAA1EBBD"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Golden State Warriors Vs Denver Nuggets",
-      "eventInfo": {
-        "teamA": "Golden State Warriors",
-        "teamB": "Denver Nuggets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3428/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3417/image",
-        "eventName": "NBA",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "11/12/2026 09:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net",
-          "stream_id": "S_D2A0788347"
-        },
-        {
-          "channel_name": "XTREME+ HD",
-          "stream_url": "",
-          "stream_id": "S_34C16F59FD"
-        },
-        {
-          "channel_name": "XTREME+ SD",
-          "stream_url": "",
-          "stream_id": "S_3DE5A3FEBA"
-        }
-      ],
-      "match_id": "M_E9CAFF80B0"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
-      "event_name": "Seattle Kraken Vs Washington Capitals",
-      "eventInfo": {
-        "teamA": "Seattle Kraken",
-        "teamB": "Washington Capitals",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/381707/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3691/image",
-        "eventName": "NHL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "11/12/2026 08:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net",
-          "stream_id": "S_DB0AF89A9C"
-        },
-        {
-          "channel_name": "XTREME+ FHD",
-          "stream_url": "",
-          "stream_id": "S_B151A78C1E"
-        },
-        {
-          "channel_name": "XTREME+ SD",
-          "stream_url": "",
-          "stream_id": "S_FF17B58594"
-        }
-      ],
-      "match_id": "M_E1D84A137B"
-    },
     {
       "status": "LIVE",
       "Category": "Cricket",
@@ -277,31 +82,6 @@
         }
       ],
       "match_id": "M_F185FD2271"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "West Indies Women Vs Pakistan Women",
-      "eventInfo": {
-        "teamA": "West Indies Women",
-        "teamB": "Pakistan Women",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/213120/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187808/image",
-        "eventName": "Twenty20 International Women",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
-        "startTime": "11/12/2026 04:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT2UK SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "kid": "f3df7843080ae743bf865dc5fdf64c68",
-          "key": "567c863bc12eb74788ea74888c042e1b",
-          "stream_id": "S_FC7272FC8F"
-        }
-      ],
-      "match_id": "M_FC4E8F0524"
     },
     {
       "status": "LIVE",
@@ -413,155 +193,6 @@
         }
       ],
       "match_id": "M_0DCF7DAF77"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Adelaide United Vs Sydney FC",
-      "eventInfo": {
-        "teamA": "Adelaide United",
-        "teamB": "Sydney FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/174076/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/174106/image",
-        "eventName": "A-League Women",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1894/image/dark",
-        "startTime": "11/12/2026 11:50:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT2UK SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "kid": "f3df7843080ae743bf865dc5fdf64c68",
-          "key": "567c863bc12eb74788ea74888c042e1b",
-          "stream_id": "S_8F7A33352D"
-        }
-      ],
-      "match_id": "M_482AD9FD57"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "New Zealand Breakers Vs Sydney Kings",
-      "eventInfo": {
-        "teamA": "New Zealand Breakers",
-        "teamB": "Sydney Kings",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/122090/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3614/image",
-        "eventName": "NBL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1524/image/dark",
-        "startTime": "11/12/2026 12:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "",
-          "stream_id": "S_CD61AA8E50"
-        },
-        {
-          "channel_name": "XTREME+ SD",
-          "stream_url": "",
-          "stream_id": "S_B521E9F442"
-        }
-      ],
-      "match_id": "M_B8204CEFCD"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Western Sydney Wanderers Vs Newcastle Jets",
-      "eventInfo": {
-        "teamA": "Western Sydney Wanderers",
-        "teamB": "Newcastle Jets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/174108/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/174102/image",
-        "eventName": "A-League Women",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1894/image/dark",
-        "startTime": "11/12/2026 02:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net",
-          "stream_id": "S_E4DC9E99EF"
-        }
-      ],
-      "match_id": "M_33E51B477A"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Adelaide United Vs Macarthur FC",
-      "eventInfo": {
-        "teamA": "Adelaide United",
-        "teamB": "Macarthur FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2946/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/371682/image",
-        "eventName": "A-League Men",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-        "startTime": "11/12/2026 02:40:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT3UK SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "kid": "cc91508324ce9dcaf425a43d58f1d9d4",
-          "key": "643e5474d9edd87c7d9091c8c97994ca",
-          "stream_id": "S_69F9FD037A"
-        }
-      ],
-      "match_id": "M_8247222773"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Perth Glory Vs Melbourne City",
-      "eventInfo": {
-        "teamA": "Perth Glory",
-        "teamB": "Melbourne City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2945/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/42210/image",
-        "eventName": "A-League Men",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-        "startTime": "11/12/2026 04:45:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT1UK SPORTS FHD ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "kid": "69a5aa835a061ce64a630d1046727e40",
-          "key": "d02feac8a999bd06bf4059bf33411749",
-          "stream_id": "S_CCF77FD822"
-        }
-      ],
-      "match_id": "M_7864A113AC"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Al-Qadsiah Vs Al-Fateh",
-      "eventInfo": {
-        "teamA": "Al-Qadsiah",
-        "teamB": "Al-Fateh",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/56027/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/56023/image",
-        "eventName": "Saudi Pro League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "startTime": "11/12/2026 05:40:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "FOX DEPORTES FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-          "kid": "d1a163914db8ffad2c3e94f979896a0d",
-          "key": "9728800a3959aafdd5b0bcfbf3768811",
-          "stream_id": "S_C8CE35339A"
-        }
-      ],
-      "match_id": "M_4F30AD80D0"
     },
     {
       "status": "ENDED",
@@ -2509,6 +2140,31 @@
     },
     {
       "status": "ENDED",
+      "Category": "Cricket",
+      "event_name": "West Indies Women Vs Pakistan Women",
+      "eventInfo": {
+        "teamA": "West Indies Women",
+        "teamB": "Pakistan Women",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/213120/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187808/image",
+        "eventName": "Twenty20 International Women",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
+        "startTime": "11/12/2026 04:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT2UK SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "kid": "f3df7843080ae743bf865dc5fdf64c68",
+          "key": "567c863bc12eb74788ea74888c042e1b",
+          "stream_id": "S_FC7272FC8F"
+        }
+      ],
+      "match_id": "M_FC4E8F0524"
+    },
+    {
+      "status": "ENDED",
       "Category": "Basketball",
       "event_name": "Washington Wizards Vs Indiana Pacers",
       "eventInfo": {
@@ -3374,6 +3030,350 @@
         }
       ],
       "match_id": "M_8A0366B251"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Hockey",
+      "event_name": "Seattle Kraken Vs Washington Capitals",
+      "eventInfo": {
+        "teamA": "Seattle Kraken",
+        "teamB": "Washington Capitals",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/381707/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3691/image",
+        "eventName": "NHL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "11/12/2026 08:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net",
+          "stream_id": "S_DB0AF89A9C"
+        },
+        {
+          "channel_name": "XTREME+ FHD",
+          "stream_url": "",
+          "stream_id": "S_B151A78C1E"
+        },
+        {
+          "channel_name": "XTREME+ SD",
+          "stream_url": "",
+          "stream_id": "S_FF17B58594"
+        }
+      ],
+      "match_id": "M_E1D84A137B"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Sacramento Kings Vs Minnesota Timberwolves",
+      "eventInfo": {
+        "teamA": "Sacramento Kings",
+        "teamB": "Minnesota Timberwolves",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3426/image",
+        "eventName": "NBA",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "11/12/2026 09:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net",
+          "stream_id": "S_69F3B21B1E"
+        },
+        {
+          "channel_name": "XTREME+ HD",
+          "stream_url": "",
+          "stream_id": "S_A9502E221F"
+        },
+        {
+          "channel_name": "XTREME+ SD",
+          "stream_url": "",
+          "stream_id": "S_90AAC31E07"
+        },
+        {
+          "channel_name": "XTREME+ HD2",
+          "stream_url": "",
+          "stream_id": "S_00B8882F0B"
+        },
+        {
+          "channel_name": "XTREME+ SD2",
+          "stream_url": "",
+          "stream_id": "S_C4B4338D93"
+        }
+      ],
+      "match_id": "M_9D9E94D5DE"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Los Angeles Lakers Vs Utah Jazz",
+      "eventInfo": {
+        "teamA": "Los Angeles Lakers",
+        "teamB": "Utah Jazz",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3427/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3434/image",
+        "eventName": "NBA",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "11/12/2026 09:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net",
+          "stream_id": "S_ABE48A2A59"
+        },
+        {
+          "channel_name": "XTREME+ HD",
+          "stream_url": "",
+          "stream_id": "S_C82C9DEA20"
+        },
+        {
+          "channel_name": "XTREME+ SD",
+          "stream_url": "",
+          "stream_id": "S_A38BC44958"
+        },
+        {
+          "channel_name": "XTREME+ HD2",
+          "stream_url": "",
+          "stream_id": "S_76D654A781"
+        },
+        {
+          "channel_name": "XTREME+ SD2",
+          "stream_url": "",
+          "stream_id": "S_0AD7629257"
+        }
+      ],
+      "match_id": "M_B5CAA1EBBD"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Golden State Warriors Vs Denver Nuggets",
+      "eventInfo": {
+        "teamA": "Golden State Warriors",
+        "teamB": "Denver Nuggets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3428/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3417/image",
+        "eventName": "NBA",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "11/12/2026 09:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net",
+          "stream_id": "S_D2A0788347"
+        },
+        {
+          "channel_name": "XTREME+ HD",
+          "stream_url": "",
+          "stream_id": "S_34C16F59FD"
+        },
+        {
+          "channel_name": "XTREME+ SD",
+          "stream_url": "",
+          "stream_id": "S_3DE5A3FEBA"
+        }
+      ],
+      "match_id": "M_E9CAFF80B0"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Los Angeles Clippers Vs Houston Rockets",
+      "eventInfo": {
+        "teamA": "Los Angeles Clippers",
+        "teamB": "Houston Rockets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3425/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
+        "eventName": "NBA",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "11/12/2026 09:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net",
+          "stream_id": "S_E5D67F7FCC"
+        },
+        {
+          "channel_name": "XTREME+ HD",
+          "stream_url": "",
+          "stream_id": "S_472821C346"
+        },
+        {
+          "channel_name": "XTREME+ SD",
+          "stream_url": "",
+          "stream_id": "S_AB5F4D84A9"
+        },
+        {
+          "channel_name": "XTREME+ HD2",
+          "stream_url": "",
+          "stream_id": "S_98ACB2886D"
+        },
+        {
+          "channel_name": "XTREME+ SD2",
+          "stream_url": "",
+          "stream_id": "S_754A8891E6"
+        }
+      ],
+      "match_id": "M_952B55B159"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Adelaide United Vs Sydney FC",
+      "eventInfo": {
+        "teamA": "Adelaide United",
+        "teamB": "Sydney FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/174076/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/174106/image",
+        "eventName": "A-League Women",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1894/image/dark",
+        "startTime": "11/12/2026 11:50:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT2UK SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "kid": "f3df7843080ae743bf865dc5fdf64c68",
+          "key": "567c863bc12eb74788ea74888c042e1b",
+          "stream_id": "S_8F7A33352D"
+        }
+      ],
+      "match_id": "M_482AD9FD57"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "New Zealand Breakers Vs Sydney Kings",
+      "eventInfo": {
+        "teamA": "New Zealand Breakers",
+        "teamB": "Sydney Kings",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/122090/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3614/image",
+        "eventName": "NBL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1524/image/dark",
+        "startTime": "11/12/2026 12:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "",
+          "stream_id": "S_CD61AA8E50"
+        },
+        {
+          "channel_name": "XTREME+ SD",
+          "stream_url": "",
+          "stream_id": "S_B521E9F442"
+        }
+      ],
+      "match_id": "M_B8204CEFCD"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Western Sydney Wanderers Vs Newcastle Jets",
+      "eventInfo": {
+        "teamA": "Western Sydney Wanderers",
+        "teamB": "Newcastle Jets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/174108/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/174102/image",
+        "eventName": "A-League Women",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1894/image/dark",
+        "startTime": "11/12/2026 02:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net",
+          "stream_id": "S_E4DC9E99EF"
+        }
+      ],
+      "match_id": "M_33E51B477A"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Adelaide United Vs Macarthur FC",
+      "eventInfo": {
+        "teamA": "Adelaide United",
+        "teamB": "Macarthur FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2946/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/371682/image",
+        "eventName": "A-League Men",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+        "startTime": "11/12/2026 02:40:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT3UK SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "kid": "cc91508324ce9dcaf425a43d58f1d9d4",
+          "key": "643e5474d9edd87c7d9091c8c97994ca",
+          "stream_id": "S_69F9FD037A"
+        }
+      ],
+      "match_id": "M_8247222773"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Perth Glory Vs Melbourne City",
+      "eventInfo": {
+        "teamA": "Perth Glory",
+        "teamB": "Melbourne City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2945/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/42210/image",
+        "eventName": "A-League Men",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+        "startTime": "11/12/2026 04:45:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT1UK SPORTS FHD ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "kid": "69a5aa835a061ce64a630d1046727e40",
+          "key": "d02feac8a999bd06bf4059bf33411749",
+          "stream_id": "S_CCF77FD822"
+        }
+      ],
+      "match_id": "M_7864A113AC"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Al-Qadsiah Vs Al-Fateh",
+      "eventInfo": {
+        "teamA": "Al-Qadsiah",
+        "teamB": "Al-Fateh",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/56027/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/56023/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "11/12/2026 05:40:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "FOX DEPORTES FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+          "kid": "d1a163914db8ffad2c3e94f979896a0d",
+          "key": "9728800a3959aafdd5b0bcfbf3768811",
+          "stream_id": "S_C8CE35339A"
+        }
+      ],
+      "match_id": "M_4F30AD80D0"
     }
   ]
 }
