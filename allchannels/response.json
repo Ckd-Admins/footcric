@@ -3,7 +3,7 @@
         "id": "tnt1",
         "name": "TNT",
         "Bearer": null,
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+        "url": "https://stream-sprout-proxy.lovable.app/api/proxy?u=https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
         "k1": "69a5aa835a061ce64a630d1046727e40",
         "k2": "d02feac8a999bd06bf4059bf33411749"
     },
@@ -123,9 +123,9 @@
         "id": "skynz3",
         "name": "sky nz 3 1080p50",
         "Bearer": null,
-        "url": "https://dice-live-oc.akamaized.net/hdntl=exp=1779085923~acl=%2f*~id=881fad9c-f397-4ff0-be39-dff02b43023e~data=hdntl,aXA9MzguMTM3LjMxLjk5JmV4cD0xNzc4OTk5NTUyJmVpZD04Mzc5MTcmb2lkPTIyJnR5cGU9Vk9EJnVpZD1udWxsJmNpZD1udWxsJnB0PW51bGw~hmac=cab192647b68f6b8ad362f36eeab11bf98618a504862ae198336d004df5371df/dash/live/2093734/219028-313801/manifest-d.mpd",
-        "k1": "2e2636daa74141b68cc14882ea3ff82b",
-        "k2": "0961f48287324adbb4b7ff3c9d82b3c9"
+        "url": "https://dice-live-oc.akamaized.net/hdntl=exp=1797151045~acl=%2fdash%2flive%2f2093790%2f219028-341187%2f*~id=6bb6c3e8-323d-4e74-b08b-8cf3e68e66f9~data=hdntl,aXA9MTgwLjE0OS4yMzEuNCZleHA9MTc5NzA2NDY3MiZzcmM9ZHZlLXBsYXllciZlaWQ9MTA2ODEzNyZvaWQ9MTE1JnR5cGU9Vk9EJnVpZD03cmpLZ0R8ZTgzZTk0MzgtZGJhNS00YThlLTkyMDEtYjg2NTU0ZTQzY2U1JmNpZD1kY2Uuc2t5bnomcHQ9bnVsbCZkYXA9MA~hmac=98a5270fe108a8555fc46b19e0f5f04f4ae4a7141bfda374bfc979d352717b88/dash/live/2093790/219028-341187/manifest-d.mpd",
+        "k1": "f9d42f40ac894c85a66542dccad4086f",
+        "k2": "79d1d21a37194862bb992638ca4f3981"
     },
     {
         "id": "foxy",
