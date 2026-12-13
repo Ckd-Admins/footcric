@@ -115,9 +115,9 @@
         "id": "skynz2",
         "name": "Sky Sport NZ 2",
         "Bearer": null,
-        "url": "https://dice-live-oc.akamaized.net/exp=1779949922~acl=%2f*~id=461587f2-3ddc-44c7-935f-b997cfcf3237~data=hdntl,aXA9MzguMTM3LjUwLjg0JmV4cD0xNzc5ODYzNTUxJmVpZD04Mzc5MTcmb2lkPTIyJnR5cGU9Vk9EJnVpZD1udWxsJmNpZD1udWxsJnB0PW51bGw~hmac=a8d17ddd0133349372381f6abda09aa3148e29204aec430d8a7e39b6e47c1358/dash/live/2093715/219027-321028/manifest-d.mpd",
-        "k1": "708a98b352bd4418a73a028edd84da8f",
-        "k2": "b1fa5c2bca4c4b57b924b748564532cb"
+        "url": "https://dice-live-oc.akamaized.net/hdntl=exp=1797184811~acl=%2fdash%2flive%2f2093789%2f219027-341186%2f*~id=650c7244-82d5-4bc3-8c1f-69704fde51f9~data=hdntl,aXA9MTgwLjE0OS4yMzEuNiZleHA9MTc5NzA5ODQzMyZzcmM9ZHZlLXBsYXllciZlaWQ9MTA2ODI2NSZvaWQ9MTE1JnR5cGU9Vk9EJnVpZD16ZlZDV3p8ODM1OTE3YjEtOGFhNy00ODMxLTgyYTMtYjBkZjA4ZTg1MzU2JmNpZD1kY2Uuc2t5bnomcHQ9bnVsbCZkYXA9MA~hmac=74a517762887161d8dd54074a365ab6ee4827c24a71895c2892969c62168c76b/dash/live/2093789/219027-341186/manifest-u.mpd",
+        "k1": "9515397d82e34a4cabd3412b92bf2980",
+        "k2": "21fce02a6b2e4a3aab2cc173ca550f50"
     },
     {
         "id": "skynz3",
@@ -627,9 +627,9 @@
         "id": "willow_n",
         "name": "Willow",
         "Bearer": null,
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5vfqkoj2sc/out/v1/19699577f69c4ab899e135323a5de2ed.cenc.mpd",
-        "k1": "b84dc7acdbb36852e3c2f308621ef492",
-        "k2": "749e3c330bfd249d934532075081f432"
+        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd",
+        "k1": "4722382c52d4e27c56a0c59583d71573",
+        "k2": "90174c2428c052854108140800fb7db0"
     },
     {
         "id": "hls",
@@ -814,5 +814,13 @@
         "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/foxr32lgj5/out/v1/a6570d7c4151498d8f10e59b32f43044/cenc.mpd",
         "k1": "ca3a121090d4b004d2494c9ad87ea4e3",
         "k2": "eb4741a956587355b82e16d0868a7ce3"
+    },
+    {
+        "id": "skypl",
+        "name": "Sky Sports PL",
+        "Bearer": null,
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
+        "k1": "1106fb025da5b31657618344099c6c14",
+        "k2": "788284538616a73b56214e90196a6e0f"
     }
 ]
