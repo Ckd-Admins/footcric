@@ -627,9 +627,9 @@
         "id": "willow_n",
         "name": "Willow",
         "Bearer": null,
-        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd",
-        "k1": "4722382c52d4e27c56a0c59583d71573",
-        "k2": "90174c2428c052854108140800fb7db0"
+        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/5wwmuntwpm/out/v1/77786834afad483ba874096a25189d6c/cenc.mpd",
+        "k1": "b2d98b78521fa2008e1eb0422a441346",
+        "k2": "6b216e3bf0481768548f07e2001597e4"
     },
     {
         "id": "hls",
