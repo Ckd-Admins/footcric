@@ -2,40 +2,464 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "09:04:15 AM 16-12-2026",
-  "total_matches": 88,
-  "live_match": 6,
+  "last_update_time": "08:35:08 PM 16-12-2026",
+  "total_matches": 94,
+  "live_match": 12,
   "matches": [
     {
       "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Cavaliers vs Spur",
+      "Category": "Cricket",
+      "event_name": "ILT20 vs ILT20",
       "eventInfo": {
-        "teamA": "Cavaliers",
-        "teamB": "Spurs",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3432/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-16 07:00:00 AM"
+        "teamA": "ILT20",
+        "teamB": "ILT20",
+        "teamAFlag": "https://i.ibb.co/fzz9JVjC/20261121-190150.png",
+        "teamBFlag": "https://i.ibb.co/fzz9JVjC/20261121-190150.png",
+        "eventName": "International League T20 2026",
+        "event_logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
+        "startTime": "2026-12-16 08:30:00 PM"
       },
       "streams": [
         {
-          "channel_name": "TSN SPORTS 5 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "kid": "385ceb9714b75e0cef61254f80b31002",
-          "key": "18dce92a2891fee68d21ede5173230f8",
-          "stream_id": "S_F3C7DDF786"
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sxmlj6mksv/out/v1/a28e7fc8fe36481080877fb6290fcaef/cenc.mpd",
+          "kid": "24b8bcb5d7e3e611bf37b2456a84aa62",
+          "key": "c3d719d8ba91f446b9adcb172ec71dc3",
+          "stream_id": "S_2B10A79E1E"
         },
         {
-          "channel_name": "NBC SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd",
-          "kid": "36a385124dcdfb2f0969935065e03afa",
-          "key": "ccecd65514dff22eae493b975ccf9a9e",
-          "stream_id": "S_CD98877EA9"
+          "channel_name": "TNT SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "kid": "f3df7843080ae743bf865dc5fdf64c68",
+          "key": "567c863bc12eb74788ea74888c042e1b",
+          "stream_id": "S_CA2F31C31E"
+        },
+        {
+          "channel_name": "FANCODE FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
+          "key": "f2886951de89b084ef21e4281ec20ab6",
+          "stream_id": "S_2E6D259666"
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sxmlj6mksv/out/v1/a28e7fc8fe36481080877fb6290fcaef/cenc.mpd",
+          "kid": "24b8bcb5d7e3e611bf37b2456a84aa62",
+          "key": "c3d719d8ba91f446b9adcb172ec71dc3",
+          "stream_id": "S_1946E5AAD9"
+        },
+        {
+          "channel_name": "TAMASHA FHD",
+          "stream_url": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8",
+          "stream_id": "S_D67F4C22AC"
+        },
+        {
+          "channel_name": "SandBrix HD",
+          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8",
+          "stream_id": "S_1EB4DF4219"
+        },
+        {
+          "channel_name": "UNITE8 HIN HD",
+          "stream_url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
+          "stream_id": "S_E06810F730"
+        },
+        {
+          "channel_name": "ZEE ZEST (IND)",
+          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
+          "kid": "ffa2f9e64ca542f9a13f6ebc11292468",
+          "key": "ac0b546c754884618e5b2c2c986e4735",
+          "stream_id": "S_5EBEFD7192"
+        },
+        {
+          "channel_name": "UNITE SPORTS (IND)",
+          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
+          "kid": "bc07a988d49941908240015df4bcf1ce",
+          "key": "0e1aec6204677fe10f2aafaf92f43060",
+          "stream_id": "S_887E92FD84"
         }
       ],
-      "match_id": "M_7A73CD769F"
+      "match_id": "M_4E5F001909"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "IND vs SL",
+      "eventInfo": {
+        "teamA": "IND",
+        "teamB": "SL",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
+        "eventName": "One Day International",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+        "startTime": "2026-12-16 02:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/j8xib6juxt/out/v1/8995dda87c3a4e4cbd276c8bf3388b12/cenc.mpd",
+          "kid": "9aca61d1dfc0022931f4862a2f9f1447",
+          "key": "b46dd995bd7b5e84b39e252ab2282060",
+          "stream_id": "S_172099ADBC"
+        },
+        {
+          "channel_name": "TNT SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "kid": "69a5aa835a061ce64a630d1046727e40",
+          "key": "d02feac8a999bd06bf4059bf33411749",
+          "stream_id": "S_B2100D4400"
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/j8xib6juxt/out/v1/8995dda87c3a4e4cbd276c8bf3388b12/cenc.mpd",
+          "kid": "9aca61d1dfc0022931f4862a2f9f1447",
+          "key": "b46dd995bd7b5e84b39e252ab2282060",
+          "stream_id": "S_8CED0071FC"
+        },
+        {
+          "channel_name": "SKY SPORT NZ FHD",
+          "stream_url": "https://dice-live-oc.akamaized.net/hdntl=exp=1797493721~acl=*dash%2flive%2f2093797%2f219026-341980%2f*!*dash%2flive%2f2093797-b%2f219026-341980-b%2f*!%2fv1%2fdashsegment%2f*~id=4a025df4-733a-4271-beea-812c450cf922~data=hdntl,dWlkPTMzMDE1MHxkY2Uuc2t5bnomc3JjPWRnZSZpcD0xNzIuNjkuMC4xNDYmZXhwPTE3OTc0OTM3NDQmZWlkPTIxOTAyNiZjaWQ9ZGNlLnNreW56Jm9pZD0zMTgmdHlwZT1MSVZFJmRhcD0w~hmac=23f5ab6ab8fc281e3da939fa44882a60d2b2527f89638f4862002e748333fbc1/dash/live/2093797/219026-341980/manifest-d.mpd",
+          "kid": "25e014e933b441c9a96fa35f422be951",
+          "key": "7b840be6e72347c484018232ac80a85a",
+          "stream_id": "S_80C91E1FDC"
+        },
+        {
+          "channel_name": "TAPMAD FHD",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+          "stream_id": "S_2D744FB87F"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/AAAAqq.m3u8",
+          "stream_id": "S_BCD5C4B6C9"
+        },
+        {
+          "channel_name": "HOTSTAR HIN (IND)",
+          "stream_url": "https://jcevents.hotstar.com/bpk-tv/3e2fc1dd48093e6be356a1120c941e84/JioHotstar/3e2fc1dd48093e6be356a1120c941e84.m3u8",
+          "stream_id": "S_D245038262"
+        },
+        {
+          "channel_name": "HOTSTAR ENG (IND)",
+          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd",
+          "kid": "14d0c8ee09944c32bafea44a987d0000",
+          "key": "74d35f4034b14854bd3ca83dd3aa2fb1",
+          "stream_id": "S_546CE8B4E2"
+        },
+        {
+          "channel_name": "HOTSTAR TAM (IND)",
+          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068337/9e957d4aa8054fdfa75a02de6c38e8d0/index.mpd",
+          "kid": "8cecd7ec1ee04eecb49ddbdc8c420000",
+          "key": "499ea72b59f14337a0acb057cd9dffc0",
+          "stream_id": "S_39E4ED019F"
+        },
+        {
+          "channel_name": "HOTSTAR TEL (IND)",
+          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068283/9fdb797729344658957bd7382590c557/index.mpd",
+          "kid": "4de245d511444b37a263c1d86ce70000",
+          "key": "b326780ffb3d4dcf8d30fbc0f3008a22",
+          "stream_id": "S_D9E24589C8"
+        },
+        {
+          "channel_name": "HOTSTAR KAN (IND)",
+          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068325/822fe9161d924f25a8f14d9a4e6f1b34/index.mpd",
+          "kid": "ae315fa52d544372a525f8b947a50000",
+          "key": "8224183f754244c09664e825535aea4e",
+          "stream_id": "S_FEFA475109"
+        },
+        {
+          "channel_name": "FANCODE (IND)",
+          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251162_english_hls_7713744bb573888_1ta-di_h264/index.m3u8",
+          "stream_id": "S_AC45BCFB83"
+        },
+        {
+          "channel_name": "SS HINDI FHD (IND)",
+          "stream_url": "https://jcevents.hotstar.com/bpk-tv/082c75fa2fec61647e9192140d488d30/JioHotstar/082c75fa2fec61647e9192140d488d30.m3u8",
+          "stream_id": "S_AD8DACCC2C"
+        },
+        {
+          "channel_name": "SS TAMIL (IND)",
+          "stream_url": "https://jcevents.hotstar.com/bpk-tv/ee610073191492bdc18f85cafadf2751/JioHotstar/ee610073191492bdc18f85cafadf2751.m3u8",
+          "stream_id": "S_0D0F81434F"
+        },
+        {
+          "channel_name": "SS TELUGU (IND)",
+          "stream_url": "https://jcevents.hotstar.com/bpk-tv/b4c84678b55d580d7a9037d265be102f/JioHotstar/b4c84678b55d580d7a9037d265be102f.m3u8",
+          "stream_id": "S_5A3948C412"
+        }
+      ],
+      "match_id": "M_41859AF4FA"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "IPL Auction 2027 vs IPL Auction 2027",
+      "eventInfo": {
+        "teamA": "IPL Auction 2027",
+        "teamB": "IPL Auction 2027",
+        "teamAFlag": "https://i.ibb.co/m5P7Gppw/20261216-001828.png",
+        "teamBFlag": "https://i.ibb.co/m5P7Gppw/20261216-001828.png",
+        "eventName": "IPL Auction 2027",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b37e3d9-4d8c-4ba5-a01e-171518907b8e/2/HERO-16X9/en-US._UR1920,1080_SX1080_FMjpg_.jpeg",
+        "startTime": "2026-12-16 11:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd",
+          "kid": "cd502992984f0196acf899b6979489c9",
+          "key": "ea0e1fe8b328277c5db17d6008b697a7",
+          "stream_id": "S_B26A852E28"
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd",
+          "kid": "cd502992984f0196acf899b6979489c9",
+          "key": "ea0e1fe8b328277c5db17d6008b697a7",
+          "stream_id": "S_0A270C52ED"
+        },
+        {
+          "channel_name": "SandBrix HD",
+          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/Vi4nR5skHgvqsptZ759070959985.m3u8",
+          "stream_id": "S_F88AE26578"
+        },
+        {
+          "channel_name": "HOTSTAR HIN (IND)",
+          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd",
+          "kid": "b9f1cb8a1361457bbd8097f8c2590000",
+          "key": "1960274b7ba344cb899eba2e80916774",
+          "stream_id": "S_A1C15AF2F1"
+        },
+        {
+          "channel_name": "HOTSTAR ENG (IND)",
+          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd",
+          "kid": "e85897bf6e594d698b7c82646c8e0000",
+          "key": "d2dda31234ae40538843e871cd4dcc2a",
+          "stream_id": "S_6C7DFD29B3"
+        },
+        {
+          "channel_name": "HOTSTAR TAM (IND)",
+          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd",
+          "kid": "01cc63d414394296bb3e6cfaffee0000",
+          "key": "c1fba587fc8b4218ade5ace1e62e5aaf",
+          "stream_id": "S_343D40364D"
+        },
+        {
+          "channel_name": "HOTSTAR TEL (IND)",
+          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd",
+          "kid": "4634b32328f242e3be51c3e06cde0000",
+          "key": "42e90ab215bf4a438b55851b5e0f50dc",
+          "stream_id": "S_DD8AA25F96"
+        },
+        {
+          "channel_name": "HOTSTAR KAN (IND)",
+          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd",
+          "kid": "eb2f9710abf44bb1bcf51400ccc00000",
+          "key": "5f29f372823346e78934431f2a924065",
+          "stream_id": "S_E916C82718"
+        },
+        {
+          "channel_name": "STAR ENGLISH HD",
+          "stream_url": "https://spchown.bondsplive.site/852142/logosp.webp",
+          "stream_id": "S_07249982E0"
+        },
+        {
+          "channel_name": "STAR HINDI HD",
+          "stream_url": "https://spchown.bondsplive.site/852143/logosp.webp",
+          "stream_id": "S_C68B1E9893"
+        },
+        {
+          "channel_name": "WILLOW2 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd",
+          "kid": "8818013edcd9c3fdd7897277ea50fce5",
+          "key": "5fd5fb550ef5edf426c2d32f40b5d70c",
+          "stream_id": "S_0F5501764D"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.50/hls/PPPP.m3u8",
+          "stream_id": "S_3527441E6F"
+        }
+      ],
+      "match_id": "M_3FDCDA1A80"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "SA-W vs IND-W",
+      "eventInfo": {
+        "teamA": "SA-W",
+        "teamB": "IND-W",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
+        "eventName": "One Day International",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+        "startTime": "2026-12-16 02:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i8vysxy0ic/out/v1/06ca19c5652c4e71b48ef52b3cadb3ab/cenc.mpd",
+          "kid": "51c613a7b3e5a4e6cf9ff5133c492db2",
+          "key": "3d316c332b31bdcd70a27125199b5903",
+          "stream_id": "S_1BCA3B156B"
+        },
+        {
+          "channel_name": "SKY CRICKET FHD",
+          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8",
+          "stream_id": "S_DE7F4DC82C"
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/i8vysxy0ic/out/v1/06ca19c5652c4e71b48ef52b3cadb3ab/cenc.mpd",
+          "kid": "51c613a7b3e5a4e6cf9ff5133c492db2",
+          "key": "3d316c332b31bdcd70a27125199b5903",
+          "stream_id": "S_427444EBDF"
+        },
+        {
+          "channel_name": "A SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/a-sports/master.m3u8",
+          "stream_id": "S_5D920B88D5"
+        },
+        {
+          "channel_name": "HOTSTAR (IND)",
+          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd",
+          "kid": "b7cdde012ce04e90a08b90622e020000",
+          "key": "13603245acab444faef6cab5198de55f",
+          "stream_id": "S_3E14828917"
+        },
+        {
+          "channel_name": "WILLOW2 HD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+          "kid": "290e09c837da78d5cd961978d390515c",
+          "key": "b748836c71e6a4ca68ef5b5652db6247",
+          "stream_id": "S_7E98F833AA"
+        },
+        {
+          "channel_name": "WILLOW2 ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+          "kid": "290e09c837da78d5cd961978d390515c",
+          "key": "b748836c71e6a4ca68ef5b5652db6247",
+          "stream_id": "S_0DF373A27B"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/AAAA.m3u8",
+          "stream_id": "S_A5B8B7DD2C"
+        }
+      ],
+      "match_id": "M_AB81FD2F36"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Al-Fateh vs Al-Kholood",
+      "eventInfo": {
+        "teamA": "Al-Fateh",
+        "teamB": "Al-Kholood",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/56023/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/269199/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "2026-12-16 08:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel18.m3u8",
+          "stream_id": "S_1B0BDC4C99"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/JRRRAAAAAQQQ.m3u8",
+          "stream_id": "S_A3BA5097A9"
+        },
+        {
+          "channel_name": "CRICFy LIVE",
+          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "stream_id": "S_3279B55FF3"
+        }
+      ],
+      "match_id": "M_4AE2C6A8CB"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Al-Shabab vs Neom",
+      "eventInfo": {
+        "teamA": "Al-Shabab",
+        "teamB": "Neom",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34313/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/530631/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "2026-12-16 08:45:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel16.m3u8",
+          "stream_id": "S_74EBBB0608"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/HHVV.m3u8",
+          "stream_id": "S_D199AD427D"
+        }
+      ],
+      "match_id": "M_5CEEEC51C0"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Gil Vicente vs Braga",
+      "eventInfo": {
+        "teamA": "Gil Vicente",
+        "teamB": "Braga",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3010/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2999/image",
+        "eventName": "Taça de Portugal",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",
+        "startTime": "2026-12-16 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8",
+          "stream_id": "S_BDB50E6F79"
+        }
+      ],
+      "match_id": "M_7BBF1265AB"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "ISL vs ISL",
+      "eventInfo": {
+        "teamA": "ISL",
+        "teamB": "ISL",
+        "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "eventName": "Indian Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "startTime": "2026-12-16 05:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SonyLiv (ENG)",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120301/footlive1612/ENG/master.m3u8",
+          "stream_id": "S_079C9B95AF"
+        },
+        {
+          "channel_name": "SonyLiv (HIN)",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120303/footlive1612/HIN/master.m3u8",
+          "stream_id": "S_37060967A2"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/JRRRAAAAAQ.m3u8",
+          "stream_id": "S_4324D45711"
+        }
+      ],
+      "match_id": "M_8F88556406"
     },
     {
       "status": "LIVE",
@@ -75,81 +499,111 @@
     },
     {
       "status": "LIVE",
-      "Category": "American football",
-      "event_name": "North Texas vs Buffalo",
+      "Category": "Cricket",
+      "event_name": "South Africa Women Vs India Women",
       "eventInfo": {
-        "teamA": "North Texas",
-        "teamB": "Buffalo",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4302/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4376/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "2026-12-16 08:00:00 AM"
+        "teamA": "South Africa Women",
+        "teamB": "India Women",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
+        "eventName": "One Day International, Women",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
+        "startTime": "2026-12-16 02:00:31 PM"
       },
       "streams": [
         {
-          "channel_name": "TSN SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "kid": "14eeabf30c14b7fbf3008c03099ce011",
-          "key": "17d2ac8dbc5429bd70af3433aa12158d",
-          "stream_id": "S_2C953BDB05"
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i8vysxy0ic/out/v1/06ca19c5652c4e71b48ef52b3cadb3ab/cenc.mpd",
+          "kid": "51c613a7b3e5a4e6cf9ff5133c492db2",
+          "key": "3d316c332b31bdcd70a27125199b5903",
+          "stream_id": "S_E96E1DC5AD"
+        },
+        {
+          "channel_name": "WILLOW - ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/i8vysxy0ic/out/v1/06ca19c5652c4e71b48ef52b3cadb3ab/cenc.mpd",
+          "kid": "51c613a7b3e5a4e6cf9ff5133c492db2",
+          "key": "3d316c332b31bdcd70a27125199b5903",
+          "stream_id": "S_C640E5B23F"
+        },
+        {
+          "channel_name": "SKY CRICKET - AQ",
+          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+          "stream_id": "S_41CC919B0D"
+        },
+        {
+          "channel_name": "A SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/a-sports/master.m3u8",
+          "stream_id": "S_39DA99B8FD"
+        },
+        {
+          "channel_name": "HOTSTAR - IN",
+          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd",
+          "stream_id": "S_2B3FF939DF"
         }
       ],
-      "match_id": "M_B4534886C8"
+      "match_id": "M_832761A7DC"
     },
     {
       "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Trail Blazers vs Nugget",
+      "Category": "Cricket",
+      "event_name": "India Vs Sri Lanka",
       "eventInfo": {
-        "teamA": "Trail Blazers",
-        "teamB": "Nuggets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3414/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3417/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-16 10:00:00 AM"
+        "teamA": "India",
+        "teamB": "Sri Lanka",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
+        "eventName": "One Day International",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+        "startTime": "2026-12-16 02:30:18 PM"
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_5A28D48A7A"
-        }
-      ],
-      "match_id": "M_08ED915393"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Boxing",
-      "event_name": "WWE NXT vs WWE NXT",
-      "eventInfo": {
-        "teamA": "WWE NXT",
-        "teamB": "WWE NXT",
-        "teamAFlag": "https://i.ibb.co/jPMHTs55/20260310-202452.png",
-        "teamBFlag": "https://i.ibb.co/jPMHTs55/20260310-202452.png",
-        "eventName": "WWE NXT",
-        "event_logo": "https://i.ibb.co/4R6j8XK0/WWE-Logo-svg.png",
-        "startTime": "2026-12-16 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "WWE NXT HD",
-          "stream_url": "https://admin2.formaturamaxi.com.br/wwe.m3u8",
-          "stream_id": "S_AD34DE9E98"
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/j8xib6juxt/out/v1/8995dda87c3a4e4cbd276c8bf3388b12/cenc.mpd",
+          "kid": "9aca61d1dfc0022931f4862a2f9f1447",
+          "key": "b46dd995bd7b5e84b39e252ab2282060",
+          "stream_id": "S_D7CBEC04E6"
         },
         {
-          "channel_name": "WWE NXT ALT",
-          "stream_url": "https://admin2.formaturamaxi.com.br/wwealt.m3u8",
-          "stream_id": "S_AC32E1679B"
+          "channel_name": "WILLOW - ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/j8xib6juxt/out/v1/8995dda87c3a4e4cbd276c8bf3388b12/cenc.mpd",
+          "kid": "9aca61d1dfc0022931f4862a2f9f1447",
+          "key": "b46dd995bd7b5e84b39e252ab2282060",
+          "stream_id": "S_0977749E90"
         },
         {
-          "channel_name": "WWE NXT HD",
-          "stream_url": "ok",
-          "stream_id": "S_D8DBCABE54"
+          "channel_name": "TNT SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "kid": "69a5aa835a061ce64a630d1046727e40",
+          "key": "d02feac8a999bd06bf4059bf33411749",
+          "stream_id": "S_EBB8A1AD8C"
+        },
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+          "stream_id": "S_1CC6EED485"
+        },
+        {
+          "channel_name": "HOTSTAR HIN - IN",
+          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd?",
+          "kid": "effcadcbcc634296a6cf65e231f10000",
+          "key": "569c794c69ea496e9ad1887f557ea4dc",
+          "stream_id": "S_0D95A345ED"
+        },
+        {
+          "channel_name": "HOTSTAR ENG - IN",
+          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd?",
+          "kid": "14d0c8ee09944c32bafea44a987d0000",
+          "key": "74d35f4034b14854bd3ca83dd3aa2fb1",
+          "stream_id": "S_1E494EF52B"
+        },
+        {
+          "channel_name": "FANCODE - IN",
+          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251162_english_hls_7713744bb573888_1ta-di_h264/index.m3u8",
+          "stream_id": "S_B95B9661E6"
         }
       ],
-      "match_id": "M_337DF6439B"
+      "match_id": "M_CDF439C616"
     },
     {
       "status": "LIVE",
@@ -240,171 +694,6 @@
     {
       "status": "UPCOMING",
       "Category": "Cricket",
-      "event_name": "ILT20 vs ILT20",
-      "eventInfo": {
-        "teamA": "ILT20",
-        "teamB": "ILT20",
-        "teamAFlag": "https://i.ibb.co/fzz9JVjC/20261121-190150.png",
-        "teamBFlag": "https://i.ibb.co/fzz9JVjC/20261121-190150.png",
-        "eventName": "International League T20 2026",
-        "event_logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
-        "startTime": "2026-12-16 08:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhko4p0yqv/out/v1/dc84292187214ddc926d71c646a7c265/cenc.mpd",
-          "kid": "9306915bab41f18535fe2f98863609e8",
-          "key": "848c28eb429de04795f59657b3cbe89e",
-          "stream_id": "S_E12274C43A"
-        },
-        {
-          "channel_name": "TNT SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
-          "kid": "fa34fa8c90336dd528c7a23871cad1fe",
-          "key": "552a78d1aeb74f1650d68255c5749408",
-          "stream_id": "S_A8313FFB71"
-        },
-        {
-          "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rhko4p0yqv/out/v1/dc84292187214ddc926d71c646a7c265/cenc.mpd",
-          "kid": "9306915bab41f18535fe2f98863609e8",
-          "key": "848c28eb429de04795f59657b3cbe89e",
-          "stream_id": "S_FF223732B4"
-        },
-        {
-          "channel_name": "TAMASHA FHD",
-          "stream_url": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8",
-          "stream_id": "S_D67F4C22AC"
-        },
-        {
-          "channel_name": "SandBrix HD",
-          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8",
-          "stream_id": "S_1EB4DF4219"
-        },
-        {
-          "channel_name": "UNITE8 HIN HD",
-          "stream_url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
-          "stream_id": "S_E06810F730"
-        },
-        {
-          "channel_name": "ZEE ZEST (IND)",
-          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
-          "kid": "ffa2f9e64ca542f9a13f6ebc11292468",
-          "key": "ac0b546c754884618e5b2c2c986e4735",
-          "stream_id": "S_5EBEFD7192"
-        },
-        {
-          "channel_name": "UNITE SPORTS (IND)",
-          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
-          "kid": "bc07a988d49941908240015df4bcf1ce",
-          "key": "0e1aec6204677fe10f2aafaf92f43060",
-          "stream_id": "S_887E92FD84"
-        }
-      ],
-      "match_id": "M_4E5F001909"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "IND vs SL",
-      "eventInfo": {
-        "teamA": "IND",
-        "teamB": "SL",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
-        "eventName": "One Day International",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
-        "startTime": "2026-12-16 02:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd",
-          "kid": "4722382c52d4e27c56a0c59583d71573",
-          "key": "90174c2428c052854108140800fb7db0",
-          "stream_id": "S_E8EE8CF507"
-        },
-        {
-          "channel_name": "TNT SPORTS 2",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "kid": "f3df7843080ae743bf865dc5fdf64c68",
-          "key": "567c863bc12eb74788ea74888c042e1b",
-          "stream_id": "S_36182A8F63"
-        },
-        {
-          "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd",
-          "kid": "4722382c52d4e27c56a0c59583d71573",
-          "key": "90174c2428c052854108140800fb7db0",
-          "stream_id": "S_ABBB98E236"
-        },
-        {
-          "channel_name": "TAPMAD FHD",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-          "stream_id": "S_2D744FB87F"
-        },
-        {
-          "channel_name": "WILLOW2 FHD",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/wjrgh2e8g0/out/v1/0e0d283b028843aea7b583883bb12b41/cenc.mpd",
-          "kid": "ba1aa5b1269c8917f23e4bd6686f93ec",
-          "key": "292335548370995d4a0644cbf0b8511b",
-          "stream_id": "S_F115636EA5"
-        },
-        {
-          "channel_name": "HOTSTAR ENG [IND]",
-          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd",
-          "kid": "14d0c8ee09944c32bafea44a987d0000",
-          "key": "74d35f4034b14854bd3ca83dd3aa2fb1",
-          "stream_id": "S_A8E5C45515"
-        },
-        {
-          "channel_name": "HOTSTAR HIN [IND]",
-          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd",
-          "kid": "effcadcbcc634296a6cf65e231f10000",
-          "key": "569c794c69ea496e9ad1887f557ea4dc",
-          "stream_id": "S_9A3D8BBC40"
-        },
-        {
-          "channel_name": "SS SPORTS HD [IND]",
-          "stream_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/index.mpd",
-          "kid": "8e48435ba038548299ee73fef998535d",
-          "key": "b89d18e54ad2b5576c27c3259db19a3e",
-          "stream_id": "S_FC206357C1"
-        },
-        {
-          "channel_name": "FANCODE (IND)",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251161_english_hls_fdc063b21b37783_1ta-di_h264/index.m3u8",
-          "stream_id": "S_C065580641"
-        }
-      ],
-      "match_id": "M_41859AF4FA"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "IPL Auction 2027 vs IPL Auction 2027",
-      "eventInfo": {
-        "teamA": "IPL Auction 2027",
-        "teamB": "IPL Auction 2027",
-        "teamAFlag": "https://i.ibb.co/m5P7Gppw/20261216-001828.png",
-        "teamBFlag": "https://i.ibb.co/m5P7Gppw/20261216-001828.png",
-        "eventName": "IPL Auction 2027",
-        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b37e3d9-4d8c-4ba5-a01e-171518907b8e/2/HERO-16X9/en-US._UR1920,1080_SX1080_FMjpg_.jpeg",
-        "startTime": "2026-12-16 01:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "ok",
-          "stream_id": "S_F4835B3F18"
-        }
-      ],
-      "match_id": "M_3B70CAD45F"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
       "event_name": "NZ-W vs BAN-W",
       "eventInfo": {
         "teamA": "NZ-W",
@@ -461,42 +750,6 @@
     {
       "status": "UPCOMING",
       "Category": "Cricket",
-      "event_name": "SA-W vs IND-W",
-      "eventInfo": {
-        "teamA": "SA-W",
-        "teamB": "IND-W",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
-        "eventName": "One Day International",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
-        "startTime": "2026-12-16 02:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/pvstcta2yq/out/v1/748a869c9c8b43ae8130059077fd3eae/cenc.mpd",
-          "kid": "7532266ba8b41836e09f8d40ac434d55",
-          "key": "5c265424ef45b9270736d6002574071d",
-          "stream_id": "S_F395E4C0BB"
-        },
-        {
-          "channel_name": "SKY CRICKET FHD",
-          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8",
-          "stream_id": "S_DE7F4DC82C"
-        },
-        {
-          "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/pvstcta2yq/out/v1/748a869c9c8b43ae8130059077fd3eae/cenc.mpd",
-          "kid": "7532266ba8b41836e09f8d40ac434d55",
-          "key": "5c265424ef45b9270736d6002574071d",
-          "stream_id": "S_873DA4D678"
-        }
-      ],
-      "match_id": "M_AB81FD2F36"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
       "event_name": "SL-W vs AUS-W",
       "eventInfo": {
         "teamA": "SL-W",
@@ -519,28 +772,6 @@
     {
       "status": "UPCOMING",
       "Category": "Cricket",
-      "event_name": "THU vs STR",
-      "eventInfo": {
-        "teamA": "THU",
-        "teamB": "STR",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
-        "eventName": "Big Bash League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "startTime": "2026-12-16 02:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_2B06C98B10"
-        }
-      ],
-      "match_id": "M_638EFC3475"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
       "event_name": "U19 Asia Cup vs U19 Asia Cup",
       "eventInfo": {
         "teamA": "U19 Asia Cup",
@@ -549,84 +780,553 @@
         "teamBFlag": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
         "eventName": "Women's U19 Asia Cup",
         "event_logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/U19_Women's_Asia_Cup.png/250px-U19_Women's_Asia_Cup.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
-        "startTime": "2026-12-16 11:00:00 AM"
+        "startTime": "2026-12-18 11:00:00 AM"
       },
       "streams": [
         {
           "channel_name": "WILLOW FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hpu1bfldr6/out/v1/ed48baee3ef44a018168d27b4a6412b8/cenc.mpd",
-          "kid": "73525c8ac3d5143ba0da9543b2c89310",
-          "key": "af0812e2678ff842a5c68b452a227c78",
-          "stream_id": "S_6D2DD761FD"
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xftqp6egu8/out/v1/23c28c6648224c5e9eb752642d749532/cenc.mpd",
+          "kid": "f884ee8819dfda246b09f1b751ff1797",
+          "key": "4f25a404d1dc78e8fd1d7c8ffe685996",
+          "stream_id": "S_D1923D6B68"
         },
         {
           "channel_name": "STARZPLAY FHD",
           "stream_url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
           "kid": "0ae4f162eec3e6f2b580a5bf0f4a64d4",
           "key": "03483335db81cba5bbcf51b6d31196d9",
-          "stream_id": "S_6C301A2DE8"
+          "stream_id": "S_0D3BAFF64A"
         },
         {
           "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/hpu1bfldr6/out/v1/ed48baee3ef44a018168d27b4a6412b8/cenc.mpd",
-          "kid": "73525c8ac3d5143ba0da9543b2c89310",
-          "key": "af0812e2678ff842a5c68b452a227c78",
-          "stream_id": "S_1ACC278A7D"
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xftqp6egu8/out/v1/23c28c6648224c5e9eb752642d749532/cenc.mpd",
+          "kid": "f884ee8819dfda246b09f1b751ff1797",
+          "key": "4f25a404d1dc78e8fd1d7c8ffe685996",
+          "stream_id": "S_B98682335D"
         },
         {
           "channel_name": "SonyLiv (Asia)",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120308/criclive1512/ENG/master.m3u8",
-          "stream_id": "S_03DA07D613"
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/criclive1612/ENG/std_lrh-800300010.m3u8",
+          "stream_id": "S_F0116C7A24"
         },
         {
           "channel_name": "T SPORTS HD",
           "stream_url": "https://spchx.bondsplive.site/167590/logosp.webp",
-          "stream_id": "S_2AE16F0411"
+          "stream_id": "S_B748CDA439"
         },
         {
           "channel_name": "T SPORTS HD",
           "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8",
-          "stream_id": "S_76B21BCA83"
+          "stream_id": "S_83F8325AB0"
         }
       ],
-      "match_id": "M_FEF30126D4"
+      "match_id": "M_ACBDB9DD3E"
     },
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "ISL vs ISL",
+      "event_name": "Al-Fayha vs Al-Nassr",
       "eventInfo": {
-        "teamA": "ISL",
-        "teamB": "ISL",
-        "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "eventName": "Indian Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "startTime": "2026-12-16 05:30:00 PM"
+        "teamA": "Al-Fayha",
+        "teamB": "Al-Nassr",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/168094/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/23400/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "2026-12-16 10:00:00 PM"
       },
       "streams": [
         {
-          "channel_name": "SonyLiv (ENG)",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/footlive1412/ENG/master.m3u8",
-          "stream_id": "S_A40D12B5C3"
-        },
-        {
-          "channel_name": "SonyLiv (HIN)",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120299/footlive1412/HIN/master.m3u8",
-          "stream_id": "S_E2CB0A8FFA"
-        },
-        {
-          "channel_name": "SonyLiv (MAL)",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120307/footlive1412/MAL/master.m3u8",
-          "stream_id": "S_03AFA2F125"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/VEEEAAAQQQQA.m3u8",
-          "stream_id": "S_B1A977070E"
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8",
+          "stream_id": "S_7A3C3777F1"
         }
       ],
-      "match_id": "M_8F88556406"
+      "match_id": "M_14DB2BB493"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Arosa vs Atlético Madrid",
+      "eventInfo": {
+        "teamA": "Arosa",
+        "teamB": "Atlético Madrid",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/263549/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2836/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "2026-12-17 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8",
+          "stream_id": "S_BDE03D87B1"
+        }
+      ],
+      "match_id": "M_D50D2F01DD"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Bayern vs FC Barcelona",
+      "eventInfo": {
+        "teamA": "Bayern",
+        "teamB": "FC Barcelona",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5543/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/77889/image",
+        "eventName": "UEFA Women's Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
+        "startTime": "2026-12-17 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8",
+          "stream_id": "S_888C264DE9"
+        }
+      ],
+      "match_id": "M_6CDA02BA3B"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Castellón vs Albacete",
+      "eventInfo": {
+        "teamA": "Castellón",
+        "teamB": "Albacete",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5067/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2848/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "2026-12-17 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8",
+          "stream_id": "S_C01334272A"
+        }
+      ],
+      "match_id": "M_2E5A1FA962"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Crystal Palace vs Sunderland",
+      "eventInfo": {
+        "teamA": "Crystal Palace",
+        "teamB": "Sunderland",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/7/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/41/image",
+        "eventName": "EFL Cup",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",
+        "startTime": "2026-12-17 01:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8",
+          "stream_id": "S_0B03D6B1C8"
+        }
+      ],
+      "match_id": "M_6048556981"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Girona vs Alavé",
+      "eventInfo": {
+        "teamA": "Girona",
+        "teamB": "Alavés",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24264/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2885/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "2026-12-17 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8",
+          "stream_id": "S_A19055EE87"
+        }
+      ],
+      "match_id": "M_5A5173BC26"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "HB Køge vs Benfica",
+      "eventInfo": {
+        "teamA": "HB Køge",
+        "teamB": "Benfica",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/333128/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/297853/image",
+        "eventName": "UEFA Women's Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
+        "startTime": "2026-12-17 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8",
+          "stream_id": "S_1F3DA87428"
+        }
+      ],
+      "match_id": "M_AED8E5067A"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Inter vs Arsenal",
+      "eventInfo": {
+        "teamA": "Inter",
+        "teamB": "Arsenal",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/325685/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/26243/image",
+        "eventName": "UEFA Women's Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
+        "startTime": "2026-12-17 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8",
+          "stream_id": "S_BC47E34D1F"
+        }
+      ],
+      "match_id": "M_46EA10F814"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Liverpool vs Bournemouth",
+      "eventInfo": {
+        "teamA": "Liverpool",
+        "teamB": "Bournemouth",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/44/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/60/image",
+        "eventName": "EFL Cup",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",
+        "startTime": "2026-12-17 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8",
+          "stream_id": "S_48D194FAF6"
+        }
+      ],
+      "match_id": "M_668892E61C"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Lyonnes vs Häcken",
+      "eventInfo": {
+        "teamA": "Lyonnes",
+        "teamB": "Häcken",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/26245/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1889/image",
+        "eventName": "UEFA Women's Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
+        "startTime": "2026-12-17 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8",
+          "stream_id": "S_254A1BA709"
+        }
+      ],
+      "match_id": "M_E256836CB0"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Man City vs Austria Wien",
+      "eventInfo": {
+        "teamA": "Man City",
+        "teamB": "Austria Wien",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/142658/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/229911/image",
+        "eventName": "UEFA Women's Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
+        "startTime": "2026-12-17 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8",
+          "stream_id": "S_9A88744D69"
+        }
+      ],
+      "match_id": "M_EC9A5497EF"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Mirandés vs Deportivo",
+      "eventInfo": {
+        "teamA": "Mirandés",
+        "teamB": "Deportivo",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/35092/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2832/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "2026-12-17 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8",
+          "stream_id": "S_35DBA1CAA8"
+        }
+      ],
+      "match_id": "M_7648CDEDAD"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Napoli vs Fiorentina",
+      "eventInfo": {
+        "teamA": "Napoli",
+        "teamB": "Fiorentina",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2714/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2693/image",
+        "eventName": "Coppa Italia",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/328/image/dark",
+        "startTime": "2026-12-17 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8",
+          "stream_id": "S_6BE6CBC4BB"
+        }
+      ],
+      "match_id": "M_817CBB508F"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "OH Leuven vs Chelsea",
+      "eventInfo": {
+        "teamA": "OH Leuven",
+        "teamB": "Chelsea",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/178246/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/66768/image",
+        "eventName": "UEFA Women's Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
+        "startTime": "2026-12-17 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8",
+          "stream_id": "S_A8CAFFB510"
+        }
+      ],
+      "match_id": "M_ABAB66E5A6"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "PSG vs Juventu",
+      "eventInfo": {
+        "teamA": "PSG",
+        "teamB": "Juventus",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/55505/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/269824/image",
+        "eventName": "UEFA Women's Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
+        "startTime": "2026-12-17 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8",
+          "stream_id": "S_90133B2D80"
+        }
+      ],
+      "match_id": "M_F730169DEC"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "PSG vs Sundown",
+      "eventInfo": {
+        "teamA": "PSG",
+        "teamB": "Sundowns",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1644/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7665/image",
+        "eventName": "FIFA Intercontinental Cup",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23674/image/dark",
+        "startTime": "2026-12-16 10:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8",
+          "stream_id": "S_A33CAAAA1C"
+        }
+      ],
+      "match_id": "M_BC14EB4468"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "PSV vs Vitesse",
+      "eventInfo": {
+        "teamA": "PSV",
+        "teamB": "Vitesse",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2952/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2958/image",
+        "eventName": "Eurojackpot KNVB Beker",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/330/image/dark",
+        "startTime": "2026-12-17 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8",
+          "stream_id": "S_960EA793A3"
+        }
+      ],
+      "match_id": "M_9C53DF1052"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "R. Majadahonda vs Osasuna",
+      "eventInfo": {
+        "teamA": "R. Majadahonda",
+        "teamB": "Osasuna",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/202074/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2820/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "2026-12-17 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8",
+          "stream_id": "S_0E2AE3AD85"
+        }
+      ],
+      "match_id": "M_64B14019BC"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Reus vs Real Sociedad",
+      "eventInfo": {
+        "teamA": "Reus",
+        "teamB": "Real Sociedad",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/486292/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2824/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "2026-12-17 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8",
+          "stream_id": "S_D2C40B14B9"
+        }
+      ],
+      "match_id": "M_436E2C55D8"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Roma vs Real Madrid",
+      "eventInfo": {
+        "teamA": "Roma",
+        "teamB": "Real Madrid",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/301414/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/305051/image",
+        "eventName": "UEFA Women's Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
+        "startTime": "2026-12-17 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8",
+          "stream_id": "S_A5979575CC"
+        }
+      ],
+      "match_id": "M_B0C7D03E96"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Sant Andreu vs Valencia",
+      "eventInfo": {
+        "teamA": "Sant Andreu",
+        "teamB": "Valencia",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24363/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2828/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "2026-12-17 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8",
+          "stream_id": "S_41B0682CEE"
+        }
+      ],
+      "match_id": "M_F434885F29"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Servette FCCF vs Pari",
+      "eventInfo": {
+        "teamA": "Servette FCCF",
+        "teamB": "Paris",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/305811/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/264964/image",
+        "eventName": "UEFA Women's Champions League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
+        "startTime": "2026-12-17 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8",
+          "stream_id": "S_0EEF662AB9"
+        }
+      ],
+      "match_id": "M_F1AE916075"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Sporting vs Atletico",
+      "eventInfo": {
+        "teamA": "Sporting",
+        "teamB": "Atletico",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3001/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/35177/image",
+        "eventName": "Taça de Portugal",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",
+        "startTime": "2026-12-17 02:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8",
+          "stream_id": "S_ED7EEAA171"
+        }
+      ],
+      "match_id": "M_B15BD9517C"
     },
     {
       "status": "UPCOMING",
@@ -866,6 +1566,38 @@
     {
       "status": "UPCOMING",
       "Category": "Boxing",
+      "event_name": "WWE NXT vs WWE NXT",
+      "eventInfo": {
+        "teamA": "WWE NXT",
+        "teamB": "WWE NXT",
+        "teamAFlag": "https://i.ibb.co/jPMHTs55/20260310-202452.png",
+        "teamBFlag": "https://i.ibb.co/jPMHTs55/20260310-202452.png",
+        "eventName": "WWE NXT",
+        "event_logo": "https://i.ibb.co/4R6j8XK0/WWE-Logo-svg.png",
+        "startTime": "2026-12-23 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "WWE NXT HD",
+          "stream_url": "https://admin2.formaturamaxi.com.br/wwe.m3u8",
+          "stream_id": "S_AABA2B8407"
+        },
+        {
+          "channel_name": "WWE NXT ALT",
+          "stream_url": "https://admin2.formaturamaxi.com.br/wwealt.m3u8",
+          "stream_id": "S_18A8FAEA14"
+        },
+        {
+          "channel_name": "WWE NXT HD",
+          "stream_url": "ok",
+          "stream_id": "S_6DB3F0CAB8"
+        }
+      ],
+      "match_id": "M_25C99DC56C"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Boxing",
       "event_name": "WWE RAW vs WWE RAW",
       "eventInfo": {
         "teamA": "WWE RAW",
@@ -995,222 +1727,6 @@
     {
       "status": "UPCOMING",
       "Category": "Cricket",
-      "event_name": "IPL Auction Vs IPL Auction",
-      "eventInfo": {
-        "teamA": "IPL Auction",
-        "teamB": "IPL Auction",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQanNOkyYzS2NQvcxQnlnxvEAs-Go-XlpZUuTN6reN2rm59Qzoj8d_CRfFK&s=10",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQanNOkyYzS2NQvcxQnlnxvEAs-Go-XlpZUuTN6reN2rm59Qzoj8d_CRfFK&s=10",
-        "eventName": "IPL Auction 2027",
-        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQanNOkyYzS2NQvcxQnlnxvEAs-Go-XlpZUuTN6reN2rm59Qzoj8d_CRfFK&s=10",
-        "startTime": "2026-12-16 11:00:12 AM"
-      },
-      "streams": [],
-      "match_id": "M_66B18B85BF"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "Asia Cup Vs Asia Cup",
-      "eventInfo": {
-        "teamA": "Asia Cup",
-        "teamB": "Asia Cup",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-        "eventName": "Women's U19 Asia Cup",
-        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-        "startTime": "2026-12-16 11:00:39 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hpu1bfldr6/out/v1/ed48baee3ef44a018168d27b4a6412b8/cenc.mpd",
-          "kid": "73525c8ac3d5143ba0da9543b2c89310",
-          "key": "af0812e2678ff842a5c68b452a227c78",
-          "stream_id": "S_973BAA8DFE"
-        },
-        {
-          "channel_name": "STARZPLAY - AQ",
-          "stream_url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
-          "kid": "0ae4f162eec3e6f2b580a5bf0f4a64d4",
-          "key": "03483335db81cba5bbcf51b6d31196d9",
-          "stream_id": "S_AFC4E431FF"
-        },
-        {
-          "channel_name": "WILLOW - ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/hpu1bfldr6/out/v1/ed48baee3ef44a018168d27b4a6412b8/cenc.mpd",
-          "kid": "73525c8ac3d5143ba0da9543b2c89310",
-          "key": "af0812e2678ff842a5c68b452a227c78",
-          "stream_id": "S_B7B4BD4B81"
-        },
-        {
-          "channel_name": "SonyLiv",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120308/criclive1512/ENG/master.m3u8",
-          "stream_id": "S_E7D82394FB"
-        }
-      ],
-      "match_id": "M_7E481910B8"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "South Africa Women Vs India Women",
-      "eventInfo": {
-        "teamA": "South Africa Women",
-        "teamB": "India Women",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
-        "eventName": "One Day International, Women",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
-        "startTime": "2026-12-16 02:00:31 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jmgjdcga5e/out/v1/5b69217a4434448ba85eab7ea5759eb7/cenc.mpd",
-          "kid": "3afca093706d4f60b266a597f558db01",
-          "key": "39f371b255686f8bb20500ea8c2e2cd8",
-          "stream_id": "S_AC01067E87"
-        },
-        {
-          "channel_name": "WILLOW - ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jmgjdcga5e/out/v1/5b69217a4434448ba85eab7ea5759eb7/cenc.mpd",
-          "kid": "3afca093706d4f60b266a597f558db01",
-          "key": "39f371b255686f8bb20500ea8c2e2cd8",
-          "stream_id": "S_9FF5B69C90"
-        },
-        {
-          "channel_name": "SKY CRICKET - AQ",
-          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "stream_id": "S_41CC919B0D"
-        },
-        {
-          "channel_name": "A SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/a-sports/master.m3u8",
-          "stream_id": "S_39DA99B8FD"
-        },
-        {
-          "channel_name": "HOTSTAR - IN",
-          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd",
-          "stream_id": "S_2B3FF939DF"
-        }
-      ],
-      "match_id": "M_832761A7DC"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "Sydney Thunder Vs Adelaide Strikers",
-      "eventInfo": {
-        "teamA": "Sydney Thunder",
-        "teamB": "Adelaide Strikers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
-        "eventName": "Big Bash League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "startTime": "2026-12-16 02:15:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_6F6C2084B4"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "India Vs Sri Lanka",
-      "eventInfo": {
-        "teamA": "India",
-        "teamB": "Sri Lanka",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
-        "eventName": "One Day International",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
-        "startTime": "2026-12-16 02:30:18 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wjrgh2e8g0/out/v1/0e0d283b028843aea7b583883bb12b41/cenc.mpd",
-          "kid": "ba1aa5b1269c8917f23e4bd6686f93ec",
-          "key": "292335548370995d4a0644cbf0b8511b",
-          "stream_id": "S_D9F56039A3"
-        },
-        {
-          "channel_name": "WILLOW - ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/wjrgh2e8g0/out/v1/0e0d283b028843aea7b583883bb12b41/cenc.mpd",
-          "kid": "ba1aa5b1269c8917f23e4bd6686f93ec",
-          "key": "292335548370995d4a0644cbf0b8511b",
-          "stream_id": "S_D69DE1DA46"
-        },
-        {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "kid": "f3df7843080ae743bf865dc5fdf64c68",
-          "key": "567c863bc12eb74788ea74888c042e1b",
-          "stream_id": "S_A43F3E0378"
-        },
-        {
-          "channel_name": "DD SPORTS HD",
-          "stream_url": "https://ottlive.dishhome.com.np/protected/jATOzZkB0RDJ74Ryniuo/dash/manifest.mpd",
-          "kid": "e13ae85417414468842cf8de441822af",
-          "key": "978d6d696c8b097bc86e7b92b9e43c96",
-          "stream_id": "S_790FD520CD"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-          "stream_id": "S_1CC6EED485"
-        },
-        {
-          "channel_name": "HOTSTAR HIN - IN",
-          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd?",
-          "kid": "effcadcbcc634296a6cf65e231f10000",
-          "key": "569c794c69ea496e9ad1887f557ea4dc",
-          "stream_id": "S_0D95A345ED"
-        },
-        {
-          "channel_name": "HOTSTAR ENG - IN",
-          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd?",
-          "kid": "14d0c8ee09944c32bafea44a987d0000",
-          "key": "74d35f4034b14854bd3ca83dd3aa2fb1",
-          "stream_id": "S_1E494EF52B"
-        },
-        {
-          "channel_name": "JIO HOTSTAR - IN",
-          "stream_url": "https://jcevents.hotstar.com/bpk-tv/3e2fc1dd48093e6be356a1120c941e84/JioHotstar/3e2fc1dd48093e6be356a1120c941e84.m3u8",
-          "stream_id": "S_8B38068144"
-        },
-        {
-          "channel_name": "START SPORTS - IN",
-          "stream_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/index.mpd?",
-          "stream_id": "S_05F072CD15"
-        },
-        {
-          "channel_name": "FANCODE - IN",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251161_english_hls_fdc063b21b37783_1ta-di_h264/index.m3u8",
-          "stream_id": "S_AE59C4B1F5"
-        }
-      ],
-      "match_id": "M_CDF439C616"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Al-Fateh Vs Al-Kholood",
-      "eventInfo": {
-        "teamA": "Al-Fateh",
-        "teamB": "Al-Kholood",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/56023/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/269199/image",
-        "eventName": "Saudi Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "startTime": "2026-12-16 08:30:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_C2CDC79462"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
       "event_name": "ILT T20 Vs ILT T20",
       "eventInfo": {
         "teamA": "ILT T20",
@@ -1221,7 +1737,55 @@
         "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
         "startTime": "2026-12-16 08:30:41 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sxmlj6mksv/out/v1/a28e7fc8fe36481080877fb6290fcaef/cenc.mpd",
+          "kid": "24b8bcb5d7e3e611bf37b2456a84aa62",
+          "key": "c3d719d8ba91f446b9adcb172ec71dc3",
+          "stream_id": "S_07F7960A49"
+        },
+        {
+          "channel_name": "TNT SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "kid": "f3df7843080ae743bf865dc5fdf64c68",
+          "key": "567c863bc12eb74788ea74888c042e1b",
+          "stream_id": "S_CABCD240F8"
+        },
+        {
+          "channel_name": "FANCODE - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
+          "key": "f2886951de89b084ef21e4281ec20ab6",
+          "stream_id": "S_3F65F88413"
+        },
+        {
+          "channel_name": "WILLOW - ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sxmlj6mksv/out/v1/a28e7fc8fe36481080877fb6290fcaef/cenc.mpd",
+          "kid": "24b8bcb5d7e3e611bf37b2456a84aa62",
+          "key": "c3d719d8ba91f446b9adcb172ec71dc3",
+          "stream_id": "S_685443E62E"
+        },
+        {
+          "channel_name": "TEN SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "stream_id": "S_A3C604F425"
+        },
+        {
+          "channel_name": "ZEE ZEST - IN",
+          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
+          "kid": "ffa2f9e64ca542f9a13f6ebc11292468",
+          "key": "ac0b546c754884618e5b2c2c986e4735",
+          "stream_id": "S_2162B27E02"
+        },
+        {
+          "channel_name": "UNITE8 SPORTS - IN",
+          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
+          "kid": "bc07a988d49941908240015df4bcf1ce",
+          "key": "0e1aec6204677fe10f2aafaf92f43060",
+          "stream_id": "S_7D11E57BC8"
+        }
+      ],
       "match_id": "M_C8B86A30FC"
     },
     {
@@ -1237,24 +1801,14 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
         "startTime": "2026-12-16 08:45:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "CRICFy LIVE",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel16.m3u8?",
+          "stream_id": "S_F045F45660"
+        }
+      ],
       "match_id": "M_B6B88D1F6D"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Al-Fayha Vs Al-Nassr",
-      "eventInfo": {
-        "teamA": "Al-Fayha",
-        "teamB": "Al-Nassr",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/168094/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/23400/image",
-        "eventName": "Saudi Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "startTime": "2026-12-16 10:00:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_5C31273E84"
     },
     {
       "status": "UPCOMING",
@@ -1323,22 +1877,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Crystal Palace Vs Sunderland",
-      "eventInfo": {
-        "teamA": "Crystal Palace",
-        "teamB": "Sunderland",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/7/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/41/image",
-        "eventName": "EFL Cup",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",
-        "startTime": "2026-12-17 01:30:00 AM"
-      },
-      "streams": [],
-      "match_id": "M_E98844CA83"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Arosa SC Vs Atlético Madrid",
       "eventInfo": {
         "teamA": "Arosa SC",
@@ -1383,38 +1921,6 @@
       },
       "streams": [],
       "match_id": "M_F95E6BEB38"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "HB Køge Vs Benfica",
-      "eventInfo": {
-        "teamA": "HB Køge",
-        "teamB": "Benfica",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/333128/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/297853/image",
-        "eventName": "UEFA Women's Champions League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
-        "startTime": "2026-12-17 02:00:00 AM"
-      },
-      "streams": [],
-      "match_id": "M_0B6624703D"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Inter Vs Arsenal",
-      "eventInfo": {
-        "teamA": "Inter",
-        "teamB": "Arsenal",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/325685/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/26243/image",
-        "eventName": "UEFA Women's Champions League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
-        "startTime": "2026-12-17 02:00:00 AM"
-      },
-      "streams": [],
-      "match_id": "M_E421A495A2"
     },
     {
       "status": "UPCOMING",
@@ -1721,6 +2227,22 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Los Angeles Chargers Vs San Francisco 49ers",
+      "eventInfo": {
+        "teamA": "Los Angeles Chargers",
+        "teamB": "San Francisco 49ers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4429/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4389/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "2026-12-18 07:15:00 AM"
+      },
+      "streams": [],
+      "match_id": "M_BEAC0DB015"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "Sri Lanka Women Vs Australia Women",
       "eventInfo": {
@@ -1742,6 +2264,49 @@
         }
       ],
       "match_id": "M_FA5E3E19F6"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "Asia Cup Vs Asia Cup",
+      "eventInfo": {
+        "teamA": "Asia Cup",
+        "teamB": "Asia Cup",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+        "eventName": "Women's U19 Asia Cup",
+        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+        "startTime": "2026-12-18 11:00:01 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d6zt2okqzg/out/v1/667a947d3c014535b5da31de7afcea61/cenc.mpd",
+          "kid": "d56f1a8deb6c90044c22adfc8efce24e",
+          "key": "69ea1bc6782dd56542d5b72f46795cb8",
+          "stream_id": "S_61520FBE58"
+        },
+        {
+          "channel_name": "STARZPLAY - AQ",
+          "stream_url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
+          "kid": "0ae4f162eec3e6f2b580a5bf0f4a64d4",
+          "key": "03483335db81cba5bbcf51b6d31196d9",
+          "stream_id": "S_9F0925400D"
+        },
+        {
+          "channel_name": "WILLOW - ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/d6zt2okqzg/out/v1/667a947d3c014535b5da31de7afcea61/cenc.mpd",
+          "kid": "d56f1a8deb6c90044c22adfc8efce24e",
+          "key": "69ea1bc6782dd56542d5b72f46795cb8",
+          "stream_id": "S_6C81192F1E"
+        },
+        {
+          "channel_name": "SonyLiv",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/criclive1612/ENG/master.m3u8",
+          "stream_id": "S_DF41190BE9"
+        }
+      ],
+      "match_id": "M_0730D0B170"
     },
     {
       "status": "UPCOMING",
@@ -1874,6 +2439,59 @@
     {
       "status": "ENDED",
       "Category": "Cricket",
+      "event_name": "THU vs STR",
+      "eventInfo": {
+        "teamA": "THU",
+        "teamB": "STR",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
+        "eventName": "Big Bash League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "startTime": "2026-12-16 02:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cr3dslzwft/out/v1/f82f91d32acc42e98bdfc1a92dde36ca/cenc.mpd",
+          "kid": "8c114d6641c688fdab83fe7f9b68f38e",
+          "key": "62e4e761a1ecb5cc365776e3a173ad97",
+          "stream_id": "S_4B5FD4F331"
+        },
+        {
+          "channel_name": "FANCODE FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
+          "key": "f2886951de89b084ef21e4281ec20ab6",
+          "stream_id": "S_14173E8D26"
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/cr3dslzwft/out/v1/f82f91d32acc42e98bdfc1a92dde36ca/cenc.mpd",
+          "kid": "8c114d6641c688fdab83fe7f9b68f38e",
+          "key": "62e4e761a1ecb5cc365776e3a173ad97",
+          "stream_id": "S_C350DFF412"
+        },
+        {
+          "channel_name": "SandBrix HD",
+          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
+          "stream_id": "S_2B1F1F5C43"
+        },
+        {
+          "channel_name": "TEN SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "stream_id": "S_151D397642"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/AAAAq.m3u8",
+          "stream_id": "S_7A4FE66874"
+        }
+      ],
+      "match_id": "M_638EFC3475"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Cricket",
       "event_name": "WI-W vs PAK-W",
       "eventInfo": {
         "teamA": "WI-W",
@@ -1917,171 +2535,24 @@
     {
       "status": "ENDED",
       "Category": "Football",
-      "event_name": "Al-Ahli vs Al-Ettifaq",
+      "event_name": "Borneo vs Ratchaburi",
       "eventInfo": {
-        "teamA": "Al-Ahli",
-        "teamB": "Al-Ettifaq",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34469/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/34318/image",
-        "eventName": "Saudi Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "startTime": "2026-12-15 11:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN SPORTS FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1n3jgxlyk1/out/v1/7ce83b190c1c48969034e6da54967c04/cenc.mpd",
-          "kid": "6bf4ffc0b04bec7fdc5a1ff3ecbdc0f3",
-          "key": "226d91d0f5d57be6912494394b7abc01",
-          "stream_id": "S_9E155D179D"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/UFFFAAA.m3u8",
-          "stream_id": "S_15B41A7FEE"
-        }
-      ],
-      "match_id": "M_AACDF78600"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Al-Hazem vs Al-Qadsiah",
-      "eventInfo": {
-        "teamA": "Al-Hazem",
-        "teamB": "Al-Qadsiah",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/168086/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/56027/image",
-        "eventName": "Saudi Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "startTime": "2026-12-15 08:50:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "FOX DEPORTES FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-          "kid": "d1a163914db8ffad2c3e94f979896a0d",
-          "key": "9728800a3959aafdd5b0bcfbf3768811",
-          "stream_id": "S_AC0695BA1F"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.59/hls/NDDDAAAaA.m3u8",
-          "stream_id": "S_B789825646"
-        }
-      ],
-      "match_id": "M_4491582C61"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Antequera vs Villarreal",
-      "eventInfo": {
-        "teamA": "Antequera",
-        "teamB": "Villarreal",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/24323/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2819/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "2026-12-16 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN SPORTS FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oreeiwkz9c/out/v1/eef46c5a493a44ceae447801b21fe8cf/cenc.mpd",
-          "kid": "3ac43001e4f34af8cadbe2617d3e83fd",
-          "key": "32b51a972110ad4b9db20abedc5ede80",
-          "stream_id": "S_77FC069196"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://hdl4.hzzdkj.cn/live/46503855.m3u8",
-          "stream_id": "S_E2168A749F"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.43/hls/FOOOQQQQ.m3u8",
-          "stream_id": "S_F3D0F72A47"
-        }
-      ],
-      "match_id": "M_E58DB55EB6"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Barnsley vs MK Don",
-      "eventInfo": {
-        "teamA": "Barnsley",
-        "teamB": "MK Dons",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/23/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4/image",
-        "eventName": "League One",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-        "startTime": "2026-12-16 01:45:00 AM"
+        "teamA": "Borneo",
+        "teamB": "Ratchaburi",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/189945/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/85743/image",
+        "eventName": "ASEAN Club Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",
+        "startTime": "2026-12-16 06:00:00 PM"
       },
       "streams": [
         {
           "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.43/hls/FOOO.m3u8",
-          "stream_id": "S_0796CB8246"
+          "stream_url": "http://193.47.62.41/hls/JRRRAAAAA.m3u8",
+          "stream_id": "S_5F6B020265"
         }
       ],
-      "match_id": "M_90C5C71C94"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Bologna vs Palermo",
-      "eventInfo": {
-        "teamA": "Bologna",
-        "teamB": "Palermo",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2685/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2715/image",
-        "eventName": "Coppa Italia",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/328/image/dark",
-        "startTime": "2026-12-16 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/clg3t7fktp/out/v1/90ec3ab4b43b40509894572f998a0f59/cenc.mpd",
-          "kid": "62a58dda431725e24849538880615ca3",
-          "key": "d9a0d5ba4b38380f0be2f7c4ab63e154",
-          "stream_id": "S_012D46600D"
-        },
-        {
-          "channel_name": "FUBO SPORTS FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
-          "kid": "65f9ed4580a4af3c117a339c44cdfe3b",
-          "key": "3e7d40c4b2ca331fe48bd65acae439d7",
-          "stream_id": "S_6280DFD5DE"
-        },
-        {
-          "channel_name": "D SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-          "kid": "f836853d8eac19446ed9535f5fc568b1",
-          "key": "b3bc5ef00602b29abac7e482d3d9fbf3",
-          "stream_id": "S_324BACCAFB"
-        },
-        {
-          "channel_name": "DAZN DE FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fw21hw16wn/out/v1/e4bc1d6725fc4b4ca7a78df3488f5f7f/cenc.mpd",
-          "kid": "710e667229ad748adcb86b98d8b82169",
-          "key": "4ba55f69bb80b49567b561788bde3b7c",
-          "stream_id": "S_6522BB21A1"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://hdl4.hzzdkj.cn/live/54462271.m3u8",
-          "stream_id": "S_7FFC4B99AE"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.43/hls/FOOOQQQ.m3u8",
-          "stream_id": "S_33FC6576BE"
-        }
-      ],
-      "match_id": "M_BAC38469FE"
+      "match_id": "M_703EB674A6"
     },
     {
       "status": "ENDED",
@@ -2117,65 +2588,24 @@
     {
       "status": "ENDED",
       "Category": "Football",
-      "event_name": "Cartagena vs Sevilla",
+      "event_name": "Công An HCMC vs Kuching",
       "eventInfo": {
-        "teamA": "Cartagena",
-        "teamB": "Sevilla",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/24329/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2833/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "2026-12-16 02:00:00 AM"
+        "teamA": "Công An HCMC",
+        "teamB": "Kuching",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/33120/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/338334/image",
+        "eventName": "ASEAN Club Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",
+        "startTime": "2026-12-16 05:00:00 PM"
       },
       "streams": [
         {
-          "channel_name": "DAZN SPORTS FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ch9tdmh552/out/v1/5133e1c727b84960b5bc03542a526272/cenc.mpd",
-          "kid": "ed6b8f48d8de00408bc0f9b948aaa091",
-          "key": "eb34761f1bd2a9ee0ba4d873264749f2",
-          "stream_id": "S_F1BF97D263"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://hdl4.hzzdkj.cn/live/02354520.m3u8",
-          "stream_id": "S_0321EEF96F"
-        },
-        {
           "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.43/hls/FOOOQQQQA.m3u8",
-          "stream_id": "S_6E4073CD1C"
+          "stream_url": "http://193.47.62.41/hls/JRRRAA.m3u8",
+          "stream_id": "S_2EEEDD1046"
         }
       ],
-      "match_id": "M_7067AAA5C8"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Doncaster vs Oxford Utd",
-      "eventInfo": {
-        "teamA": "Doncaster",
-        "teamB": "Oxford Utd",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/84/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/95/image",
-        "eventName": "League One",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-        "startTime": "2026-12-16 01:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "CBS GOLAZO FHD",
-          "stream_url": "https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-          "kid": "d9623774ac5c8c351aafe97c5fe70267",
-          "key": "5164e6d05164a2d65fa8fcc962aa4861",
-          "stream_id": "S_3C4DF06B71"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.43/hls/FOOOQ.m3u8",
-          "stream_id": "S_C80176038B"
-        }
-      ],
-      "match_id": "M_B335BFC06E"
+      "match_id": "M_9357155ECA"
     },
     {
       "status": "ENDED",
@@ -2218,180 +2648,24 @@
     {
       "status": "ENDED",
       "Category": "Football",
-      "event_name": "Europa vs Málaga",
+      "event_name": "Manila Digger vs Buriram",
       "eventInfo": {
-        "teamA": "Europa",
-        "teamB": "Málaga",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/135672/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2830/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "2026-12-16 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "FANCODE FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "kid": "59410808ba6e9198106152d447b84b3b",
-          "key": "06cdafdbc983147a5e19f6f3fac21e47",
-          "stream_id": "S_4ECB367EC8"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel12.m3u8",
-          "stream_id": "S_2E1FF91452"
-        }
-      ],
-      "match_id": "M_DD74BC6799"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Man City vs Bradford",
-      "eventInfo": {
-        "teamA": "Man City",
-        "teamB": "Bradford",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/17/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/22/image",
-        "eventName": "EFL Cup",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",
-        "startTime": "2026-12-16 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fprczoglxo/out/v1/23efc1e05cf84aeebbd5156bacf83fbf/cenc.mpd",
-          "kid": "73635617e976c60b6c6cd1627a5deece",
-          "key": "35c6ed229f811509916e6ff9836d2265",
-          "stream_id": "S_002A5DB366"
-        },
-        {
-          "channel_name": "beIN ENGLISH FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "kid": "7995c724a13748ed970840a8ab5bb9b3",
-          "key": "67bdaf1e2175b9ff682fcdf0e2354b1e",
-          "stream_id": "S_9A53DB57F6"
-        },
-        {
-          "channel_name": "FANCODE FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
-          "key": "f2886951de89b084ef21e4281ec20ab6",
-          "stream_id": "S_3BD00C7912"
-        },
-        {
-          "channel_name": "SKY SPORTS PL FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-          "kid": "1106fb025da5b31657618344099c6c14",
-          "key": "788284538616a73b56214e90196a6e0f",
-          "stream_id": "S_113820BD38"
-        },
-        {
-          "channel_name": "SKY FOOTBALL HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62673/load-playlist-multi",
-          "stream_id": "S_33BBDE68ED"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://hdl4.hzzdkj.cn/live/73873881.m3u8",
-          "stream_id": "S_50B9E87314"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.50/hls/KRRR.m3u8",
-          "stream_id": "S_9FA7AEC594"
-        }
-      ],
-      "match_id": "M_801E696F30"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Peterborough Utd vs Notts County",
-      "eventInfo": {
-        "teamA": "Peterborough Utd",
-        "teamB": "Notts County",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/54/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/56/image",
-        "eventName": "League One",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-        "startTime": "2026-12-16 01:45:00 AM"
+        "teamA": "Manila Digger",
+        "teamB": "Buriram",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/512469/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34218/image",
+        "eventName": "ASEAN Club Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",
+        "startTime": "2026-12-16 05:00:00 PM"
       },
       "streams": [
         {
           "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.43/hls/FOOOQQ.m3u8",
-          "stream_id": "S_9474844272"
+          "stream_url": "http://193.47.62.41/hls/JRRRAAA.m3u8",
+          "stream_id": "S_9E2AD0DA80"
         }
       ],
-      "match_id": "M_676B65F913"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Real Zaragoza vs Barcelona",
-      "eventInfo": {
-        "teamA": "Real Zaragoza",
-        "teamB": "Barcelona",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2815/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2817/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "2026-12-16 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PREMIER SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-          "kid": "1444f4235529f183f0a5a486befe9cdb",
-          "key": "e5e3fec67a1bb3472a2089c8a0a2557f",
-          "stream_id": "S_4617FA953A"
-        },
-        {
-          "channel_name": "TVE La 1 ES FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c7di7zkdor/out/v1/f7d5b356e048494a8325563e8916d50b/cenc.mpd",
-          "kid": "745cd6ec34a58f2f7ac2af35dc3da6d2",
-          "key": "ae008f1e47e6567fe4201a6ff8f1ae54",
-          "stream_id": "S_F8CD6CC27B"
-        },
-        {
-          "channel_name": "DAZN DE FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tjmqhe0orj/out/v1/ef2e008f372e4ee4ba61a8040ae1a5d7/cenc.mpd",
-          "kid": "79393b2a1456a6fd374898c7a6866294",
-          "key": "8ad8654ed8796f94918509fbfc2cd733",
-          "stream_id": "S_11CF0DCE9A"
-        },
-        {
-          "channel_name": "FANCODE FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "kid": "59410808ba6e9198106152d447b84b3b",
-          "key": "06cdafdbc983147a5e19f6f3fac21e47",
-          "stream_id": "S_90AB9972B1"
-        },
-        {
-          "channel_name": "ESPN DEPORTES FHD",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "kid": "65cb9621899ef1b3815e01f9d441aa9f",
-          "key": "a4fa4d7cb0525057990cd5a34802b0e7",
-          "stream_id": "S_4BCDD6B6F0"
-        },
-        {
-          "channel_name": "LaLiga HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62675/load-playlist-multi",
-          "stream_id": "S_BA81384C96"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://hdl4.hzzdkj.cn/live/89148898.m3u8",
-          "stream_id": "S_F6E857627E"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.50/hls/KRRRA.m3u8",
-          "stream_id": "S_5A90240267"
-        }
-      ],
-      "match_id": "M_A6EE1278EF"
+      "match_id": "M_588EEBCCD2"
     },
     {
       "status": "ENDED",
@@ -2435,54 +2709,6 @@
         }
       ],
       "match_id": "M_69020F1FB5"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Zamora vs Real Beti",
-      "eventInfo": {
-        "teamA": "Zamora",
-        "teamB": "Real Betis",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/24379/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2816/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "2026-12-16 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PREMIER SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "kid": "1a5df53609ebc9857898c490f4724918",
-          "key": "77f62980d582ec541280796acf8b2d19",
-          "stream_id": "S_98EBCC8BE3"
-        },
-        {
-          "channel_name": "FANCODE FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
-          "key": "f2886951de89b084ef21e4281ec20ab6",
-          "stream_id": "S_767F082B16"
-        },
-        {
-          "channel_name": "DAZN DE FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pxa7i435wx/out/v1/19fb6a17a83548aa9ab6014096bd1c29/cenc.mpd",
-          "kid": "e5fc34cf4871a43ad094eaa9c26b959b",
-          "key": "13d47a3571c167350b6803d64203a182",
-          "stream_id": "S_25E137A975"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-6.m3u8",
-          "stream_id": "S_6C65728C8D"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/DYYYA.m3u8",
-          "stream_id": "S_D38338791F"
-        }
-      ],
-      "match_id": "M_734015BE48"
     },
     {
       "status": "ENDED",
@@ -2657,28 +2883,6 @@
     },
     {
       "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Real Madrid vs Bayern",
-      "eventInfo": {
-        "teamA": "Real Madrid",
-        "teamB": "Bayern",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3540/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/26071/image",
-        "eventName": "Euroleague",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
-        "startTime": "2026-12-16 01:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.43/hls/LSSSSAAAQ.m3u8",
-          "stream_id": "S_ABBCC51541"
-        }
-      ],
-      "match_id": "M_53D5A11E12"
-    },
-    {
-      "status": "ENDED",
       "Category": "Boxing",
       "event_name": "TNA iMPACT vs TNA iMPACT",
       "eventInfo": {
@@ -2698,37 +2902,6 @@
         }
       ],
       "match_id": "M_B3A73A37B2"
-    },
-    {
-      "status": "ENDED",
-      "Category": "American football",
-      "event_name": "Tulsa vs Kennesaw St.",
-      "eventInfo": {
-        "teamA": "Tulsa",
-        "teamB": "Kennesaw St.",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4373/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/296494/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "2026-12-16 04:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "kid": "14eeabf30c14b7fbf3008c03099ce011",
-          "key": "17d2ac8dbc5429bd70af3433aa12158d",
-          "stream_id": "S_116A8ECE89"
-        },
-        {
-          "channel_name": "ESPN DEPORTES FHD",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "kid": "65cb9621899ef1b3815e01f9d441aa9f",
-          "key": "a4fa4d7cb0525057990cd5a34802b0e7",
-          "stream_id": "S_3EB47EA528"
-        }
-      ],
-      "match_id": "M_4BD5882F29"
     }
   ]
 }
