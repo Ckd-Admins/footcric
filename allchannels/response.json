@@ -822,5 +822,13 @@
         "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
         "k1": "1106fb025da5b31657618344099c6c14",
         "k2": "788284538616a73b56214e90196a6e0f"
+    },
+    {
+        "id": "willow_bbl",
+        "name": "Willow BBL",
+        "Bearer": null,
+        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/enc/yhzqmu3yn7/out/v1/69638095c464448a8dfa9ab707efdfed/cenc.mpd",
+        "k1": "a4f9e2beead42048d161b0866da9a760",
+        "k2": "3b825e261502127f578e651dace95e20"
     }
 ]
