@@ -107,9 +107,9 @@
         "id": "skynz1",
         "name": "Sky Sport NZ 1",
         "Bearer": null,
-        "url": "https://dice-live-oc.akamaized.net/hdntl=exp=1792921167~acl=*dash%2flive%2f2093703%2f219026-335438%2f*!*dash%2flive%2f2093703-b%2f219026-335438-b%2f*!%2fv1%2fdashsegment%2f*~id=918353fd-1db0-43cd-98a9-45609139e1ab~data=hdntl,dWlkPTMzMDE1MHxkY2Uuc2t5bnomc3JjPWRnZSZpcD0xMDQuMjMuMjM1LjgmZXhwPTE3OTI5MjExODYmZWlkPTIxOTAyNiZjaWQ9ZGNlLnNreW56Jm9pZD0zMTgmdHlwZT1MSVZF~hmac=7e6f7cf1590ae6f162c3f76544c3ef8df3412260d982afec4b60c338ff7347ba/dash/live/2093703/219026-335438/manifest-d.mpd",
-        "k1": "7db0b12efd924bd6b2dec96873bae8ad",
-        "k2": "02c4790fd05d4bea838c78af53a31bfe"
+        "url": "https://dice-live-oc.akamaized.net/hdntl=exp=1797497071~acl=*dash%2flive%2f2093797%2f219026-341980%2f*!*dash%2flive%2f2093797-b%2f219026-341980-b%2f*!%2fv1%2fdashsegment%2f*~id=0d0ca650-c388-448f-8cd9-5b557c0d8df1~data=hdntl,dWlkPTMzMDE1MHxkY2Uuc2t5bnomc3JjPWRnZSZpcD0xNzIuNjkuMC4xNTUmZXhwPTE3OTc0OTcxMDAmZWlkPTIxOTAyNiZjaWQ9ZGNlLnNreW56Jm9pZD0zMTgmdHlwZT1MSVZFJmRhcD0w~hmac=1751e71e799402d4ac4ee5bace3bedb0a82d711f2004a3bb8000d82b1b3e7a2f/dash/live/2093797/219026-341980/manifest-d.mpd",
+        "k1": "25e014e933b441c9a96fa35f422be951",
+        "k2": "7b840be6e72347c484018232ac80a85a"
     },
     {
         "id": "skynz2",
@@ -262,14 +262,6 @@
         "url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svchd14/dth.mpd",
         "k1": "7a44a63718ed3be49e10cf2b51a4cd74",
         "k2": "e3e3535e59d08a97b97bd2ca449583b4"
-    },
-    {
-        "id": "Ios",
-        "name": "Ios",
-        "Bearer": null,
-        "url": "https://cdn-vl-gcp-bornan-e-01.vos360.video/Content/LiveEvent/cdc606f3-5f51-4cd4-a881-2edbbbf868e5/HLS_ENC/index.m3u8",
-        "k1": null,
-        "k2": null
     },
     {
         "id": "willowsports",
@@ -627,9 +619,9 @@
         "id": "willow_n",
         "name": "Willow",
         "Bearer": null,
-        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/5wwmuntwpm/out/v1/77786834afad483ba874096a25189d6c/cenc.mpd",
-        "k1": "b2d98b78521fa2008e1eb0422a441346",
-        "k2": "6b216e3bf0481768548f07e2001597e4"
+        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd",
+        "k1": "cd502992984f0196acf899b6979489c9",
+        "k2": "ea0e1fe8b328277c5db17d6008b697a7"
     },
     {
         "id": "hls",
@@ -787,7 +779,7 @@
         "id": "autv",
         "name": "AUS TV",
         "Bearer": null,
-        "url": "https://host-64-235-250-99.contentfabric.io/qlibs/ilibBFVVnZD2HsyW1Rmi5atMjddq2NQ/q/hq__2MJQ3oJAn8dukDJTdUryeyduJA9XVwyio7qgKowcs5uh2MnfiEgDmPT44gwhi8sg3BFSKFXrkd9V/rep/playout/default/hls-aes128/playlist.m3u8?authorization=acssjc9GqKQhD4zgqPicqVYwswYaABaCB3jwPAVvkLx1EL32F2KP8DFeqn44MqnMRhyb3p6Wpqeusjeicq8xNzCTPcJ7BL1QnMsoqBMdBQQ2Rf5pqiKHyzRJXH7YqGAtwX5xUnwwkRXHzRnH5XGPPt754h4jDns8muXs4NJ8jNe7LrtbKsjbyqZrD4KBXZDdW8bd5snaakLojDTsTdN8bSFtRmptuLfjxcZnm6MeWtsooShecHSWN9gTEfftm9EpmSZoKg9ndKURd3nwe5eS6AvSJfEL6AyQQi9EcSTEoAYpfWFP8zt4VF9yLd7CrUoMyRvNRjeCUgYThtBdNjJuMHKhK66Y3sASuAYfxNC1dL7enmuk8pbWhJ5ZqvGjhcns48NfPqK485rCSiQyFMyRFJaoGABnJJzSYJnSZys4F1p4hvbQwF2SMoh5aRQJ9rcNF6R4HSrr1qVjesjFoGvcSV3reXYWao1J89yJ2hsZkvs6nQcCDrSVyEjHc4zsY4MDDsPYaB7tPFxVGZZmmojfu156r1pc8sjPb2yna1oMCexRoqyLxwWd8iytJ3jyBGrgxrxtz58NrDVaBWJik2a&sid=F912B1DAB919",
+        "url": "https://host-64-235-250-99.contentfabric.io/qlibs/ilibBFVVnZD2HsyW1Rmi5atMjddq2NQ/q/hq__sSX1wvdQtUgMYmfAVu1JqnbXS7q9oHKBYdj5hB6cgmtg8mbawzv5sjKenVwGxRqfMFF1MMT8kJk/rep/playout/default/hls-aes128/playlist.m3u8?authorization=acssjcYkMji5PXovHewAUBPocPCMN1a2muDeFRGTBNndfgU4oAoEXptZpN4Xq589GieNbjAa9zMtRuCAiY6F1kSX9cSSuaptJKxHHUy56nzEXZPZtqDzD28d88NGwEgoF9Jk3z7AFUTtSgJErUnehWtwyNXLp6AK8BGWAKkrnTTfQvV3S57BW7eEKMAss2Sc782JQB9TweRt8JXovyueBfPYXZGrEA87G7e1AJgXNAnVG69gFYhv377fBkq6kQAJzML4wMFH8Pc7xXjrXWDEeJRhCSQXHzpcL13cD6scDkeueJsVMdHPjkwUtD5NUuPJYWMpDyHTXyaREzhyZxSZ9yLmftEVyS3xsGkx3qf5ijiyfGVD67A674iWcXqLjUkXd1FLWsC1obpdq1fgLRnS9tD2EJkQE5Ma2j7JkXZTTBrLG6XnkiEG74npsk4QyXh8BtxeTFsTAQLdBmUwk5CRjRqfHZmfhJ2jGNsxP3aX4h5Y8C4xxt4MWQ6u5SQ4BXfJX1BYmZbyaAgXFjTRWTq2JD3qr2Y8C5jeeKsfUDJex4NqhdkZ3B8N2wA9iCj1mA6XhuZnLAeJuTffd16tJj5x&sid=1CB5C4AA8990",
         "k1": null,
         "k2": null
     },
@@ -830,5 +822,29 @@
         "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/enc/yhzqmu3yn7/out/v1/69638095c464448a8dfa9ab707efdfed/cenc.mpd",
         "k1": "a4f9e2beead42048d161b0866da9a760",
         "k2": "3b825e261502127f578e651dace95e20"
+    },
+    {
+        "id": "willow_womens",
+        "name": "Willow Womens",
+        "Bearer": null,
+        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/fxasfgzp1r/out/v1/1745c8759f9e4baca74e9b93b687520c/cenc.mpd",
+        "k1": "8aa1a32d572bc6b01d6c63ec5e6be0e5",
+        "k2": "b65ce3f2a8e1d0c0b888a3f0f1ea6329"
+    },
+    {
+        "id": "willow_men",
+        "name": "Willow Men",
+        "Bearer": null,
+        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/enc/ph2lmfqirv/out/v1/cbe57a78295b4426b54dfc29cc56f728/cenc.mpd",
+        "k1": "9aca61d1dfc0022931f4862a2f9f1447",
+        "k2": "b46dd995bd7b5e84b39e252ab2282060"
+    },
+    {
+        "id": "ios",
+        "name": "iOS Link",
+        "Bearer": null,
+        "url": "https://in-mc-vod.fancode.com/mumbai/4251162_english_hls_7713744bb573888_1ta-di_h264/index.m3u8",
+        "k1": null,
+        "k2": null
     }
 ]
