@@ -2,62 +2,83 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "03:04:27 PM 17-12-2026",
-  "total_matches": 108,
-  "live_match": 6,
+  "last_update_time": "10:04:10 PM 17-12-2026",
+  "total_matches": 107,
+  "live_match": 9,
   "matches": [
     {
       "status": "LIVE",
       "Category": "Cricket",
-      "event_name": "HUR vs HEA",
+      "event_name": "ILT20 vs ILT20",
       "eventInfo": {
-        "teamA": "HUR",
-        "teamB": "HEA",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187759/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187736/image",
-        "eventName": "Big Bash League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "startTime": "2026-12-17 02:15:00 PM"
+        "teamA": "ILT20",
+        "teamB": "ILT20",
+        "teamAFlag": "https://i.ibb.co/fzz9JVjC/20261121-190150.png",
+        "teamBFlag": "https://i.ibb.co/fzz9JVjC/20261121-190150.png",
+        "eventName": "International League T20 2026",
+        "event_logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
+        "startTime": "2026-12-17 08:30:00 PM"
       },
       "streams": [
         {
           "channel_name": "WILLOW FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wqip4rym4v/out/v1/88334fa7bae842069e79ee60572e3fde/cenc.mpd",
-          "kid": "1557ef3b63bb4421711ece0549bc8d3d",
-          "key": "c5a1780df7b3d726a7eb8f73cf8661d2",
-          "stream_id": "S_8B7E5AFF3B"
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/doyw7j0gba/out/v1/48aab73e44be4710816184b55b3b6962/cenc.mpd",
+          "kid": "8ba0967cefe433f067505edb6319126d",
+          "key": "97cbbfb28eb068cd206f806ae590a044",
+          "stream_id": "S_F0346C924F"
         },
         {
-          "channel_name": "FANCODE AQ",
+          "channel_name": "TNT SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "kid": "f3df7843080ae743bf865dc5fdf64c68",
+          "key": "567c863bc12eb74788ea74888c042e1b",
+          "stream_id": "S_EF76D246D0"
+        },
+        {
+          "channel_name": "FANCODE FHD",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
           "kid": "0e47c9f3fc42508890477a3c08bdbefa",
           "key": "f2886951de89b084ef21e4281ec20ab6",
-          "stream_id": "S_88567AFA6E"
+          "stream_id": "S_3D832109DE"
         },
         {
           "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/wqip4rym4v/out/v1/88334fa7bae842069e79ee60572e3fde/cenc.mpd",
-          "kid": "1557ef3b63bb4421711ece0549bc8d3d",
-          "key": "c5a1780df7b3d726a7eb8f73cf8661d2",
-          "stream_id": "S_7903BBC134"
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/doyw7j0gba/out/v1/48aab73e44be4710816184b55b3b6962/cenc.mpd",
+          "kid": "8ba0967cefe433f067505edb6319126d",
+          "key": "97cbbfb28eb068cd206f806ae590a044",
+          "stream_id": "S_9F9C476E88"
         },
         {
-          "channel_name": "TEN SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "stream_id": "S_CADD0C8DEE"
+          "channel_name": "TAMASHA FHD",
+          "stream_url": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8",
+          "stream_id": "S_9953C1C04F"
         },
         {
-          "channel_name": "PTV SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "stream_id": "S_3D7DBB9EBD"
+          "channel_name": "SandBrix HD",
+          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8",
+          "stream_id": "S_F670A006D0"
         },
         {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.44/hls/KKKK.m3u8",
-          "stream_id": "S_3973571259"
+          "channel_name": "UNITE8 HIN HD",
+          "stream_url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
+          "stream_id": "S_B83DD075AC"
+        },
+        {
+          "channel_name": "ZEE ZEST (IND)",
+          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
+          "kid": "ffa2f9e64ca542f9a13f6ebc11292468",
+          "key": "ac0b546c754884618e5b2c2c986e4735",
+          "stream_id": "S_5DE534CD28"
+        },
+        {
+          "channel_name": "UNITE SPORTS (IND)",
+          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
+          "kid": "bc07a988d49941908240015df4bcf1ce",
+          "key": "0e1aec6204677fe10f2aafaf92f43060",
+          "stream_id": "S_6DDE25934E"
         }
       ],
-      "match_id": "M_F4C8698CE4"
+      "match_id": "M_2095729E62"
     },
     {
       "status": "LIVE",
@@ -111,6 +132,111 @@
         }
       ],
       "match_id": "M_61366DB906"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Al-Hilal vs Abha",
+      "eventInfo": {
+        "teamA": "Al-Hilal",
+        "teamB": "Abha",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/21895/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/168090/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "2026-12-17 10:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "FOX DEPORTES FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+          "kid": "d1a163914db8ffad2c3e94f979896a0d",
+          "key": "9728800a3959aafdd5b0bcfbf3768811",
+          "stream_id": "S_B696A96CD2"
+        },
+        {
+          "channel_name": "FOX SOCCER+ HD",
+          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd",
+          "kid": "f8fdf8031d531408db74b2d53586a6c6",
+          "key": "a096cfe8d70581cbd649a0fb9e5c6c9f",
+          "stream_id": "S_42035EC5D5"
+        },
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8",
+          "stream_id": "S_C6611BCA38"
+        },
+        {
+          "channel_name": "CRICFy LIVE",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?",
+          "stream_id": "S_304756EE3B"
+        }
+      ],
+      "match_id": "M_8D376D0448"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Al-Riyadh vs Al-Ittihad",
+      "eventInfo": {
+        "teamA": "Al-Riyadh",
+        "teamB": "Al-Ittihad",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/168088/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34315/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "2026-12-17 08:45:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8",
+          "stream_id": "S_19B292304E"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.59/hls/VEEEQQQQAA.m3u8",
+          "stream_id": "S_CEE95CB33F"
+        },
+        {
+          "channel_name": "CRICFy LIVE",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?",
+          "stream_id": "S_C71D9A0CF8"
+        }
+      ],
+      "match_id": "M_E99A298E4D"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "ISL vs ISL",
+      "eventInfo": {
+        "teamA": "ISL",
+        "teamB": "ISL",
+        "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "eventName": "Indian Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "startTime": "2026-12-17 05:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SonyLiv (ENG)",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120307/Footlive1712/ENG/master.m3u8",
+          "stream_id": "S_887F88E391"
+        },
+        {
+          "channel_name": "SonyLiv (HIN)",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120306/Footlive1712/HIN/master.m3u8",
+          "stream_id": "S_5AFE999100"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/VEEEQQQQ.m3u8",
+          "stream_id": "S_3C6A98F07C"
+        }
+      ],
+      "match_id": "M_1352E9D5FB"
     },
     {
       "status": "LIVE",
@@ -192,48 +318,66 @@
     {
       "status": "LIVE",
       "Category": "Cricket",
-      "event_name": "Hobart Hurricanes Vs Brisbane Heat",
+      "event_name": "ILT T20 Vs ILT T20",
       "eventInfo": {
-        "teamA": "Hobart Hurricanes",
-        "teamB": "Brisbane Heat",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187759/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187736/image",
-        "eventName": "Big Bash League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "startTime": "2026-12-17 02:15:00 PM"
+        "teamA": "ILT T20",
+        "teamB": "ILT T20",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+        "eventName": "International League T20",
+        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
+        "startTime": "2026-12-17 08:30:45 PM"
       },
       "streams": [
         {
           "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wqip4rym4v/out/v1/88334fa7bae842069e79ee60572e3fde/cenc.mpd",
-          "kid": "1557ef3b63bb4421711ece0549bc8d3d",
-          "key": "c5a1780df7b3d726a7eb8f73cf8661d2",
-          "stream_id": "S_0BFF23E1EA"
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/doyw7j0gba/out/v1/48aab73e44be4710816184b55b3b6962/cenc.mpd",
+          "kid": "8ba0967cefe433f067505edb6319126d",
+          "key": "97cbbfb28eb068cd206f806ae590a044",
+          "stream_id": "S_4D0A40A436"
+        },
+        {
+          "channel_name": "TNT SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "kid": "f3df7843080ae743bf865dc5fdf64c68",
+          "key": "567c863bc12eb74788ea74888c042e1b",
+          "stream_id": "S_F43A373E3B"
+        },
+        {
+          "channel_name": "FANCODE - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
+          "key": "f2886951de89b084ef21e4281ec20ab6",
+          "stream_id": "S_21ABFA2FE4"
         },
         {
           "channel_name": "WILLOW - ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/wqip4rym4v/out/v1/88334fa7bae842069e79ee60572e3fde/cenc.mpd",
-          "kid": "1557ef3b63bb4421711ece0549bc8d3d",
-          "key": "c5a1780df7b3d726a7eb8f73cf8661d2",
-          "stream_id": "S_222476E20B"
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/doyw7j0gba/out/v1/48aab73e44be4710816184b55b3b6962/cenc.mpd",
+          "kid": "8ba0967cefe433f067505edb6319126d",
+          "key": "97cbbfb28eb068cd206f806ae590a044",
+          "stream_id": "S_5CB974894C"
         },
         {
           "channel_name": "TEN SPORTS HD",
           "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "stream_id": "S_54D12B98D3"
+          "stream_id": "S_A64BC761EC"
         },
         {
-          "channel_name": "PTV SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "stream_id": "S_1AC93714ED"
+          "channel_name": "ZEE ZEST - IN",
+          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
+          "kid": "ffa2f9e64ca542f9a13f6ebc11292468",
+          "key": "ac0b546c754884618e5b2c2c986e4735",
+          "stream_id": "S_811D743F02"
         },
         {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-          "stream_id": "S_2BFFCE5367"
+          "channel_name": "UNITE8 SPORTS - IN",
+          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
+          "kid": "bc07a988d49941908240015df4bcf1ce",
+          "key": "0e1aec6204677fe10f2aafaf92f43060",
+          "stream_id": "S_9806E7D134"
         }
       ],
-      "match_id": "M_54A7D18ECB"
+      "match_id": "M_4B8681A4D1"
     },
     {
       "status": "LIVE",
@@ -250,80 +394,6 @@
       },
       "streams": [],
       "match_id": "M_132DBA1996"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "ILT20 vs ILT20",
-      "eventInfo": {
-        "teamA": "ILT20",
-        "teamB": "ILT20",
-        "teamAFlag": "https://i.ibb.co/fzz9JVjC/20261121-190150.png",
-        "teamBFlag": "https://i.ibb.co/fzz9JVjC/20261121-190150.png",
-        "eventName": "International League T20 2026",
-        "event_logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
-        "startTime": "2026-12-17 08:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sxmlj6mksv/out/v1/a28e7fc8fe36481080877fb6290fcaef/cenc.mpd",
-          "kid": "24b8bcb5d7e3e611bf37b2456a84aa62",
-          "key": "c3d719d8ba91f446b9adcb172ec71dc3",
-          "stream_id": "S_E8EE77A916"
-        },
-        {
-          "channel_name": "TNT SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "kid": "f3df7843080ae743bf865dc5fdf64c68",
-          "key": "567c863bc12eb74788ea74888c042e1b",
-          "stream_id": "S_EF76D246D0"
-        },
-        {
-          "channel_name": "FANCODE FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
-          "key": "f2886951de89b084ef21e4281ec20ab6",
-          "stream_id": "S_3D832109DE"
-        },
-        {
-          "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sxmlj6mksv/out/v1/a28e7fc8fe36481080877fb6290fcaef/cenc.mpd",
-          "kid": "24b8bcb5d7e3e611bf37b2456a84aa62",
-          "key": "c3d719d8ba91f446b9adcb172ec71dc3",
-          "stream_id": "S_51D2496E90"
-        },
-        {
-          "channel_name": "TAMASHA FHD",
-          "stream_url": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8",
-          "stream_id": "S_9953C1C04F"
-        },
-        {
-          "channel_name": "SandBrix HD",
-          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8",
-          "stream_id": "S_F670A006D0"
-        },
-        {
-          "channel_name": "UNITE8 HIN HD",
-          "stream_url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
-          "stream_id": "S_B83DD075AC"
-        },
-        {
-          "channel_name": "ZEE ZEST (IND)",
-          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
-          "kid": "ffa2f9e64ca542f9a13f6ebc11292468",
-          "key": "ac0b546c754884618e5b2c2c986e4735",
-          "stream_id": "S_5DE534CD28"
-        },
-        {
-          "channel_name": "UNITE SPORTS (IND)",
-          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
-          "kid": "bc07a988d49941908240015df4bcf1ce",
-          "key": "0e1aec6204677fe10f2aafaf92f43060",
-          "stream_id": "S_6DDE25934E"
-        }
-      ],
-      "match_id": "M_2095729E62"
     },
     {
       "status": "UPCOMING",
@@ -721,28 +791,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Al-Hilal vs Abha",
-      "eventInfo": {
-        "teamA": "Al-Hilal",
-        "teamB": "Abha",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/21895/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/168090/image",
-        "eventName": "Saudi Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "startTime": "2026-12-17 10:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_60A0323408"
-        }
-      ],
-      "match_id": "M_8D376D0448"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Al-Khaleej vs Diriyah",
       "eventInfo": {
         "teamA": "Al-Khaleej",
@@ -761,28 +809,6 @@
         }
       ],
       "match_id": "M_D6669E63D7"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Al-Riyadh vs Al-Ittihad",
-      "eventInfo": {
-        "teamA": "Al-Riyadh",
-        "teamB": "Al-Ittihad",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/168088/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/34315/image",
-        "eventName": "Saudi Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "startTime": "2026-12-17 08:45:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_4442635103"
-        }
-      ],
-      "match_id": "M_E99A298E4D"
     },
     {
       "status": "UPCOMING",
@@ -1069,38 +1095,6 @@
         }
       ],
       "match_id": "M_D53A4DBAE3"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "ISL vs ISL",
-      "eventInfo": {
-        "teamA": "ISL",
-        "teamB": "ISL",
-        "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "eventName": "Indian Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "startTime": "2026-12-17 05:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SonyLiv (ENG)",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120301/footlive1612/ENG/master.m3u8",
-          "stream_id": "S_768DE644CE"
-        },
-        {
-          "channel_name": "SonyLiv (HIN)",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120303/footlive1612/HIN/master.m3u8",
-          "stream_id": "S_B137DDFABE"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/JRRRAAAAAQ.m3u8",
-          "stream_id": "S_F7AE3A8A3A"
-        }
-      ],
-      "match_id": "M_1352E9D5FB"
     },
     {
       "status": "UPCOMING",
@@ -1871,70 +1865,6 @@
         }
       ],
       "match_id": "M_A55A8C0D9A"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "ILT T20 Vs ILT T20",
-      "eventInfo": {
-        "teamA": "ILT T20",
-        "teamB": "ILT T20",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-        "eventName": "International League T20",
-        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
-        "startTime": "2026-12-17 08:30:45 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sxmlj6mksv/out/v1/a28e7fc8fe36481080877fb6290fcaef/cenc.mpd",
-          "kid": "24b8bcb5d7e3e611bf37b2456a84aa62",
-          "key": "c3d719d8ba91f446b9adcb172ec71dc3",
-          "stream_id": "S_C01891E104"
-        },
-        {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "kid": "cc91508324ce9dcaf425a43d58f1d9d4",
-          "key": "643e5474d9edd87c7d9091c8c97994ca",
-          "stream_id": "S_6CF04EFC91"
-        },
-        {
-          "channel_name": "FANCODE - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "kid": "59410808ba6e9198106152d447b84b3b",
-          "key": "06cdafdbc983147a5e19f6f3fac21e47",
-          "stream_id": "S_285A4B59D8"
-        },
-        {
-          "channel_name": "WILLOW - ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sxmlj6mksv/out/v1/a28e7fc8fe36481080877fb6290fcaef/cenc.mpd",
-          "kid": "24b8bcb5d7e3e611bf37b2456a84aa62",
-          "key": "c3d719d8ba91f446b9adcb172ec71dc3",
-          "stream_id": "S_EA02F0A1AF"
-        },
-        {
-          "channel_name": "TEN SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "stream_id": "S_A64BC761EC"
-        },
-        {
-          "channel_name": "ZEE ZEST - IN",
-          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
-          "kid": "ffa2f9e64ca542f9a13f6ebc11292468",
-          "key": "ac0b546c754884618e5b2c2c986e4735",
-          "stream_id": "S_811D743F02"
-        },
-        {
-          "channel_name": "UNITE8 SPORTS - IN",
-          "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
-          "kid": "bc07a988d49941908240015df4bcf1ce",
-          "key": "0e1aec6204677fe10f2aafaf92f43060",
-          "stream_id": "S_9806E7D134"
-        }
-      ],
-      "match_id": "M_4B8681A4D1"
     },
     {
       "status": "UPCOMING",
@@ -2773,6 +2703,59 @@
         }
       ],
       "match_id": "M_9C70484FA0"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Cricket",
+      "event_name": "HUR vs HEA",
+      "eventInfo": {
+        "teamA": "HUR",
+        "teamB": "HEA",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187759/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187736/image",
+        "eventName": "Big Bash League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "startTime": "2026-12-17 02:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wqip4rym4v/out/v1/88334fa7bae842069e79ee60572e3fde/cenc.mpd",
+          "kid": "1557ef3b63bb4421711ece0549bc8d3d",
+          "key": "c5a1780df7b3d726a7eb8f73cf8661d2",
+          "stream_id": "S_8B7E5AFF3B"
+        },
+        {
+          "channel_name": "FANCODE AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
+          "key": "f2886951de89b084ef21e4281ec20ab6",
+          "stream_id": "S_88567AFA6E"
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/wqip4rym4v/out/v1/88334fa7bae842069e79ee60572e3fde/cenc.mpd",
+          "kid": "1557ef3b63bb4421711ece0549bc8d3d",
+          "key": "c5a1780df7b3d726a7eb8f73cf8661d2",
+          "stream_id": "S_7903BBC134"
+        },
+        {
+          "channel_name": "TEN SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "stream_id": "S_CADD0C8DEE"
+        },
+        {
+          "channel_name": "PTV SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "stream_id": "S_3D7DBB9EBD"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.44/hls/KKKK.m3u8",
+          "stream_id": "S_3973571259"
+        }
+      ],
+      "match_id": "M_F4C8698CE4"
     },
     {
       "status": "ENDED",
