@@ -811,9 +811,9 @@
         "id": "willow_bbl",
         "name": "Willow BBL",
         "Bearer": null,
-        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/enc/yhzqmu3yn7/out/v1/69638095c464448a8dfa9ab707efdfed/cenc.mpd",
-        "k1": "a4f9e2beead42048d161b0866da9a760",
-        "k2": "3b825e261502127f578e651dace95e20"
+        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd",
+        "k1": "c8b0d490b13aa90e5f317e74fcdd6c74",
+        "k2": "e570f606b1839bf1e4a746d729114c74"
     },
     {
         "id": "willow_womens",
