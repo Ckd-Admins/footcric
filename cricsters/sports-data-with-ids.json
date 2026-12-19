@@ -2,64 +2,12 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "04:34:18 AM 19-12-2026",
-  "total_matches": 138,
-  "live_match": 2,
+  "last_update_time": "07:34:45 AM 19-12-2026",
+  "total_matches": 135,
+  "live_match": 19,
   "matches": [
     {
       "status": "LIVE",
-      "Category": "Others",
-      "event_name": "GOLF EVENTOS vs GOLF EVENTOS",
-      "eventInfo": {
-        "teamA": "GOLF EVENTOS",
-        "teamB": "GOLF EVENTOS",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
-        "eventName": "GOLF EVENTOS",
-        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
-        "startTime": "2026-11-06 11:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SKY GOLF FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd",
-          "kid": "5583887653a2df2531c22aa784c3f5fc",
-          "key": "ab47a175b1912a7985daab1ac3ea160a",
-          "stream_id": "S_E18153C2E2"
-        },
-        {
-          "channel_name": "SKY GOLF ALT",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd",
-          "kid": "5583887653a2df2531c22aa784c3f5fc",
-          "key": "ab47a175b1912a7985daab1ac3ea160a",
-          "stream_id": "S_251257A70E"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.59/hls/UUUU.m3u8",
-          "stream_id": "S_0EBD3FE7F4"
-        }
-      ],
-      "match_id": "M_517BEBD475"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Sports",
-      "event_name": "Pakistan vs Thailand - 11 Dec 2026",
-      "eventInfo": {
-        "teamA": "Pakistan vs Thailand - 11 Dec 2026",
-        "teamB": "Pakistan vs Thailand - 11 Dec 2026",
-        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-        "eventName": "Watch Pakistan take on Thailand in the DP World Women's U19 Asia Cup 2026, LIVE only on Sony LIV.",
-        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-        "startTime": "10:20 AM BDT"
-      },
-      "streams": [],
-      "match_id": "M_132DBA1996"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "AUS vs NZ",
       "eventInfo": {
@@ -127,6 +75,691 @@
         }
       ],
       "match_id": "M_4A86EB8B60"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Vancouver vs New England",
+      "eventInfo": {
+        "teamA": "Vancouver",
+        "teamB": "New England",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/22010/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2511/image",
+        "eventName": "MLS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
+        "startTime": "2026-12-19 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS 1",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "kid": "14eeabf30c14b7fbf3008c03099ce011",
+          "key": "17d2ac8dbc5429bd70af3433aa12158d",
+          "stream_id": "S_6B51CC7FA8"
+        },
+        {
+          "channel_name": "TSN SPORTS 5",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "kid": "385ceb9714b75e0cef61254f80b31002",
+          "key": "18dce92a2891fee68d21ede5173230f8",
+          "stream_id": "S_5D37E17B98"
+        }
+      ],
+      "match_id": "M_B248A0CB2C"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Bucks vs Sun",
+      "eventInfo": {
+        "teamA": "Bucks",
+        "teamB": "Suns",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3410/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3416/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-19 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER 1",
+          "stream_url": "",
+          "stream_id": "S_ED9B3E3905"
+        },
+        {
+          "channel_name": "SERVER 2",
+          "stream_url": "",
+          "stream_id": "S_0CEB71F713"
+        },
+        {
+          "channel_name": "SERVER 3",
+          "stream_url": "",
+          "stream_id": "S_AE73C6A41B"
+        },
+        {
+          "channel_name": "SERVER 4",
+          "stream_url": "",
+          "stream_id": "S_3DEC2F145E"
+        },
+        {
+          "channel_name": "SERVER 5",
+          "stream_url": "",
+          "stream_id": "S_4321E696C5"
+        }
+      ],
+      "match_id": "M_C20EEFF571"
+    },
+    {
+      "status": "LIVE",
+      "Category": "American football",
+      "event_name": "BYU vs Indiana",
+      "eventInfo": {
+        "teamA": "BYU",
+        "teamB": "Indiana",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4330/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4375/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "2026-12-19 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "kid": "d3250252765347a0c2603c6cb4869f8c",
+          "key": "0c19319460da7e9ed816db46ce839b37",
+          "stream_id": "S_7A18E87236"
+        }
+      ],
+      "match_id": "M_F6E16A01F5"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Celtics vs Jazz",
+      "eventInfo": {
+        "teamA": "Celtics",
+        "teamB": "Jazz",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3422/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3434/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-19 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER 1",
+          "stream_url": "",
+          "stream_id": "S_8986F579A8"
+        },
+        {
+          "channel_name": "SERVER 2",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62891/load-playlist.m3u8",
+          "stream_id": "S_5ED0BAE994"
+        },
+        {
+          "channel_name": "SERVER 3",
+          "stream_url": "",
+          "stream_id": "S_4FF5402026"
+        },
+        {
+          "channel_name": "SERVER 4",
+          "stream_url": "",
+          "stream_id": "S_9A2FB4D34D"
+        },
+        {
+          "channel_name": "SERVER 5",
+          "stream_url": "",
+          "stream_id": "S_FBD824D6BE"
+        },
+        {
+          "channel_name": "SERVER 6",
+          "stream_url": "",
+          "stream_id": "S_3DDA91D008"
+        }
+      ],
+      "match_id": "M_AC4AC1A222"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Others",
+      "event_name": "GOLF EVENTOS vs GOLF EVENTOS",
+      "eventInfo": {
+        "teamA": "GOLF EVENTOS",
+        "teamB": "GOLF EVENTOS",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
+        "eventName": "GOLF EVENTOS",
+        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
+        "startTime": "2026-11-06 11:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SKY GOLF FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd",
+          "kid": "5583887653a2df2531c22aa784c3f5fc",
+          "key": "ab47a175b1912a7985daab1ac3ea160a",
+          "stream_id": "S_E18153C2E2"
+        },
+        {
+          "channel_name": "SKY GOLF ALT",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd",
+          "kid": "5583887653a2df2531c22aa784c3f5fc",
+          "key": "ab47a175b1912a7985daab1ac3ea160a",
+          "stream_id": "S_251257A70E"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/UUUU.m3u8",
+          "stream_id": "S_0EBD3FE7F4"
+        }
+      ],
+      "match_id": "M_517BEBD475"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Grizzlies vs Rocket",
+      "eventInfo": {
+        "teamA": "Grizzlies",
+        "teamB": "Rockets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3415/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-19 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER 1",
+          "stream_url": "",
+          "stream_id": "S_BF7C04B198"
+        },
+        {
+          "channel_name": "SERVER 2",
+          "stream_url": "",
+          "stream_id": "S_77CD09B99B"
+        },
+        {
+          "channel_name": "SERVER 3",
+          "stream_url": "",
+          "stream_id": "S_A8135FE25F"
+        }
+      ],
+      "match_id": "M_4C0A2AC0CB"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Heat vs Clipper",
+      "eventInfo": {
+        "teamA": "Heat",
+        "teamB": "Clippers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3435/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3425/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-19 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER 1",
+          "stream_url": "",
+          "stream_id": "S_52F29CF770"
+        },
+        {
+          "channel_name": "SERVER 2",
+          "stream_url": "",
+          "stream_id": "S_B182F4F7C5"
+        },
+        {
+          "channel_name": "SERVER 3",
+          "stream_url": "",
+          "stream_id": "S_FBAE17ACE7"
+        }
+      ],
+      "match_id": "M_DD5DA77309"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Hornets vs Thunder",
+      "eventInfo": {
+        "teamA": "Hornets",
+        "teamB": "Thunder",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3430/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3418/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-19 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER 1",
+          "stream_url": "",
+          "stream_id": "S_73D23BC05A"
+        },
+        {
+          "channel_name": "SERVER 2",
+          "stream_url": "",
+          "stream_id": "S_B792A79931"
+        },
+        {
+          "channel_name": "SERVER 3",
+          "stream_url": "",
+          "stream_id": "S_3DEBD6F123"
+        },
+        {
+          "channel_name": "SERVER 4",
+          "stream_url": "",
+          "stream_id": "S_C1BDCC8E7E"
+        },
+        {
+          "channel_name": "SERVER 5",
+          "stream_url": "",
+          "stream_id": "S_2D361E7692"
+        },
+        {
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62875/load-playlist.m3u8",
+          "stream_id": "S_6CBCAB4973"
+        }
+      ],
+      "match_id": "M_872F61847E"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Nets vs Magic",
+      "eventInfo": {
+        "teamA": "Nets",
+        "teamB": "Magic",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3436/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3437/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-19 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER 1",
+          "stream_url": "",
+          "stream_id": "S_82E9DA33AA"
+        },
+        {
+          "channel_name": "SERVER 2",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62893/load-playlist.m3u8",
+          "stream_id": "S_3EC93106D6"
+        },
+        {
+          "channel_name": "SERVER 3",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62889/load-playlist.m3u8",
+          "stream_id": "S_A9BC467433"
+        },
+        {
+          "channel_name": "SERVER 4",
+          "stream_url": "",
+          "stream_id": "S_ED3BFDA10D"
+        },
+        {
+          "channel_name": "SERVER 5",
+          "stream_url": "",
+          "stream_id": "S_0863ECBF54"
+        }
+      ],
+      "match_id": "M_2678C29644"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Pelicans vs King",
+      "eventInfo": {
+        "teamA": "Pelicans",
+        "teamB": "Kings",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3413/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-19 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER 1",
+          "stream_url": "",
+          "stream_id": "S_181779D4B4"
+        },
+        {
+          "channel_name": "SERVER 2",
+          "stream_url": "",
+          "stream_id": "S_9D31BC7074"
+        },
+        {
+          "channel_name": "SERVER 3",
+          "stream_url": "",
+          "stream_id": "S_873DCA7EF0"
+        }
+      ],
+      "match_id": "M_8984815079"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Pistons vs Cavalier",
+      "eventInfo": {
+        "teamA": "Pistons",
+        "teamB": "Cavaliers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3424/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3432/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-19 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER 1",
+          "stream_url": "",
+          "stream_id": "S_0ACB33B306"
+        },
+        {
+          "channel_name": "SERVER 2",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62890/load-playlist.m3u8",
+          "stream_id": "S_4466FC614E"
+        },
+        {
+          "channel_name": "SERVER 3",
+          "stream_url": "",
+          "stream_id": "S_21E2604275"
+        },
+        {
+          "channel_name": "SERVER 4",
+          "stream_url": "",
+          "stream_id": "S_A629272508"
+        }
+      ],
+      "match_id": "M_43182AF5BD"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Raptors vs Warrior",
+      "eventInfo": {
+        "teamA": "Raptors",
+        "teamB": "Warriors",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3433/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3428/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-19 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER 1",
+          "stream_url": "",
+          "stream_id": "S_53107591B9"
+        },
+        {
+          "channel_name": "SERVER 2",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62881/load-playlist.m3u8",
+          "stream_id": "S_42D44F214C"
+        },
+        {
+          "channel_name": "SERVER 3",
+          "stream_url": "",
+          "stream_id": "S_FAACCAD69F"
+        },
+        {
+          "channel_name": "SERVER 4",
+          "stream_url": "",
+          "stream_id": "S_7856B7B7FD"
+        }
+      ],
+      "match_id": "M_1CFC758FAE"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Boxing",
+      "event_name": "SmackDown vs SmackDown",
+      "eventInfo": {
+        "teamA": "SmackDown",
+        "teamB": "SmackDown",
+        "teamAFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
+        "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
+        "eventName": "Friday Night SmackDown",
+        "event_logo": "https://www.wwe.com/f/styles/wwe_show_logo_l/public/all/2024/09/Smackdown_LOGO--c8e0b09904cb1356d309a8ea2acb0422.png",
+        "startTime": "2026-12-19 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "USA TV FHD",
+          "stream_url": "https://vi-cache01.atnicdn.com/live/edsche/viya_usa_hd/dash/viya_usa_hd.mpd",
+          "kid": "66aa6165514229672eab79ab362334ef",
+          "key": "7450daee7d7344e9fc7bcdb9b551298f",
+          "stream_id": "S_754A0D9246"
+        },
+        {
+          "channel_name": "SMACK HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61171/load-playlist",
+          "stream_id": "S_60DE471F32"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.44/hls/kyyyA.m3u8",
+          "stream_id": "S_373549BD25"
+        },
+        {
+          "channel_name": "WWE LIVE - AQ",
+          "stream_url": "https://navidrome.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
+          "stream_id": "S_F3982F9D14"
+        },
+        {
+          "channel_name": "CRICFy WWE",
+          "stream_url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
+          "stream_id": "S_B6F41943AC"
+        },
+        {
+          "channel_name": "SD",
+          "stream_url": "https://26hrwgorfcmh.windows-devs.top/AccessLog2/83_FHD/apache.m3u8?",
+          "stream_id": "S_1ECB76D928"
+        },
+        {
+          "channel_name": "HD",
+          "stream_url": "https://26hrwgorfcmh.windows-devs.top/AccessLog2/108085_HD/apache.m3u8?",
+          "stream_id": "S_D535B00DE1"
+        }
+      ],
+      "match_id": "M_0291B0380E"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Spurs vs Bull",
+      "eventInfo": {
+        "teamA": "Spurs",
+        "teamB": "Bulls",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3429/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3409/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-19 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER 1",
+          "stream_url": "",
+          "stream_id": "S_99A2A11098"
+        },
+        {
+          "channel_name": "SERVER 2",
+          "stream_url": "",
+          "stream_id": "S_5E88748CC1"
+        },
+        {
+          "channel_name": "SERVER 3",
+          "stream_url": "",
+          "stream_id": "S_16122F2BB2"
+        }
+      ],
+      "match_id": "M_E019452283"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Timberwolves vs Laker",
+      "eventInfo": {
+        "teamA": "Timberwolves",
+        "teamB": "Lakers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3426/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3427/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-19 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER 1",
+          "stream_url": "",
+          "stream_id": "S_6EE63EBF9E"
+        },
+        {
+          "channel_name": "SERVER 2",
+          "stream_url": "",
+          "stream_id": "S_01CCE91519"
+        },
+        {
+          "channel_name": "SERVER 3",
+          "stream_url": "",
+          "stream_id": "S_B8329F71C2"
+        },
+        {
+          "channel_name": "SERVER 4",
+          "stream_url": "",
+          "stream_id": "S_78F41C286A"
+        },
+        {
+          "channel_name": "SERVER 5",
+          "stream_url": "",
+          "stream_id": "S_6ACF172C3C"
+        }
+      ],
+      "match_id": "M_49B7EDE3FD"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Wizards vs Knick",
+      "eventInfo": {
+        "teamA": "Wizards",
+        "teamB": "Knicks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3431/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3421/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-19 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER 1",
+          "stream_url": "",
+          "stream_id": "S_8D8BC3B07F"
+        },
+        {
+          "channel_name": "SERVER 2",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62882/load-playlist.m3u8",
+          "stream_id": "S_CEC04339C8"
+        },
+        {
+          "channel_name": "SERVER 3",
+          "stream_url": "",
+          "stream_id": "S_DF7F6F30DC"
+        },
+        {
+          "channel_name": "SERVER 4",
+          "stream_url": "",
+          "stream_id": "S_F5F318BDCF"
+        },
+        {
+          "channel_name": "SERVER 5",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62884/load-playlist.m3u8",
+          "stream_id": "S_0D68A2C682"
+        }
+      ],
+      "match_id": "M_B9E1BC9C1A"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "Australia Vs New Zealand",
+      "eventInfo": {
+        "teamA": "Australia",
+        "teamB": "New Zealand",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
+        "eventName": "Trans-Tasman Trophy",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
+        "startTime": "2026-12-19 06:30:07 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd",
+          "kid": "3d07e735c2ea970845ce5b2744101f7e",
+          "key": "a6f7732c2dc46b828f137621c72b0158",
+          "stream_id": "S_5E92378190"
+        },
+        {
+          "channel_name": "TNT SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "kid": "69a5aa835a061ce64a630d1046727e40",
+          "key": "d02feac8a999bd06bf4059bf33411749",
+          "stream_id": "S_4FCB55AD28"
+        },
+        {
+          "channel_name": "FANCODE - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
+          "key": "f2886951de89b084ef21e4281ec20ab6",
+          "stream_id": "S_162A7C63A8"
+        },
+        {
+          "channel_name": "WILLOW - ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd",
+          "kid": "3d07e735c2ea970845ce5b2744101f7e",
+          "key": "a6f7732c2dc46b828f137621c72b0158",
+          "stream_id": "S_00FEAB9570"
+        },
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+          "stream_id": "S_3319F89173"
+        },
+        {
+          "channel_name": "TEN SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "stream_id": "S_1735F261AB"
+        },
+        {
+          "channel_name": "PTV SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "stream_id": "S_E371B9962D"
+        }
+      ],
+      "match_id": "M_8C930693FA"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Sports",
+      "event_name": "Pakistan vs Thailand - 11 Dec 2026",
+      "eventInfo": {
+        "teamA": "Pakistan vs Thailand - 11 Dec 2026",
+        "teamB": "Pakistan vs Thailand - 11 Dec 2026",
+        "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "eventName": "Watch Pakistan take on Thailand in the DP World Women's U19 Asia Cup 2026, LIVE only on Sony LIV.",
+        "event_logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "startTime": "10:20 AM BDT"
+      },
+      "streams": [],
+      "match_id": "M_132DBA1996"
     },
     {
       "status": "UPCOMING",
@@ -503,28 +1136,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Vancouver vs New England",
-      "eventInfo": {
-        "teamA": "Vancouver",
-        "teamB": "New England",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22010/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2511/image",
-        "eventName": "MLS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-        "startTime": "2026-12-19 08:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_BAFE2805A3"
-        }
-      ],
-      "match_id": "M_B248A0CB2C"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Wellington vs Auckland",
       "eventInfo": {
         "teamA": "Wellington",
@@ -537,9 +1148,11 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_EAC4A6A9C0"
+          "channel_name": "TNT SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "kid": "f3df7843080ae743bf865dc5fdf64c68",
+          "key": "567c863bc12eb74788ea74888c042e1b",
+          "stream_id": "S_2D37F60D81"
         }
       ],
       "match_id": "M_CD499661DF"
@@ -579,74 +1192,6 @@
         }
       ],
       "match_id": "M_E1964D7C17"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Bucks vs Sun",
-      "eventInfo": {
-        "teamA": "Bucks",
-        "teamB": "Suns",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3410/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3416/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-19 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_6FABC7A653"
-        }
-      ],
-      "match_id": "M_C20EEFF571"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "BYU vs Indiana",
-      "eventInfo": {
-        "teamA": "BYU",
-        "teamB": "Indiana",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4330/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4375/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "2026-12-19 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "kid": "d3250252765347a0c2603c6cb4869f8c",
-          "key": "0c19319460da7e9ed816db46ce839b37",
-          "stream_id": "S_7A18E87236"
-        }
-      ],
-      "match_id": "M_F6E16A01F5"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Celtics vs Jazz",
-      "eventInfo": {
-        "teamA": "Celtics",
-        "teamB": "Jazz",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3422/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3434/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-19 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_8471E844B7"
-        }
-      ],
-      "match_id": "M_AC4AC1A222"
     },
     {
       "status": "UPCOMING",
@@ -727,72 +1272,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Grizzlies vs Rocket",
-      "eventInfo": {
-        "teamA": "Grizzlies",
-        "teamB": "Rockets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3415/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-19 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_A2C8A9E44E"
-        }
-      ],
-      "match_id": "M_4C0A2AC0CB"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Heat vs Clipper",
-      "eventInfo": {
-        "teamA": "Heat",
-        "teamB": "Clippers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3435/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3425/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-19 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_FC988ECD1E"
-        }
-      ],
-      "match_id": "M_DD5DA77309"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Hornets vs Thunder",
-      "eventInfo": {
-        "teamA": "Hornets",
-        "teamB": "Thunder",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3430/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3418/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-19 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_8BF81335D8"
-        }
-      ],
-      "match_id": "M_872F61847E"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Motorsport",
       "event_name": "MotoGP vs MotoGP",
       "eventInfo": {
@@ -854,194 +1333,6 @@
         }
       ],
       "match_id": "M_B828A5BC5F"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Nets vs Magic",
-      "eventInfo": {
-        "teamA": "Nets",
-        "teamB": "Magic",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3436/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3437/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-19 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_8C207E307F"
-        }
-      ],
-      "match_id": "M_2678C29644"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Pelicans vs King",
-      "eventInfo": {
-        "teamA": "Pelicans",
-        "teamB": "Kings",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3413/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-19 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_63240652E2"
-        }
-      ],
-      "match_id": "M_8984815079"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Pistons vs Cavalier",
-      "eventInfo": {
-        "teamA": "Pistons",
-        "teamB": "Cavaliers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3424/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3432/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-19 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_CEEEF2DDB1"
-        }
-      ],
-      "match_id": "M_43182AF5BD"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Raptors vs Warrior",
-      "eventInfo": {
-        "teamA": "Raptors",
-        "teamB": "Warriors",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3433/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3428/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-19 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_38BD134FB5"
-        }
-      ],
-      "match_id": "M_1CFC758FAE"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Boxing",
-      "event_name": "SmackDown vs SmackDown",
-      "eventInfo": {
-        "teamA": "SmackDown",
-        "teamB": "SmackDown",
-        "teamAFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
-        "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
-        "eventName": "Friday Night SmackDown",
-        "event_logo": "https://www.wwe.com/f/styles/wwe_show_logo_l/public/all/2024/09/Smackdown_LOGO--c8e0b09904cb1356d309a8ea2acb0422.png",
-        "startTime": "2026-12-19 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "USA TV FHD",
-          "stream_url": "https://vi-cache01.atnicdn.com/live/edsche/viya_usa_hd/dash/viya_usa_hd.mpd",
-          "kid": "66aa6165514229672eab79ab362334ef",
-          "key": "7450daee7d7344e9fc7bcdb9b551298f",
-          "stream_id": "S_754A0D9246"
-        },
-        {
-          "channel_name": "SMACK HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61171/load-playlist",
-          "stream_id": "S_60DE471F32"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.44/hls/kyyyA.m3u8",
-          "stream_id": "S_373549BD25"
-        }
-      ],
-      "match_id": "M_0291B0380E"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Spurs vs Bull",
-      "eventInfo": {
-        "teamA": "Spurs",
-        "teamB": "Bulls",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3429/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3409/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-19 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_499E7C8E0C"
-        }
-      ],
-      "match_id": "M_E019452283"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Timberwolves vs Laker",
-      "eventInfo": {
-        "teamA": "Timberwolves",
-        "teamB": "Lakers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3426/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3427/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-19 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_FD1D4C5B57"
-        }
-      ],
-      "match_id": "M_49B7EDE3FD"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Wizards vs Knick",
-      "eventInfo": {
-        "teamA": "Wizards",
-        "teamB": "Knicks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3431/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3421/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-19 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_9AD441BC02"
-        }
-      ],
-      "match_id": "M_B9E1BC9C1A"
     },
     {
       "status": "UPCOMING",
@@ -1203,66 +1494,6 @@
         }
       ],
       "match_id": "M_A55A8C0D9A"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "Australia Vs New Zealand",
-      "eventInfo": {
-        "teamA": "Australia",
-        "teamB": "New Zealand",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
-        "eventName": "Trans-Tasman Trophy",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
-        "startTime": "2026-12-19 06:30:07 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd",
-          "kid": "3d07e735c2ea970845ce5b2744101f7e",
-          "key": "a6f7732c2dc46b828f137621c72b0158",
-          "stream_id": "S_5E92378190"
-        },
-        {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "kid": "69a5aa835a061ce64a630d1046727e40",
-          "key": "d02feac8a999bd06bf4059bf33411749",
-          "stream_id": "S_4FCB55AD28"
-        },
-        {
-          "channel_name": "FANCODE - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
-          "key": "f2886951de89b084ef21e4281ec20ab6",
-          "stream_id": "S_162A7C63A8"
-        },
-        {
-          "channel_name": "WILLOW - ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd",
-          "kid": "3d07e735c2ea970845ce5b2744101f7e",
-          "key": "a6f7732c2dc46b828f137621c72b0158",
-          "stream_id": "S_00FEAB9570"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
-          "stream_id": "S_3319F89173"
-        },
-        {
-          "channel_name": "TEN SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "stream_id": "S_1735F261AB"
-        },
-        {
-          "channel_name": "PTV SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "stream_id": "S_E371B9962D"
-        }
-      ],
-      "match_id": "M_8C930693FA"
     },
     {
       "status": "UPCOMING",
@@ -3093,27 +3324,6 @@
           "channel_name": "LOW QUALITY",
           "stream_url": "http://193.47.62.44/hls/KVVV.m3u8",
           "stream_id": "S_D19302CEDC"
-        },
-        {
-          "channel_name": "DAZN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ylny2ffeop/out/v1/e6ce936c775f420cbcaa5d1c32a37bc4/cenc.mpd",
-          "kid": "090a0e96b676c7e40b5dc4b32b00de09",
-          "key": "b3053397a01f75bd09e5f413c331d7cf",
-          "stream_id": "S_7BEAB69BFC"
-        },
-        {
-          "channel_name": "PARAMOUNT+ - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/chowxsvm7v/out/v1/679ba8a6bbd148c0ade664d9cb4bdc3b/cenc.mpd",
-          "kid": "6648d981dc4421a08b8606663338d89f",
-          "key": "f26f60bac73e4fec2d5883b215c353bd",
-          "stream_id": "S_E12E62923C"
-        },
-        {
-          "channel_name": "FUBO SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mibl1kagx8/out/v1/38d1a6a0ee4e4ff2aa8b760d07cabb9e/cenc.mpd",
-          "kid": "e09a0900100e5ac77d4adb45a602a86b",
-          "key": "7da511a38053d3e150d38f47ac7d8298",
-          "stream_id": "S_CBCECF8B29"
         }
       ],
       "match_id": "M_CE6F20C63A"
@@ -3696,97 +3906,6 @@
         }
       ],
       "match_id": "M_B3A73A37B2"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Stade Bordelais Vs Lorient",
-      "eventInfo": {
-        "teamA": "Stade Bordelais",
-        "teamB": "Lorient",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/59247/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1656/image",
-        "eventName": "Coupe de France",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "2026-12-19 01:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "beIN SPORTS - AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd",
-          "kid": "4fce30c060b7b0464ab765e24fee5ecc",
-          "key": "65d612238736eec3794c7e75a6fd362c",
-          "stream_id": "S_657C6FBA01"
-        },
-        {
-          "channel_name": "beIN XTRA - AQ",
-          "stream_url": "https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=hwQ5xTdvvKa3RjqhBJbFQQ&e=2095137026&scheme=https",
-          "stream_id": "S_7AD55FDFF0"
-        }
-      ],
-      "match_id": "M_37F4508411"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "US Oberlauterbach Eberbach Vs RC Strasbourg",
-      "eventInfo": {
-        "teamA": "US Oberlauterbach Eberbach",
-        "teamB": "RC Strasbourg",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/237364/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1659/image",
-        "eventName": "Coupe de France",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "2026-12-19 01:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SportDigital Fussball",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "kid": "0ad4080cdff8c60b1233b22087f0b340",
-          "key": "285f129c5eca01dd08a5d5a14ad801c8",
-          "stream_id": "S_07FAE866B0"
-        }
-      ],
-      "match_id": "M_EC68D7BE36"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "West Bromwich Albion Vs Sheffield United",
-      "eventInfo": {
-        "teamA": "West Bromwich Albion",
-        "teamB": "Sheffield United",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/8/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/15/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "2026-12-19 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/omurr1ipxk/out/v1/87e88e0d916e4216a5e1bfd70e31f4b4/cenc.mpd",
-          "kid": "a4e0df31305a1121c180cfa558514c01",
-          "key": "7c2219e3538fa6169689da09bebd589f",
-          "stream_id": "S_2EF497A8C5"
-        },
-        {
-          "channel_name": "beIN ENGLISH - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-          "kid": "0b42be2664d7e811d04f3e504e0924c5",
-          "key": "ae24090123b8c72ac5404dc152847cb8",
-          "stream_id": "S_72C97B7BA0"
-        },
-        {
-          "channel_name": "SKY SPORT PL - AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-          "kid": "1106fb025da5b31657618344099c6c14",
-          "key": "788284538616a73b56214e90196a6e0f",
-          "stream_id": "S_342A7A4145"
-        }
-      ],
-      "match_id": "M_338AD17522"
     }
   ]
 }
