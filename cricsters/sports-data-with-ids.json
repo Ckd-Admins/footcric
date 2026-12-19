@@ -2,205 +2,10 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "07:34:47 PM 19-12-2026",
-  "total_matches": 170,
-  "live_match": 35,
+  "last_update_time": "11:34:28 PM 19-12-2026",
+  "total_matches": 144,
+  "live_match": 23,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "IND vs SL",
-      "eventInfo": {
-        "teamA": "IND",
-        "teamB": "SL",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
-        "eventName": "One Day International",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
-        "startTime": "2026-12-19 02:20:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd",
-          "kid": "ea624855d71fa25142c38707f3c84f6a",
-          "key": "3949dce507866d6f6a90884828b3092f",
-          "stream_id": "S_B16162635B"
-        },
-        {
-          "channel_name": "TNT SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "kid": "cc91508324ce9dcaf425a43d58f1d9d4",
-          "key": "643e5474d9edd87c7d9091c8c97994ca",
-          "stream_id": "S_84C3B5E7CC"
-        },
-        {
-          "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd",
-          "kid": "ea624855d71fa25142c38707f3c84f6a",
-          "key": "3949dce507866d6f6a90884828b3092f",
-          "stream_id": "S_F01945901A"
-        },
-        {
-          "channel_name": "TAPMAD FHD",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
-          "stream_id": "S_A0345BB03E"
-        },
-        {
-          "channel_name": "TAPMAD2 FHD",
-          "stream_url": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8",
-          "stream_id": "S_028880761F"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/OOOOAAAAAQA.m3u8",
-          "stream_id": "S_4F80F72910"
-        },
-        {
-          "channel_name": "HOTSTAR ENG (IND)",
-          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd",
-          "kid": "14d0c8ee09944c32bafea44a987d0000",
-          "key": "74d35f4034b14854bd3ca83dd3aa2fb1",
-          "stream_id": "S_0CCD44DC82"
-        },
-        {
-          "channel_name": "HOTSTAR HIN (IND)",
-          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd",
-          "kid": "effcadcbcc634296a6cf65e231f10000",
-          "key": "569c794c69ea496e9ad1887f557ea4dc",
-          "stream_id": "S_71C2CDF000"
-        },
-        {
-          "channel_name": "HOTSTAR TAM (IND)",
-          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068337/9e957d4aa8054fdfa75a02de6c38e8d0/index.mpd",
-          "kid": "8cecd7ec1ee04eecb49ddbdc8c420000",
-          "key": "499ea72b59f14337a0acb057cd9dffc0",
-          "stream_id": "S_84B59C237E"
-        },
-        {
-          "channel_name": "HOTSTAR TEL (IND)",
-          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068283/9fdb797729344658957bd7382590c557/index.mpd",
-          "kid": "4de245d511444b37a263c1d86ce70000",
-          "key": "b326780ffb3d4dcf8d30fbc0f3008a22",
-          "stream_id": "S_48E2E9F3AF"
-        },
-        {
-          "channel_name": "HOTSTAR KAN (IND)",
-          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068325/822fe9161d924f25a8f14d9a4e6f1b34/index.mpd",
-          "kid": "ae315fa52d544372a525f8b947a50000",
-          "key": "8224183f754244c09664e825535aea4e",
-          "stream_id": "S_AFE4B05B53"
-        },
-        {
-          "channel_name": "FANCODE (IND)",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251162_english_hls_7713744bb573888_1ta-di_h264/index.m3u8",
-          "stream_id": "S_94082D81E0"
-        },
-        {
-          "channel_name": "STAR HIN (IND)",
-          "stream_url": "https://jcevents.hotstar.com/bpk-tv/3e2fc1dd48093e6be356a1120c941e84/JioHotstar/3e2fc1dd48093e6be356a1120c941e84.m3u8",
-          "stream_id": "S_1197CE7B33"
-        },
-        {
-          "channel_name": "SS HIN FHD (IND)",
-          "stream_url": "https://jcevents.hotstar.com/bpk-tv/082c75fa2fec61647e9192140d488d30/JioHotstar/082c75fa2fec61647e9192140d488d30.m3u8",
-          "stream_id": "S_7D5CA4F33C"
-        },
-        {
-          "channel_name": "STAR TAM (IND)",
-          "stream_url": "https://jcevents.hotstar.com/bpk-tv/ee610073191492bdc18f85cafadf2751/JioHotstar/ee610073191492bdc18f85cafadf2751.m3u8",
-          "stream_id": "S_43AC863934"
-        },
-        {
-          "channel_name": "STAR TEL (IND)",
-          "stream_url": "https://jcevents.hotstar.com/bpk-tv/b4c84678b55d580d7a9037d265be102f/JioHotstar/b4c84678b55d580d7a9037d265be102f.m3u8",
-          "stream_id": "S_0741B82607"
-        },
-        {
-          "channel_name": "WILLOW2 FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd",
-          "kid": "3630a97ffaca4d3c0583544bea59ceab",
-          "key": "de1207365f0e033854e6320284c46436",
-          "stream_id": "S_270CDCCE8A"
-        },
-        {
-          "channel_name": "WILLOW2 ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd",
-          "kid": "3630a97ffaca4d3c0583544bea59ceab",
-          "key": "de1207365f0e033854e6320284c46436",
-          "stream_id": "S_FF46D471BB"
-        },
-        {
-          "channel_name": "FOX CRICKET HD",
-          "stream_url": "",
-          "stream_id": "S_E9B70793BB"
-        },
-        {
-          "channel_name": "WILLOW HD",
-          "stream_url": "",
-          "stream_id": "S_4F4B85AE3F"
-        }
-      ],
-      "match_id": "M_6BB352A981"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "SA vs ENG",
-      "eventInfo": {
-        "teamA": "SA",
-        "teamB": "ENG",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
-        "eventName": "Basil D'Oliveira Trophy",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
-        "startTime": "2026-12-19 02:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/essdrccgsp/out/v1/ec34f31e848043da9b5ab4c48cbdf89f/cenc.mpd",
-          "kid": "764f0b6d1ca4f33451b5643147ab7dac",
-          "key": "a0306cb521bdc21cf420326b8b005985",
-          "stream_id": "S_37B30C200E"
-        },
-        {
-          "channel_name": "FANCODE FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "kid": "59410808ba6e9198106152d447b84b3b",
-          "key": "06cdafdbc983147a5e19f6f3fac21e47",
-          "stream_id": "S_201B20F37A"
-        },
-        {
-          "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/essdrccgsp/out/v1/ec34f31e848043da9b5ab4c48cbdf89f/cenc.mpd",
-          "kid": "764f0b6d1ca4f33451b5643147ab7dac",
-          "key": "a0306cb521bdc21cf420326b8b005985",
-          "stream_id": "S_84A19CF2F0"
-        },
-        {
-          "channel_name": "SKY CRICKET FHD",
-          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8",
-          "stream_id": "S_6CF7C436C3"
-        },
-        {
-          "channel_name": "TAPMAD FHD",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8",
-          "stream_id": "S_ABE52C135D"
-        },
-        {
-          "channel_name": "A SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/a-sports/master.m3u8",
-          "stream_id": "S_4D994395CE"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.44/hls/KKKKA.m3u8",
-          "stream_id": "S_3E169DD0F4"
-        }
-      ],
-      "match_id": "M_2E39214B44"
-    },
     {
       "status": "LIVE",
       "Category": "Cricket",
@@ -257,367 +62,87 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Aston Villa vs London City",
+      "event_name": "Al-Qadsiah vs Al-Ahli",
       "eventInfo": {
-        "teamA": "Aston Villa",
-        "teamB": "London City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/266375/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/326573/image",
-        "eventName": "Women's Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-        "startTime": "2026-12-19 06:45:00 PM"
+        "teamA": "Al-Qadsiah",
+        "teamB": "Al-Ahli",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/56027/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34469/image",
+        "eventName": "Saudi Super Cup",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",
+        "startTime": "2026-12-19 10:00:00 PM"
       },
       "streams": [
         {
-          "channel_name": "PARAMOUNT+ FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/reoev8m4cg/out/v1/82a35f78bcfd4419a61061be6a1b0121/cenc.mpd",
-          "kid": "3088b98eaebb53279264b334f207e90d",
-          "key": "92cf88d7b1faabae7824cccfc25b3e99",
-          "stream_id": "S_C176CC9E18"
+          "channel_name": "FOX SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
+          "kid": "09453ce820d65fbc675de3185f9e454c",
+          "key": "98cff9600995fa381c76fdacf3c7edae",
+          "stream_id": "S_D66A9B3FE0"
         },
         {
-          "channel_name": "SKY SPORTS EPL",
-          "stream_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8",
-          "stream_id": "S_94DBDBAB0B"
+          "channel_name": "FOX DEPORTES FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+          "kid": "d1a163914db8ffad2c3e94f979896a0d",
+          "key": "9728800a3959aafdd5b0bcfbf3768811",
+          "stream_id": "S_8C2FA3557F"
+        },
+        {
+          "channel_name": "SportDigital FussBall",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "kid": "0ad4080cdff8c60b1233b22087f0b340",
+          "key": "285f129c5eca01dd08a5d5a14ad801c8",
+          "stream_id": "S_89691B8615"
         },
         {
           "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.44/hls/GTTT.m3u8",
-          "stream_id": "S_B6E07A9229"
+          "stream_url": "http://193.47.62.59/hls/U222.m3u8",
+          "stream_id": "S_CD9E2BB06A"
+        },
+        {
+          "channel_name": "DAZN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0kcpdfuoiv/out/v1/4f293fcf16d14f11afc4998d3b3f056d/cenc.mpd",
+          "kid": "a67136fb68a249b7f0cb3f9d0b196ec2",
+          "key": "751ede921a3d78ee5be072f13f840105",
+          "stream_id": "S_1CED3677FD"
         }
       ],
-      "match_id": "M_66DC339D2E"
+      "match_id": "M_E2A063A865"
     },
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Augsburg vs Paderborn",
+      "event_name": "Alverca vs Gil Vicente",
       "eventInfo": {
-        "teamA": "Augsburg",
-        "teamB": "Paderborn",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2600/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2561/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-19 08:30:00 PM"
+        "teamA": "Alverca",
+        "teamB": "Gil Vicente",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/190328/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3010/image",
+        "eventName": "Liga Portugal Betclic",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+        "startTime": "2026-12-20 12:00:00 AM"
       },
       "streams": [
         {
           "channel_name": "Link 1",
           "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_DE0A7E5681"
+          "stream_id": "S_84DB2F99D8"
         }
       ],
-      "match_id": "M_C8427162AF"
+      "match_id": "M_6FE471C837"
     },
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Başakşehir vs Erzurumspor",
+      "event_name": "Burgos vs Girona",
       "eventInfo": {
-        "teamA": "Başakşehir",
-        "teamB": "Erzurumspor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3086/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/55603/image",
-        "eventName": "Trendyol Süper Lig",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "startTime": "2026-12-19 07:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.59/hls/FMMMAAAQQQ.m3u8",
-          "stream_id": "S_E739DC0B56"
-        }
-      ],
-      "match_id": "M_69ED0B9080"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Birmingham vs West Ham",
-      "eventInfo": {
-        "teamA": "Birmingham",
-        "teamB": "West Ham",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/9/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/37/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "2026-12-19 06:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN SPORTS FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fhqpzqwz97/out/v1/b41e193854074486921bf0cce7c941f2/cenc.mpd",
-          "kid": "5f069e6eb5f58c9562b201e9ca4960eb",
-          "key": "f9ddfb01f765fdb0cdcd55fbf8a79047",
-          "stream_id": "S_86766B7F1B"
-        },
-        {
-          "channel_name": "PARAMOUNT+ FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q6uh45n2rx/out/v1/c55ca4c9ba8b4719aeb63882a386a0f0/cenc.mpd",
-          "kid": "ce0b1bb1797ab852d1d801e91d796a14",
-          "key": "997cbca32c901f497901b42b4d225d5d",
-          "stream_id": "S_EFF5A58479"
-        },
-        {
-          "channel_name": "CBS SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-          "kid": "d9623774ac5c8c351aafe97c5fe70267",
-          "key": "5164e6d05164a2d65fa8fcc962aa4861",
-          "stream_id": "S_9393E5276F"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.59/hls/NNNN.m3u8",
-          "stream_id": "S_7A46094B62"
-        }
-      ],
-      "match_id": "M_A39D0AB5D0"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Brentford vs Newcastle",
-      "eventInfo": {
-        "teamA": "Brentford",
-        "teamB": "Newcastle",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/50/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/39/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-19 06:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "FUBO SPORTS FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
-          "kid": "e09a0900100e5ac77d4adb45a602a86b",
-          "key": "7da511a38053d3e150d38f47ac7d8298",
-          "stream_id": "S_DCCA9FFCCB"
-        },
-        {
-          "channel_name": "TNT SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "kid": "69a5aa835a061ce64a630d1046727e40",
-          "key": "d02feac8a999bd06bf4059bf33411749",
-          "stream_id": "S_9304A8CBF8"
-        },
-        {
-          "channel_name": "SKY SPORT PL FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-          "kid": "1106fb025da5b31657618344099c6c14",
-          "key": "788284538616a73b56214e90196a6e0f",
-          "stream_id": "S_527D13EAE0"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.55/hls/LLLL.m3u8",
-          "stream_id": "S_34592DC720"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://hdl5.zrcpv.com/6cf6e5bd52f04b5db8f63e0a40c3aaed/JDn0Nh%2FeFMVDtX67Y9noyQlNS5n2jLutuKj5EvRwpvF%2F%2BFzm9gFFun6595jDx8V4U8JhoEWCPqb8pC0W5NYYtuJNSK1faAVqvKn58wBigFM%3D.m3u8",
-          "stream_id": "S_F3C5BC5049"
-        },
-        {
-          "channel_name": "SERVER 1",
-          "stream_url": "",
-          "stream_id": "S_086E7CD0F4"
-        },
-        {
-          "channel_name": "SERVER 2",
-          "stream_url": "",
-          "stream_id": "S_7647182499"
-        },
-        {
-          "channel_name": "SERVER 3",
-          "stream_url": "",
-          "stream_id": "S_EB5DF94EC6"
-        }
-      ],
-      "match_id": "M_5F67ED0024"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Brighton vs Chelsea",
-      "eventInfo": {
-        "teamA": "Brighton",
-        "teamB": "Chelsea",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/266376/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/66768/image",
-        "eventName": "Women's Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-        "startTime": "2026-12-19 06:45:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oqkp2wzmje/out/v1/fc3ff095cc514d3f80f44b96fe2af2ae/cenc.mpd",
-          "kid": "e4edcb94518ed1d32fd1fea196bcfb76",
-          "key": "3ecf68f579724ac5b74defc723494527",
-          "stream_id": "S_76C209C74D"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.44/hls/GTTTA.m3u8",
-          "stream_id": "S_D76C88F3F5"
-        }
-      ],
-      "match_id": "M_210D044D16"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Bristol City vs Cardiff",
-      "eventInfo": {
-        "teamA": "Bristol City",
-        "teamB": "Cardiff",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/58/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/61/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "2026-12-19 06:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.59/hls/NNNNA.m3u8",
-          "stream_id": "S_D57A027089"
-        }
-      ],
-      "match_id": "M_234C6D62E0"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Elversberg vs HSV",
-      "eventInfo": {
-        "teamA": "Elversberg",
-        "teamB": "HSV",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2598/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2676/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-19 08:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_66021C3B7D"
-        }
-      ],
-      "match_id": "M_CC1ED26551"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Karlsruhe vs Dresden",
-      "eventInfo": {
-        "teamA": "Karlsruhe",
-        "teamB": "Dresden",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2553/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2595/image",
-        "eventName": "2. Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "startTime": "2026-12-19 06:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SKY BUNDESLIGA FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/out/v1/84544ed7c3b04cf08fe395708cfcedc6/cenc.mpd",
-          "kid": "f38ce843871b3e5aa97b8461a093a424",
-          "key": "b51d62eeec9c136513c12ea7ec291f6f",
-          "stream_id": "S_093DAACC78"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/J555AAA.m3u8",
-          "stream_id": "S_B920E55381"
-        }
-      ],
-      "match_id": "M_0CE4773B2E"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Leverkusen vs Frankfurt",
-      "eventInfo": {
-        "teamA": "Leverkusen",
-        "teamB": "Frankfurt",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2681/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2674/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-19 08:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_7764550835"
-        }
-      ],
-      "match_id": "M_AE02F16754"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Mainz 05 vs Köln",
-      "eventInfo": {
-        "teamA": "Mainz 05",
-        "teamB": "Köln",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2556/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2671/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-19 08:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_77AD8D51BF"
-        }
-      ],
-      "match_id": "M_58E429266B"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Millwall vs Charlton",
-      "eventInfo": {
-        "teamA": "Millwall",
-        "teamB": "Charlton",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/25/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/47/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "2026-12-19 06:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.59/hls/NNNNAA.m3u8",
-          "stream_id": "S_D7BD641B92"
-        }
-      ],
-      "match_id": "M_17E7242C41"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Sabadell vs Las Palma",
-      "eventInfo": {
-        "teamA": "Sabadell",
-        "teamB": "Las Palmas",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/24335/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6577/image",
+        "teamA": "Burgos",
+        "teamB": "Girona",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2854/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/24264/image",
         "eventName": "LaLiga 2",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-19 07:00:00 PM"
+        "startTime": "2026-12-19 11:30:00 PM"
       },
       "streams": [
         {
@@ -625,203 +150,438 @@
           "stream_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
           "kid": "a88617e904504ee291f49f0e60a51d49",
           "key": "17f92d59fde3b6d2bf4ffb48e8ca720a",
-          "stream_id": "S_34F4C3F668"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.59/hls/FMMMAAA.m3u8",
-          "stream_id": "S_D041C7CCB4"
+          "stream_id": "S_B2A82B6DC0"
         }
       ],
-      "match_id": "M_59DE3A8D59"
+      "match_id": "M_DB15541B0A"
     },
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Sassuolo vs Parma",
+      "event_name": "Ceuta vs Eibar",
       "eventInfo": {
-        "teamA": "Sassuolo",
-        "teamB": "Parma",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2793/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2690/image",
-        "eventName": "Serie A",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "2026-12-19 08:00:00 PM"
+        "teamA": "Ceuta",
+        "teamB": "Eibar",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2869/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2839/image",
+        "eventName": "LaLiga 2",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+        "startTime": "2026-12-19 09:15:00 PM"
       },
       "streams": [
+        {
+          "channel_name": "Laliga Hipermotion",
+          "stream_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+          "kid": "a88617e904504ee291f49f0e60a51d49",
+          "key": "17f92d59fde3b6d2bf4ffb48e8ca720a",
+          "stream_id": "S_4DF19B047C"
+        }
+      ],
+      "match_id": "M_BBDDA9FFEA"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Excelsior vs AZ",
+      "eventInfo": {
+        "teamA": "Excelsior",
+        "teamB": "AZ",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2967/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2950/image",
+        "eventName": "VriendenLoterij Eredivisie",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+        "startTime": "2026-12-19 09:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/PDDDAAAA.m3u8",
+          "stream_id": "S_B9A5F7C77B"
+        }
+      ],
+      "match_id": "M_F24C6894A5"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Fortuna vs Sparta",
+      "eventInfo": {
+        "teamA": "Fortuna",
+        "teamB": "Sparta",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2957/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2960/image",
+        "eventName": "VriendenLoterij Eredivisie",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+        "startTime": "2026-12-19 11:45:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/I333AAA.m3u8",
+          "stream_id": "S_E1840A75FB"
+        }
+      ],
+      "match_id": "M_06914C9F21"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Galatasaray vs Alanyaspor",
+      "eventInfo": {
+        "teamA": "Galatasaray",
+        "teamB": "Alanyaspor",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3061/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6362/image",
+        "eventName": "Trendyol Süper Lig",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+        "startTime": "2026-12-19 10:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "beIN SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd",
+          "kid": "27759a440e8ad821b800b3de00cd5851",
+          "key": "1b8743adee559f27845f55e8b4d639fe",
+          "stream_id": "S_7B75F3C118"
+        },
+        {
+          "channel_name": "beIN Español FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd",
+          "kid": "74cbe15488783fab07ff8c702fabafcd",
+          "key": "bb607803a49c2d6104f845e7886c971c",
+          "stream_id": "S_B5CBF0409C"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/SIIIA.m3u8",
+          "stream_id": "S_A11763DC9F"
+        },
+        {
+          "channel_name": "beIN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+          "kid": "27759a440e8ad821b800b3de00cd5851",
+          "key": "1b8743adee559f27845f55e8b4d639fe",
+          "stream_id": "S_6DFAC39FC1"
+        },
+        {
+          "channel_name": "beIN SPANISH - AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
+          "kid": "74cbe15488783fab07ff8c702fabafcd",
+          "key": "bb607803a49c2d6104f845e7886c971c",
+          "stream_id": "S_87CD2DC061"
+        }
+      ],
+      "match_id": "M_A47CEF1624"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Leipzig vs Dortmund",
+      "eventInfo": {
+        "teamA": "Leipzig",
+        "teamB": "Dortmund",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/36360/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2673/image",
+        "eventName": "Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+        "startTime": "2026-12-19 11:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/34q4io9woz/out/v1/d86412af37264afead1d71c9cfc21344/cenc.mpd",
+          "kid": "d59f0b12bf9756b117e9abcdaadfb1f2",
+          "key": "9af6a1d42fe7a93b994da85db6af0932",
+          "stream_id": "S_F4DD2A0535"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62928/load-playlist-multi",
+          "stream_id": "S_36E6FECF98"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/Q999AAAAAQ.m3u8",
+          "stream_id": "S_33406A558B"
+        }
+      ],
+      "match_id": "M_B2E19D7529"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Liverpool vs Tottenham",
+      "eventInfo": {
+        "teamA": "Liverpool",
+        "teamB": "Tottenham",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/44/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/33/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "2026-12-19 11:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "FUBO SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6boqtolda9/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
+          "kid": "594d39417928630c13797dd096333b94",
+          "key": "638a0c713e9c281b5d4079b8baea521d",
+          "stream_id": "S_5DC8C0514E"
+        },
+        {
+          "channel_name": "FUBO SPORTS ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/6boqtolda9/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
+          "kid": "594d39417928630c13797dd096333b94",
+          "key": "638a0c713e9c281b5d4079b8baea521d",
+          "stream_id": "S_14C6EA4720"
+        },
+        {
+          "channel_name": "SKY SPORT PL FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
+          "kid": "1106fb025da5b31657618344099c6c14",
+          "key": "788284538616a73b56214e90196a6e0f",
+          "stream_id": "S_44012C90FD"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62930/load-playlist-multi",
+          "stream_id": "S_E47DECFB51"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.55/hls/Q5555AAQQQ.m3u8",
+          "stream_id": "S_90A36238F3"
+        }
+      ],
+      "match_id": "M_06227A8D69"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Milan vs Como",
+      "eventInfo": {
+        "teamA": "Milan",
+        "teamB": "Como",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2692/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2704/image",
+        "eventName": "Serie A",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "startTime": "2026-12-19 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN Multi Commentary",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4whddcpkzi/out/v1/b728c6596b334031bf8286b3f220f1f4/cenc.mpd",
+          "kid": "ad8e071c7c5f078a1cc378650835e3c2",
+          "key": "abcf07a882598451c8bf42cb5151b99b",
+          "stream_id": "S_FB0AE6896B"
+        },
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y2isxunkp7/out/v1/f005cc588ed74556a9aa483a19f8140e/cenc.mpd",
+          "kid": "0ca673684a6cf022badea139dd06cb39",
+          "key": "c4ff094857fdd0e31909166d3999a41f",
+          "stream_id": "S_667EFCF0C6"
+        },
+        {
+          "channel_name": "FUBO SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bbpdvk636f/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd",
+          "kid": "cc23aa02cc5895dee55d1782b207bfa6",
+          "key": "19e0255071b97a4ac4b577d5c4cbc5e0",
+          "stream_id": "S_3A4DCA5BA6"
+        },
         {
           "channel_name": "SPORT1 CZ FHD",
           "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
           "kid": "11223344556677889900112233445566",
           "key": "4b80724d0ef86bcb2c21f7999d67739d",
-          "stream_id": "S_34642B7CCA"
+          "stream_id": "S_B416D73224"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62923/load-playlist-multi",
+          "stream_id": "S_B25897EFFD"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/LWWWAAAAQQQQ.m3u8",
+          "stream_id": "S_37CF191214"
         }
       ],
-      "match_id": "M_DF463FA9B1"
+      "match_id": "M_7EF6F5D664"
     },
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Sevilla vs Racing Club",
+      "event_name": "Osasuna vs Villarreal",
       "eventInfo": {
-        "teamA": "Sevilla",
-        "teamB": "Racing Club",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2833/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2835/image",
+        "teamA": "Osasuna",
+        "teamB": "Villarreal",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2820/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2819/image",
         "eventName": "LaLiga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "2026-12-19 07:00:00 PM"
+        "startTime": "2026-12-19 11:30:00 PM"
       },
       "streams": [
         {
-          "channel_name": "DAZN Multi Commentary",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tkvi8i5vrq/out/v1/b6b7b7cedee64808802e3779784872fa/cenc.mpd",
-          "kid": "1c99633d3841cea5e8325435a36ee75c",
-          "key": "ba16499bbbb3be1ee57de490d07c72ba",
-          "stream_id": "S_60B5AA4FF7"
+          "channel_name": "DAZN SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lrtso70cxv/out/v1/62d2954d62d341bcb412d0981097d2ee/cenc.mpd",
+          "kid": "b48a9f5e3df2b25ba94e866fc3484dca",
+          "key": "b9ad8972bb00a98a5b34ddb6aa36ec17",
+          "stream_id": "S_B8324DAA85"
+        },
+        {
+          "channel_name": "PREMIER SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+          "kid": "1a5df53609ebc9857898c490f4724918",
+          "key": "77f62980d582ec541280796acf8b2d19",
+          "stream_id": "S_323768D057"
         },
         {
           "channel_name": "FANCODE FHD",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
           "kid": "0e47c9f3fc42508890477a3c08bdbefa",
           "key": "f2886951de89b084ef21e4281ec20ab6",
-          "stream_id": "S_DF8703F37B"
+          "stream_id": "S_D81C3FA308"
         },
         {
           "channel_name": "D SPORTS FHD",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
           "kid": "f836853d8eac19446ed9535f5fc568b1",
           "key": "b3bc5ef00602b29abac7e482d3d9fbf3",
-          "stream_id": "S_C8ACB04631"
+          "stream_id": "S_D4D6D79301"
         },
         {
           "channel_name": "ESPN DEPORTES FHD",
           "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
           "kid": "65cb9621899ef1b3815e01f9d441aa9f",
           "key": "a4fa4d7cb0525057990cd5a34802b0e7",
-          "stream_id": "S_1F589D65EB"
+          "stream_id": "S_E313E8B8E7"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62929/load-playlist-multi",
+          "stream_id": "S_BD0B3BF9C0"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/I333.m3u8",
+          "stream_id": "S_892A465F6B"
+        },
+        {
+          "channel_name": "DAZN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lrtso70cxv/out/v1/62d2954d62d341bcb412d0981097d2ee/cenc.mpd",
+          "kid": "b48a9f5e3df2b25ba94e866fc3484dca",
+          "key": "b9ad8972bb00a98a5b34ddb6aa36ec17",
+          "stream_id": "S_61D1EC6165"
+        }
+      ],
+      "match_id": "M_6AB88138EF"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Real Sociedad B vs Córdoba",
+      "eventInfo": {
+        "teamA": "Real Sociedad B",
+        "teamB": "Córdoba",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24360/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2850/image",
+        "eventName": "LaLiga 2",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+        "startTime": "2026-12-19 11:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Laliga Hipermotion",
+          "stream_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION2/dash_live_ez/HYPERMOTION2.mpd",
+          "kid": "5fc8da8b94c447468ffe392157f8c75e",
+          "key": "333b934fdde4c1ee87e7f1c5dac4cb8f",
+          "stream_id": "S_7F15C34492"
+        }
+      ],
+      "match_id": "M_E6DE93EF7B"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Valencia vs Espanyol",
+      "eventInfo": {
+        "teamA": "Valencia",
+        "teamB": "Espanyol",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2828/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2814/image",
+        "eventName": "LaLiga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+        "startTime": "2026-12-19 09:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uclcfutj1d/out/v1/80e3fd80416e455bb466614273fba87f/cenc.mpd",
+          "kid": "8997ffb35323070a67a4105602bf0999",
+          "key": "57f7ea00c2516a7cc4566e60b247ea9c",
+          "stream_id": "S_7652DAB56E"
+        },
+        {
+          "channel_name": "FANCODE FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
+          "key": "f2886951de89b084ef21e4281ec20ab6",
+          "stream_id": "S_016C861F2B"
+        },
+        {
+          "channel_name": "ESPN DEPORTES FHD",
+          "stream_url": "https://no_link.m3u8https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "kid": "65cb9621899ef1b3815e01f9d441aa9f",
+          "key": "a4fa4d7cb0525057990cd5a34802b0e7",
+          "stream_id": "S_033514D244"
         },
         {
           "channel_name": "Laliga HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62911/load-playlist-multi",
-          "stream_id": "S_5997FC3FA0"
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62918/load-playlist-multi",
+          "stream_id": "S_B4ECCA5DC3"
         },
         {
           "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.59/hls/FMMMAA.m3u8",
-          "stream_id": "S_1E974883DB"
-        }
-      ],
-      "match_id": "M_0457C036D7"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "St. Pauli vs Hertha",
-      "eventInfo": {
-        "teamA": "St. Pauli",
-        "teamB": "Hertha",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2526/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2528/image",
-        "eventName": "2. Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "startTime": "2026-12-19 06:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SKY BUNDESLIGA FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1/0e3c984eb7284664919152f18e7915b1/cenc.mpd",
-          "kid": "42650c79c7a241e79d18488fef3d75da",
-          "key": "42c319fd698c3914b7bfbaa38d08e41e",
-          "stream_id": "S_659CC8CF60"
+          "stream_url": "http://193.47.62.59/hls/PDDD.m3u8",
+          "stream_id": "S_D27C2F20FC"
         },
         {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/J555AAAA.m3u8",
-          "stream_id": "S_5BFACFA92B"
-        }
-      ],
-      "match_id": "M_A1C36689EC"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Swansea vs Preston",
-      "eventInfo": {
-        "teamA": "Swansea",
-        "teamB": "Preston",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/74/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/21/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "2026-12-19 06:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kayyhpamdg/out/v1/76a3834081f14930aeb20b871b3fed36/cenc.mpd",
-          "kid": "2554a8fb71a7015a9adee1ca88ab91e5",
-          "key": "4e817d476c113bcd5ab73a37cd4ea50b",
-          "stream_id": "S_A1A5C8B353"
+          "channel_name": "SERVER 1",
+          "stream_url": "",
+          "stream_id": "S_A57E705D1E"
         },
         {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.59/hls/NNNNAAA.m3u8",
-          "stream_id": "S_8B4366798E"
+          "channel_name": "SERVER 2",
+          "stream_url": "",
+          "stream_id": "S_03AB75072A"
         }
       ],
-      "match_id": "M_8A61CF82E2"
+      "match_id": "M_F4430344AD"
     },
     {
       "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Watford vs Bolton",
+      "Category": "American football",
+      "event_name": "Cortland Red Dragons vs Baldwin Wallace Yellow Jacket",
       "eventInfo": {
-        "teamA": "Watford",
-        "teamB": "Bolton",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/24/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/5/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "2026-12-19 06:30:00 PM"
+        "teamA": "Cortland Red Dragons",
+        "teamB": "Baldwin Wallace Yellow Jackets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/453766/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/453870/image",
+        "eventName": "NCAA Division III National Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19689/image/dark",
+        "startTime": "2026-12-19 11:00:00 PM"
       },
       "streams": [
         {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.59/hls/NNNNAAAA.m3u8",
-          "stream_id": "S_F6C673AAA6"
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "stream_id": "S_2345E23B40"
         }
       ],
-      "match_id": "M_3A08DF5B2C"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Wolfsburg vs Bielefeld",
-      "eventInfo": {
-        "teamA": "Wolfsburg",
-        "teamB": "Bielefeld",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2524/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2540/image",
-        "eventName": "2. Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "startTime": "2026-12-19 06:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SKY BUNDESLIGA FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5khejitbfa/out/v1/cd1b46757d9741bfbf3edbc84a179f39/cenc.mpd",
-          "kid": "eb5d2d0b9a495fd6d6e3564017b4114c",
-          "key": "e6c14d3d9c6b4f3933991cb90324f1da",
-          "stream_id": "S_41B61C4A17"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/J555AAAAA.m3u8",
-          "stream_id": "S_04A2A6E02F"
-        }
-      ],
-      "match_id": "M_CBE3BCF829"
+      "match_id": "M_DA41EC20B8"
     },
     {
       "status": "LIVE",
@@ -861,180 +621,34 @@
     },
     {
       "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "South Africa Vs England",
+      "Category": "American football",
+      "event_name": "Tennessee vs Iowa",
       "eventInfo": {
-        "teamA": "South Africa",
-        "teamB": "England",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
-        "eventName": "Basil D'Oliveira Trophy",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
-        "startTime": "2026-12-19 02:00:23 PM"
+        "teamA": "Tennessee",
+        "teamB": "Iowa",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4328/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4322/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "2026-12-19 11:00:00 PM"
       },
       "streams": [
         {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ovsjjv8wm2/out/v1/0c4a71f3e4f645adb2ce50ae4723befe/cenc.mpd",
-          "kid": "0ba4b7cb7d1c5e40ae0022539b5805e5",
-          "key": "cba9f5a1dd457da91282e9f117ed85eb",
-          "stream_id": "S_542CC22012"
+          "channel_name": "TSN 1 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "kid": "14eeabf30c14b7fbf3008c03099ce011",
+          "key": "17d2ac8dbc5429bd70af3433aa12158d",
+          "stream_id": "S_DE1A494554"
         },
         {
-          "channel_name": "WILLOW - ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ovsjjv8wm2/out/v1/0c4a71f3e4f645adb2ce50ae4723befe/cenc.mpd",
-          "kid": "0ba4b7cb7d1c5e40ae0022539b5805e5",
-          "key": "cba9f5a1dd457da91282e9f117ed85eb",
-          "stream_id": "S_B17B4D0F00"
-        },
-        {
-          "channel_name": "FANCODE - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "kid": "59410808ba6e9198106152d447b84b3b",
-          "key": "06cdafdbc983147a5e19f6f3fac21e47",
-          "stream_id": "S_8197CD50E0"
-        },
-        {
-          "channel_name": "SKY CRICKET - AQ",
-          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "stream_id": "S_523542B90B"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8",
-          "stream_id": "S_5A2E15E56F"
+          "channel_name": "TSN 4 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "kid": "abc5b2883121012850ebda05b528c5ec",
+          "key": "e5250924f4b738905f7163a0134587a7",
+          "stream_id": "S_7D68EE5F44"
         }
       ],
-      "match_id": "M_EB4CAB7E6F"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "India Vs Sri Lanka",
-      "eventInfo": {
-        "teamA": "India",
-        "teamB": "Sri Lanka",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
-        "eventName": "One Day International",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
-        "startTime": "2026-12-19 02:30:30 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd",
-          "kid": "ea624855d71fa25142c38707f3c84f6a",
-          "key": "3949dce507866d6f6a90884828b3092f",
-          "stream_id": "S_D66149DE0F"
-        },
-        {
-          "channel_name": "WILLOW - ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd",
-          "kid": "ea624855d71fa25142c38707f3c84f6a",
-          "key": "3949dce507866d6f6a90884828b3092f",
-          "stream_id": "S_369EB2B82C"
-        },
-        {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "kid": "cc91508324ce9dcaf425a43d58f1d9d4",
-          "key": "643e5474d9edd87c7d9091c8c97994ca",
-          "stream_id": "S_70CB3D9C42"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
-          "stream_id": "S_5291D5EEBD"
-        },
-        {
-          "channel_name": "HOTSTAR HIN - IN",
-          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd?",
-          "kid": "effcadcbcc634296a6cf65e231f10000",
-          "key": "569c794c69ea496e9ad1887f557ea4dc",
-          "stream_id": "S_3EEC0DBFCF"
-        },
-        {
-          "channel_name": "HOTSTAR ENG - IN",
-          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd",
-          "kid": "14d0c8ee09944c32bafea44a987d0000",
-          "key": "74d35f4034b14854bd3ca83dd3aa2fb1",
-          "stream_id": "S_7E69FE54B2"
-        }
-      ],
-      "match_id": "M_D6B416C1F2"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "FC St. Pauli Vs Hertha BSC",
-      "eventInfo": {
-        "teamA": "FC St. Pauli",
-        "teamB": "Hertha BSC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2526/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2528/image",
-        "eventName": "2. Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "startTime": "2026-12-19 06:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SKY BUNDESLIGA - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1/0e3c984eb7284664919152f18e7915b1/cenc.mpd",
-          "kid": "42650c79c7a241e79d18488fef3d75da",
-          "key": "42c319fd698c3914b7bfbaa38d08e41e",
-          "stream_id": "S_8DE426A96F"
-        }
-      ],
-      "match_id": "M_A8E4630CF0"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Karlsruher SC Vs SG Dynamo Dresden",
-      "eventInfo": {
-        "teamA": "Karlsruher SC",
-        "teamB": "SG Dynamo Dresden",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2553/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2595/image",
-        "eventName": "2. Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "startTime": "2026-12-19 06:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SKY BUNDESLIGA - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/out/v1/84544ed7c3b04cf08fe395708cfcedc6/cenc.mpd",
-          "kid": "f38ce843871b3e5aa97b8461a093a424",
-          "key": "b51d62eeec9c136513c12ea7ec291f6f",
-          "stream_id": "S_4AD3F43FAE"
-        }
-      ],
-      "match_id": "M_B917B291C8"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "VfL Wolfsburg Vs Arminia Bielefeld",
-      "eventInfo": {
-        "teamA": "VfL Wolfsburg",
-        "teamB": "Arminia Bielefeld",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2524/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2540/image",
-        "eventName": "2. Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "startTime": "2026-12-19 06:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SKY BUNDESLIGA - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5khejitbfa/out/v1/cd1b46757d9741bfbf3edbc84a179f39/cenc.mpd",
-          "kid": "eb5d2d0b9a495fd6d6e3564017b4114c",
-          "key": "e6c14d3d9c6b4f3933991cb90324f1da",
-          "stream_id": "S_89DDFE705D"
-        }
-      ],
-      "match_id": "M_653825B4BF"
+      "match_id": "M_B22B761034"
     },
     {
       "status": "LIVE",
@@ -1075,120 +689,60 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Birmingham City Vs West Ham United",
+      "event_name": "AC Milan Vs Como",
       "eventInfo": {
-        "teamA": "Birmingham City",
-        "teamB": "West Ham United",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/9/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/37/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "2026-12-19 06:30:00 PM"
+        "teamA": "AC Milan",
+        "teamB": "Como",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2692/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2704/image",
+        "eventName": "Serie A",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "startTime": "2026-12-19 11:00:00 PM"
       },
       "streams": [
         {
           "channel_name": "DAZN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fhqpzqwz97/out/v1/b41e193854074486921bf0cce7c941f2/cenc.mpd",
-          "kid": "5f069e6eb5f58c9562b201e9ca4960eb",
-          "key": "f9ddfb01f765fdb0cdcd55fbf8a79047",
-          "stream_id": "S_D2F91A7CA4"
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4whddcpkzi/out/v1/b728c6596b334031bf8286b3f220f1f4/cenc.mpd",
+          "kid": "ad8e071c7c5f078a1cc378650835e3c2",
+          "key": "abcf07a882598451c8bf42cb5151b99b",
+          "stream_id": "S_DD4546EE45"
         },
         {
           "channel_name": "PARAMOUNT+ - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q6uh45n2rx/out/v1/c55ca4c9ba8b4719aeb63882a386a0f0/cenc.mpd",
-          "kid": "ce0b1bb1797ab852d1d801e91d796a14",
-          "key": "997cbca32c901f497901b42b4d225d5d",
-          "stream_id": "S_A25D7FAFF4"
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y2isxunkp7/out/v1/f005cc588ed74556a9aa483a19f8140e/cenc.mpd",
+          "kid": "0ca673684a6cf022badea139dd06cb39",
+          "key": "c4ff094857fdd0e31909166d3999a41f",
+          "stream_id": "S_72F7AB8C14"
         },
-        {
-          "channel_name": "CBS SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-          "kid": "d9623774ac5c8c351aafe97c5fe70267",
-          "key": "5164e6d05164a2d65fa8fcc962aa4861",
-          "stream_id": "S_B344801BDD"
-        }
-      ],
-      "match_id": "M_A73522D74C"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Brentford Vs Newcastle United",
-      "eventInfo": {
-        "teamA": "Brentford",
-        "teamB": "Newcastle United",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/50/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/39/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-19 06:30:00 PM"
-      },
-      "streams": [
         {
           "channel_name": "FUBO SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
-          "kid": "e09a0900100e5ac77d4adb45a602a86b",
-          "key": "7da511a38053d3e150d38f47ac7d8298",
-          "stream_id": "S_0731D88904"
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bbpdvk636f/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd",
+          "kid": "cc23aa02cc5895dee55d1782b207bfa6",
+          "key": "19e0255071b97a4ac4b577d5c4cbc5e0",
+          "stream_id": "S_AD771FA34E"
         },
         {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "kid": "69a5aa835a061ce64a630d1046727e40",
-          "key": "d02feac8a999bd06bf4059bf33411749",
-          "stream_id": "S_F7DD33D524"
-        },
-        {
-          "channel_name": "SKY SPORT PL - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-          "kid": "1106fb025da5b31657618344099c6c14",
-          "key": "788284538616a73b56214e90196a6e0f",
-          "stream_id": "S_D78A80CA31"
-        },
-        {
-          "channel_name": "CRICFy LIVE",
-          "stream_url": "https://hdl5.zrcpv.com/6cf6e5bd52f04b5db8f63e0a40c3aaed/JDn0Nh%2FeFMVDtX67Y9noyQlNS5n2jLutuKj5EvRwpvF%2F%2BFzm9gFFun6595jDx8V4U8JhoEWCPqb8pC0W5NYYtuJNSK1faAVqvKn58wBigFM%3D.m3u8",
-          "stream_id": "S_E75474F9B0"
+          "channel_name": "SPORT1 CZ - AQ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "kid": "11223344556677889900112233445566",
+          "key": "4b80724d0ef86bcb2c21f7999d67739d",
+          "stream_id": "S_1785C7C0D3"
         }
       ],
-      "match_id": "M_6F79F66871"
+      "match_id": "M_5A6381DC34"
     },
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Swansea City Vs Preston North End",
+      "event_name": "Burgos Club de Fútbol Vs Girona FC",
       "eventInfo": {
-        "teamA": "Swansea City",
-        "teamB": "Preston North End",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/74/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/21/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "2026-12-19 06:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kayyhpamdg/out/v1/76a3834081f14930aeb20b871b3fed36/cenc.mpd",
-          "kid": "2554a8fb71a7015a9adee1ca88ab91e5",
-          "key": "4e817d476c113bcd5ab73a37cd4ea50b",
-          "stream_id": "S_7B83DC95EA"
-        }
-      ],
-      "match_id": "M_59996A2930"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "CE Sabadell Vs UD Las Palmas",
-      "eventInfo": {
-        "teamA": "CE Sabadell",
-        "teamB": "UD Las Palmas",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/24335/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6577/image",
+        "teamA": "Burgos Club de Fútbol",
+        "teamB": "Girona FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2854/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/24264/image",
         "eventName": "LaLiga 2",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-19 07:00:00 PM"
+        "startTime": "2026-12-19 11:30:00 PM"
       },
       "streams": [
         {
@@ -1196,55 +750,65 @@
           "stream_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
           "kid": "a88617e904504ee291f49f0e60a51d49",
           "key": "17f92d59fde3b6d2bf4ffb48e8ca720a",
-          "stream_id": "S_2C8D73B90C"
+          "stream_id": "S_79455B2B6B"
         }
       ],
-      "match_id": "M_67123AF39E"
+      "match_id": "M_0C50980B50"
     },
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Sevilla Vs Real Racing Club",
+      "event_name": "Liverpool FC Vs Tottenham Hotspur",
       "eventInfo": {
-        "teamA": "Sevilla",
-        "teamB": "Real Racing Club",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2833/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2835/image",
-        "eventName": "LaLiga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "2026-12-19 07:00:00 PM"
+        "teamA": "Liverpool FC",
+        "teamB": "Tottenham Hotspur",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/44/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/33/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "2026-12-19 11:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "FUBO SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6boqtolda9/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
+          "kid": "594d39417928630c13797dd096333b94",
+          "key": "638a0c713e9c281b5d4079b8baea521d",
+          "stream_id": "S_2001E6269F"
+        },
+        {
+          "channel_name": "SKY SPORT PL - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
+          "kid": "1106fb025da5b31657618344099c6c14",
+          "key": "788284538616a73b56214e90196a6e0f",
+          "stream_id": "S_B34A9ED341"
+        }
+      ],
+      "match_id": "M_AA259296C5"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "RB Leipzig Vs Borussia Dortmund",
+      "eventInfo": {
+        "teamA": "RB Leipzig",
+        "teamB": "Borussia Dortmund",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/36360/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2673/image",
+        "eventName": "Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+        "startTime": "2026-12-19 11:30:00 PM"
       },
       "streams": [
         {
           "channel_name": "DAZN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tkvi8i5vrq/out/v1/b6b7b7cedee64808802e3779784872fa/cenc.mpd",
-          "kid": "1c99633d3841cea5e8325435a36ee75c",
-          "key": "ba16499bbbb3be1ee57de490d07c72ba",
-          "stream_id": "S_3C7719C9ED"
-        },
-        {
-          "channel_name": "FANCODE - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
-          "key": "f2886951de89b084ef21e4281ec20ab6",
-          "stream_id": "S_EDD9F44157"
-        },
-        {
-          "channel_name": "D SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-          "kid": "f836853d8eac19446ed9535f5fc568b1",
-          "key": "b3bc5ef00602b29abac7e482d3d9fbf3",
-          "stream_id": "S_19EAD7F107"
-        },
-        {
-          "channel_name": "ESPN DEPORTES - AQ",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "kid": "65cb9621899ef1b3815e01f9d441aa9f",
-          "key": "a4fa4d7cb0525057990cd5a34802b0e7",
-          "stream_id": "S_6F6268B376"
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/34q4io9woz/out/v1/d86412af37264afead1d71c9cfc21344/cenc.mpd",
+          "kid": "d59f0b12bf9756b117e9abcdaadfb1f2",
+          "key": "9af6a1d42fe7a93b994da85db6af0932",
+          "stream_id": "S_478F9FBC59"
         }
       ],
-      "match_id": "M_9C52C0395B"
+      "match_id": "M_5787F3A4FC"
     },
     {
       "status": "LIVE",
@@ -1407,6 +971,143 @@
     {
       "status": "UPCOMING",
       "Category": "Cricket",
+      "event_name": "IND vs SL",
+      "eventInfo": {
+        "teamA": "IND",
+        "teamB": "SL",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
+        "eventName": "T20 International",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+        "startTime": "2026-12-22 07:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd",
+          "kid": "ea624855d71fa25142c38707f3c84f6a",
+          "key": "3949dce507866d6f6a90884828b3092f",
+          "stream_id": "S_F425D24FF6"
+        },
+        {
+          "channel_name": "TNT SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+          "kid": "cc91508324ce9dcaf425a43d58f1d9d4",
+          "key": "643e5474d9edd87c7d9091c8c97994ca",
+          "stream_id": "S_6E4BA2B8EA"
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd",
+          "kid": "ea624855d71fa25142c38707f3c84f6a",
+          "key": "3949dce507866d6f6a90884828b3092f",
+          "stream_id": "S_1C8784B60B"
+        },
+        {
+          "channel_name": "TAPMAD FHD",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+          "stream_id": "S_29E08382A8"
+        },
+        {
+          "channel_name": "TAPMAD2 FHD",
+          "stream_url": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8",
+          "stream_id": "S_98F25F381E"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/OOOOAAAAAQA.m3u8",
+          "stream_id": "S_F1D47047D4"
+        },
+        {
+          "channel_name": "HOTSTAR ENG (IND)",
+          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd",
+          "kid": "14d0c8ee09944c32bafea44a987d0000",
+          "key": "74d35f4034b14854bd3ca83dd3aa2fb1",
+          "stream_id": "S_81335A8BFA"
+        },
+        {
+          "channel_name": "HOTSTAR HIN (IND)",
+          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd",
+          "kid": "effcadcbcc634296a6cf65e231f10000",
+          "key": "569c794c69ea496e9ad1887f557ea4dc",
+          "stream_id": "S_86B88FD4F0"
+        },
+        {
+          "channel_name": "HOTSTAR TAM (IND)",
+          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068337/9e957d4aa8054fdfa75a02de6c38e8d0/index.mpd",
+          "kid": "8cecd7ec1ee04eecb49ddbdc8c420000",
+          "key": "499ea72b59f14337a0acb057cd9dffc0",
+          "stream_id": "S_D12F1A31CD"
+        },
+        {
+          "channel_name": "HOTSTAR TEL (IND)",
+          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068283/9fdb797729344658957bd7382590c557/index.mpd",
+          "kid": "4de245d511444b37a263c1d86ce70000",
+          "key": "b326780ffb3d4dcf8d30fbc0f3008a22",
+          "stream_id": "S_77C8212B93"
+        },
+        {
+          "channel_name": "HOTSTAR KAN (IND)",
+          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068325/822fe9161d924f25a8f14d9a4e6f1b34/index.mpd",
+          "kid": "ae315fa52d544372a525f8b947a50000",
+          "key": "8224183f754244c09664e825535aea4e",
+          "stream_id": "S_2CC8CC9226"
+        },
+        {
+          "channel_name": "FANCODE (IND)",
+          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251162_english_hls_7713744bb573888_1ta-di_h264/index.m3u8",
+          "stream_id": "S_FCACEBD9D1"
+        },
+        {
+          "channel_name": "STAR HIN (IND)",
+          "stream_url": "https://jcevents.hotstar.com/bpk-tv/3e2fc1dd48093e6be356a1120c941e84/JioHotstar/3e2fc1dd48093e6be356a1120c941e84.m3u8",
+          "stream_id": "S_04B13D5119"
+        },
+        {
+          "channel_name": "SS HIN FHD (IND)",
+          "stream_url": "https://jcevents.hotstar.com/bpk-tv/082c75fa2fec61647e9192140d488d30/JioHotstar/082c75fa2fec61647e9192140d488d30.m3u8",
+          "stream_id": "S_6823CCB9B5"
+        },
+        {
+          "channel_name": "STAR TAM (IND)",
+          "stream_url": "https://jcevents.hotstar.com/bpk-tv/ee610073191492bdc18f85cafadf2751/JioHotstar/ee610073191492bdc18f85cafadf2751.m3u8",
+          "stream_id": "S_934FD10B91"
+        },
+        {
+          "channel_name": "STAR TEL (IND)",
+          "stream_url": "https://jcevents.hotstar.com/bpk-tv/b4c84678b55d580d7a9037d265be102f/JioHotstar/b4c84678b55d580d7a9037d265be102f.m3u8",
+          "stream_id": "S_403ECD75D9"
+        },
+        {
+          "channel_name": "WILLOW2 FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd",
+          "kid": "3630a97ffaca4d3c0583544bea59ceab",
+          "key": "de1207365f0e033854e6320284c46436",
+          "stream_id": "S_3423EBAAED"
+        },
+        {
+          "channel_name": "WILLOW2 ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd",
+          "kid": "3630a97ffaca4d3c0583544bea59ceab",
+          "key": "de1207365f0e033854e6320284c46436",
+          "stream_id": "S_E9BBF2513B"
+        },
+        {
+          "channel_name": "FOX CRICKET HD",
+          "stream_url": "",
+          "stream_id": "S_3BCEC5E4B6"
+        },
+        {
+          "channel_name": "WILLOW HD",
+          "stream_url": "",
+          "stream_id": "S_C4743C1416"
+        }
+      ],
+      "match_id": "M_0F6D2AD9C4"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
       "event_name": "IND-U19 vs SL-U19",
       "eventInfo": {
         "teamA": "IND-U19",
@@ -1484,6 +1185,86 @@
     {
       "status": "UPCOMING",
       "Category": "Cricket",
+      "event_name": "SA vs ENG",
+      "eventInfo": {
+        "teamA": "SA",
+        "teamB": "ENG",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
+        "eventName": "Basil D'Oliveira Trophy",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
+        "startTime": "2026-12-20 02:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/essdrccgsp/out/v1/ec34f31e848043da9b5ab4c48cbdf89f/cenc.mpd",
+          "kid": "764f0b6d1ca4f33451b5643147ab7dac",
+          "key": "a0306cb521bdc21cf420326b8b005985",
+          "stream_id": "S_B909C6CA46"
+        },
+        {
+          "channel_name": "FANCODE FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "kid": "59410808ba6e9198106152d447b84b3b",
+          "key": "06cdafdbc983147a5e19f6f3fac21e47",
+          "stream_id": "S_B4C202013C"
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/essdrccgsp/out/v1/ec34f31e848043da9b5ab4c48cbdf89f/cenc.mpd",
+          "kid": "764f0b6d1ca4f33451b5643147ab7dac",
+          "key": "a0306cb521bdc21cf420326b8b005985",
+          "stream_id": "S_74BA07C64E"
+        },
+        {
+          "channel_name": "SKY CRICKET FHD",
+          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8",
+          "stream_id": "S_88EB120BD7"
+        },
+        {
+          "channel_name": "TAPMAD FHD",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8",
+          "stream_id": "S_E1DA583165"
+        },
+        {
+          "channel_name": "A SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/a-sports/master.m3u8",
+          "stream_id": "S_08E664681E"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.44/hls/KKKKA.m3u8",
+          "stream_id": "S_B7430A15C6"
+        }
+      ],
+      "match_id": "M_97EE07BCC2"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "SCO vs HUR",
+      "eventInfo": {
+        "teamA": "SCO",
+        "teamB": "HUR",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187735/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187759/image",
+        "eventName": "Big Bash League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "startTime": "2026-12-20 02:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "stream_id": "S_826218BCB0"
+        }
+      ],
+      "match_id": "M_49AEDDA9CE"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
       "event_name": "SL-W vs AUS-W",
       "eventInfo": {
         "teamA": "SL-W",
@@ -1550,28 +1331,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Al-Qadsiah vs Al-Ahli",
-      "eventInfo": {
-        "teamA": "Al-Qadsiah",
-        "teamB": "Al-Ahli",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/56027/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/34469/image",
-        "eventName": "Saudi Super Cup",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",
-        "startTime": "2026-12-19 10:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_9C38D8FB6D"
-        }
-      ],
-      "match_id": "M_E2A063A865"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Albacete vs Mallorca",
       "eventInfo": {
         "teamA": "Albacete",
@@ -1612,28 +1371,6 @@
         }
       ],
       "match_id": "M_5A32058ABE"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Alverca vs Gil Vicente",
-      "eventInfo": {
-        "teamA": "Alverca",
-        "teamB": "Gil Vicente",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/190328/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3010/image",
-        "eventName": "Liga Portugal Betclic",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "startTime": "2026-12-20 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_84DB2F99D8"
-        }
-      ],
-      "match_id": "M_6FE471C837"
     },
     {
       "status": "UPCOMING",
@@ -1694,78 +1431,14 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_D3BC1B2F91"
+          "channel_name": "SKY TOP EVENT FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "kid": "368bd4ebe301406897324bc777650411",
+          "key": "69d27c2c2b7de927d67aacc973259901",
+          "stream_id": "S_80D20CD759"
         }
       ],
       "match_id": "M_293B71F48E"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Bournemouth vs Coventry",
-      "eventInfo": {
-        "teamA": "Bournemouth",
-        "teamB": "Coventry",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/60/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/11/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-19 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_85DFE95E59"
-        }
-      ],
-      "match_id": "M_275492A1AE"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Burgos vs Girona",
-      "eventInfo": {
-        "teamA": "Burgos",
-        "teamB": "Girona",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2854/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/24264/image",
-        "eventName": "LaLiga 2",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-19 11:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_56A9F871D2"
-        }
-      ],
-      "match_id": "M_DB15541B0A"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Burnley vs Stoke",
-      "eventInfo": {
-        "teamA": "Burnley",
-        "teamB": "Stoke",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/29/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "2026-12-19 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_A0EC1BFB46"
-        }
-      ],
-      "match_id": "M_5C07FCED1C"
     },
     {
       "status": "UPCOMING",
@@ -1814,28 +1487,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Ceuta vs Eibar",
-      "eventInfo": {
-        "teamA": "Ceuta",
-        "teamB": "Eibar",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2869/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2839/image",
-        "eventName": "LaLiga 2",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-19 09:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_B6D35DBACB"
-        }
-      ],
-      "match_id": "M_BBDDA9FFEA"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Charlton vs Arsenal",
       "eventInfo": {
         "teamA": "Charlton",
@@ -1880,50 +1531,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Derby vs Lincoln",
-      "eventInfo": {
-        "teamA": "Derby",
-        "teamB": "Lincoln",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/27/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/92/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "2026-12-19 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_65FB548224"
-        }
-      ],
-      "match_id": "M_0D939F7089"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Excelsior vs AZ",
-      "eventInfo": {
-        "teamA": "Excelsior",
-        "teamB": "AZ",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2967/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2950/image",
-        "eventName": "VriendenLoterij Eredivisie",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "2026-12-19 09:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_DA7A560D4D"
-        }
-      ],
-      "match_id": "M_F24C6894A5"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Feyenoord vs Twente",
       "eventInfo": {
         "teamA": "Feyenoord",
@@ -1964,50 +1571,6 @@
         }
       ],
       "match_id": "M_2792DC933F"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Fortuna vs Sparta",
-      "eventInfo": {
-        "teamA": "Fortuna",
-        "teamB": "Sparta",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2957/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2960/image",
-        "eventName": "VriendenLoterij Eredivisie",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "2026-12-19 11:45:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_1A943FC33B"
-        }
-      ],
-      "match_id": "M_06914C9F21"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Galatasaray vs Alanyaspor",
-      "eventInfo": {
-        "teamA": "Galatasaray",
-        "teamB": "Alanyaspor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3061/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6362/image",
-        "eventName": "Trendyol Süper Lig",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "startTime": "2026-12-19 10:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_AC8ACFEC32"
-        }
-      ],
-      "match_id": "M_A47CEF1624"
     },
     {
       "status": "UPCOMING",
@@ -2110,72 +1673,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Leeds vs Fulham",
-      "eventInfo": {
-        "teamA": "Leeds",
-        "teamB": "Fulham",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/43/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-19 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_4D612C067C"
-        }
-      ],
-      "match_id": "M_B05A546D4C"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Leipzig vs Dortmund",
-      "eventInfo": {
-        "teamA": "Leipzig",
-        "teamB": "Dortmund",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/36360/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2673/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-19 11:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_1E4E21717A"
-        }
-      ],
-      "match_id": "M_B2E19D7529"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Liverpool vs Tottenham",
-      "eventInfo": {
-        "teamA": "Liverpool",
-        "teamB": "Tottenham",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/44/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/33/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-19 11:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_39D3F18742"
-        }
-      ],
-      "match_id": "M_06227A8D69"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Lyon vs Nancy",
       "eventInfo": {
         "teamA": "Lyon",
@@ -2220,72 +1717,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Man City vs Hull",
-      "eventInfo": {
-        "teamA": "Man City",
-        "teamB": "Hull",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/17/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/96/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-19 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_6BC9BEBF6A"
-        }
-      ],
-      "match_id": "M_7220AB2F2C"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Middlesbrough vs Portsmouth",
-      "eventInfo": {
-        "teamA": "Middlesbrough",
-        "teamB": "Portsmouth",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/36/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "2026-12-19 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_0F2C3DD2D5"
-        }
-      ],
-      "match_id": "M_20E7BB60F4"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Milan vs Como",
-      "eventInfo": {
-        "teamA": "Milan",
-        "teamB": "Como",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2692/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2704/image",
-        "eventName": "Serie A",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "2026-12-19 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_D67FFA7A4D"
-        }
-      ],
-      "match_id": "M_7EF6F5D664"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "NEC vs ADO",
       "eventInfo": {
         "teamA": "NEC",
@@ -2304,50 +1735,6 @@
         }
       ],
       "match_id": "M_5547E2EFA5"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Norwich vs Wolve",
-      "eventInfo": {
-        "teamA": "Norwich",
-        "teamB": "Wolves",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/263/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "2026-12-19 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_487EC29368"
-        }
-      ],
-      "match_id": "M_4215A06210"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Osasuna vs Villarreal",
-      "eventInfo": {
-        "teamA": "Osasuna",
-        "teamB": "Villarreal",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2820/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2819/image",
-        "eventName": "LaLiga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "2026-12-19 11:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_1EAAA68CF4"
-        }
-      ],
-      "match_id": "M_6AB88138EF"
     },
     {
       "status": "UPCOMING",
@@ -2396,28 +1783,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Real Sociedad B vs Córdoba",
-      "eventInfo": {
-        "teamA": "Real Sociedad B",
-        "teamB": "Córdoba",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/24360/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2850/image",
-        "eventName": "LaLiga 2",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-19 11:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_FB5CEC2AAE"
-        }
-      ],
-      "match_id": "M_E6DE93EF7B"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Roma vs Juventu",
       "eventInfo": {
         "teamA": "Roma",
@@ -2430,9 +1795,11 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_A0EBA992BE"
+          "channel_name": "SPORT1 CZ FHD",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "kid": "11223344556677889900112233445566",
+          "key": "4b80724d0ef86bcb2c21f7999d67739d",
+          "stream_id": "S_207E9C49E5"
         }
       ],
       "match_id": "M_57F3EE25F4"
@@ -2506,28 +1873,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Southampton vs Blackburn",
-      "eventInfo": {
-        "teamA": "Southampton",
-        "teamB": "Blackburn",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/45/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/46/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "2026-12-19 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_9895031125"
-        }
-      ],
-      "match_id": "M_9FF810035B"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Utrecht vs Heerenveen",
       "eventInfo": {
         "teamA": "Utrecht",
@@ -2550,28 +1895,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Valencia vs Espanyol",
-      "eventInfo": {
-        "teamA": "Valencia",
-        "teamB": "Espanyol",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2828/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2814/image",
-        "eventName": "LaLiga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "2026-12-19 09:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_E614509C34"
-        }
-      ],
-      "match_id": "M_F4430344AD"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Valenciennes vs Lille",
       "eventInfo": {
         "teamA": "Valenciennes",
@@ -2590,28 +1913,6 @@
         }
       ],
       "match_id": "M_10DF7AD786"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Wrexham vs QPR",
-      "eventInfo": {
-        "teamA": "Wrexham",
-        "teamB": "QPR",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/64/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "2026-12-19 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_4530517BA8"
-        }
-      ],
-      "match_id": "M_774524259F"
     },
     {
       "status": "UPCOMING",
@@ -2665,33 +1966,11 @@
       "streams": [
         {
           "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_96195AB0DA"
+          "stream_url": "https://no.link",
+          "stream_id": "S_AE3AE282F5"
         }
       ],
       "match_id": "M_35CE77A4B2"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Cortland Red Dragons vs Baldwin Wallace Yellow Jacket",
-      "eventInfo": {
-        "teamA": "Cortland Red Dragons",
-        "teamB": "Baldwin Wallace Yellow Jackets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/453766/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/453870/image",
-        "eventName": "NCAA Division III National Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19689/image/dark",
-        "startTime": "2026-12-19 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_654923ECC3"
-        }
-      ],
-      "match_id": "M_DA41EC20B8"
     },
     {
       "status": "UPCOMING",
@@ -2709,8 +1988,8 @@
       "streams": [
         {
           "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_54ECB5A6FC"
+          "stream_url": "https://no.link",
+          "stream_id": "S_354BBE3E26"
         }
       ],
       "match_id": "M_B1A26D4F9F"
@@ -2731,8 +2010,8 @@
       "streams": [
         {
           "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_2A9D53957A"
+          "stream_url": "https://no.link",
+          "stream_id": "S_578D86C1D1"
         }
       ],
       "match_id": "M_79464CC980"
@@ -2895,9 +2174,11 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_A2F95D98C3"
+          "channel_name": "TSN 2 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
+          "kid": "85b277daf5aae05833fe43a68f587968",
+          "key": "d52d7e9bc0bcd98787efd547ac91eca0",
+          "stream_id": "S_571FAA34B0"
         }
       ],
       "match_id": "M_1957F58B69"
@@ -2918,8 +2199,8 @@
       "streams": [
         {
           "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_71A6512548"
+          "stream_url": "https://no.link",
+          "stream_id": "S_EE826A097A"
         }
       ],
       "match_id": "M_09927E8CF0"
@@ -3104,33 +2385,11 @@
       "streams": [
         {
           "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_DE1A4BE8C3"
+          "stream_url": "https://no.link",
+          "stream_id": "S_E768E49837"
         }
       ],
       "match_id": "M_B107DEA451"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Tennessee vs Iowa",
-      "eventInfo": {
-        "teamA": "Tennessee",
-        "teamB": "Iowa",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4328/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4322/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "2026-12-19 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_88294C7805"
-        }
-      ],
-      "match_id": "M_B22B761034"
     },
     {
       "status": "UPCOMING",
@@ -3147,9 +2406,11 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_6039E5A105"
+          "channel_name": "TSN 2 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
+          "kid": "85b277daf5aae05833fe43a68f587968",
+          "key": "d52d7e9bc0bcd98787efd547ac91eca0",
+          "stream_id": "S_7E3F1E10DA"
         }
       ],
       "match_id": "M_DE90525BBE"
@@ -3170,8 +2431,8 @@
       "streams": [
         {
           "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "stream_id": "S_48722F8ADA"
+          "stream_url": "https://no.link",
+          "stream_id": "S_597C65CACB"
         }
       ],
       "match_id": "M_42DDCACA30"
@@ -3336,374 +2597,6 @@
         }
       ],
       "match_id": "M_A55A8C0D9A"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "1. FSV Mainz 05 Vs 1. FC Köln",
-      "eventInfo": {
-        "teamA": "1. FSV Mainz 05",
-        "teamB": "1. FC Köln",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2556/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2671/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-19 08:30:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_ED7ADE98E6"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Bayer 04 Leverkusen Vs Eintracht Frankfurt",
-      "eventInfo": {
-        "teamA": "Bayer 04 Leverkusen",
-        "teamB": "Eintracht Frankfurt",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2681/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2674/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-19 08:30:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_D85C5B00FC"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "FC Augsburg Vs SC Paderborn 07",
-      "eventInfo": {
-        "teamA": "FC Augsburg",
-        "teamB": "SC Paderborn 07",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2600/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2561/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-19 08:30:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_86C22F9196"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "SV 07 Elversberg Vs Hamburger SV",
-      "eventInfo": {
-        "teamA": "SV 07 Elversberg",
-        "teamB": "Hamburger SV",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2598/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2676/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-19 08:30:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_0BE290EF60"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Bournemouth Vs Coventry City",
-      "eventInfo": {
-        "teamA": "Bournemouth",
-        "teamB": "Coventry City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/60/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/11/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-19 09:00:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_7E5898466E"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Burnley Vs Stoke City",
-      "eventInfo": {
-        "teamA": "Burnley",
-        "teamB": "Stoke City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/29/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "2026-12-19 09:00:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_C7852D6964"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Derby County Vs Lincoln City",
-      "eventInfo": {
-        "teamA": "Derby County",
-        "teamB": "Lincoln City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/27/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/92/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "2026-12-19 09:00:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_BBB67C821B"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Leeds United Vs Fulham",
-      "eventInfo": {
-        "teamA": "Leeds United",
-        "teamB": "Fulham",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/43/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-19 09:00:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_2BFD3417DF"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Manchester City Vs Hull City",
-      "eventInfo": {
-        "teamA": "Manchester City",
-        "teamB": "Hull City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/17/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/96/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-19 09:00:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_4699AE0E16"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Norwich City Vs Wolverhampton",
-      "eventInfo": {
-        "teamA": "Norwich City",
-        "teamB": "Wolverhampton",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/263/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "2026-12-19 09:00:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_DD527B2A7D"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Southampton Vs Blackburn Rovers",
-      "eventInfo": {
-        "teamA": "Southampton",
-        "teamB": "Blackburn Rovers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/45/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/46/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "2026-12-19 09:00:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_2728CB56AD"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Wrexham Vs Queens Park Rangers",
-      "eventInfo": {
-        "teamA": "Wrexham",
-        "teamB": "Queens Park Rangers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/64/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "2026-12-19 09:00:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_2E1E9527CD"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "AD Ceuta Vs Eibar",
-      "eventInfo": {
-        "teamA": "AD Ceuta",
-        "teamB": "Eibar",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2869/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2839/image",
-        "eventName": "LaLiga 2",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-19 09:15:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_C0B9F44EF6"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Excelsior Vs AZ Alkmaar",
-      "eventInfo": {
-        "teamA": "Excelsior",
-        "teamB": "AZ Alkmaar",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2967/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2950/image",
-        "eventName": "VriendenLoterij Eredivisie",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "2026-12-19 09:30:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_9F85772A7E"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "AC Milan Vs Como",
-      "eventInfo": {
-        "teamA": "AC Milan",
-        "teamB": "Como",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2692/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2704/image",
-        "eventName": "Serie A",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "2026-12-19 11:00:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_5A6381DC34"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Chateaubriant Vs Stade Brestois",
-      "eventInfo": {
-        "teamA": "Chateaubriant",
-        "teamB": "Stade Brestois",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6929/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1715/image",
-        "eventName": "Coupe de France",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "2026-12-19 11:00:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_125F52E90F"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "FC St Paul en Jarez Vs Troyes",
-      "eventInfo": {
-        "teamA": "FC St Paul en Jarez",
-        "teamB": "Troyes",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1074340/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1652/image",
-        "eventName": "Coupe de France",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "2026-12-19 11:00:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_70C616284C"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Lannion Vs Le Mans",
-      "eventInfo": {
-        "teamA": "Lannion",
-        "teamB": "Le Mans",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/304000/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1672/image",
-        "eventName": "Coupe de France",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "2026-12-19 11:00:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_CE1E1A3485"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Racing Club de France Vs Le Havre",
-      "eventInfo": {
-        "teamA": "Racing Club de France",
-        "teamB": "Le Havre",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/271880/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1662/image",
-        "eventName": "Coupe de France",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "2026-12-19 11:00:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_527B132F74"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "US Cosne Vs AJ Auxerre",
-      "eventInfo": {
-        "teamA": "US Cosne",
-        "teamB": "AJ Auxerre",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/455451/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1646/image",
-        "eventName": "Coupe de France",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "2026-12-19 11:00:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_FCB8B18159"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Burgos Club de Fútbol Vs Girona FC",
-      "eventInfo": {
-        "teamA": "Burgos Club de Fútbol",
-        "teamB": "Girona FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2854/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/24264/image",
-        "eventName": "LaLiga 2",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-19 11:30:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_0C50980B50"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Liverpool FC Vs Tottenham Hotspur",
-      "eventInfo": {
-        "teamA": "Liverpool FC",
-        "teamB": "Tottenham Hotspur",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/44/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/33/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-19 11:30:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_AA259296C5"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "RB Leipzig Vs Borussia Dortmund",
-      "eventInfo": {
-        "teamA": "RB Leipzig",
-        "teamB": "Borussia Dortmund",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/36360/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2673/image",
-        "eventName": "Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-19 11:30:00 PM"
-      },
-      "streams": [],
-      "match_id": "M_5787F3A4FC"
     },
     {
       "status": "UPCOMING",
@@ -3941,6 +2834,54 @@
     {
       "status": "UPCOMING",
       "Category": "Cricket",
+      "event_name": "South Africa Vs England",
+      "eventInfo": {
+        "teamA": "South Africa",
+        "teamB": "England",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
+        "eventName": "Basil D'Oliveira Trophy",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
+        "startTime": "2026-12-20 02:00:56 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ovsjjv8wm2/out/v1/0c4a71f3e4f645adb2ce50ae4723befe/cenc.mpd",
+          "kid": "0ba4b7cb7d1c5e40ae0022539b5805e5",
+          "key": "cba9f5a1dd457da91282e9f117ed85eb",
+          "stream_id": "S_A766905031"
+        },
+        {
+          "channel_name": "WILLOW - ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ovsjjv8wm2/out/v1/0c4a71f3e4f645adb2ce50ae4723befe/cenc.mpd",
+          "kid": "0ba4b7cb7d1c5e40ae0022539b5805e5",
+          "key": "cba9f5a1dd457da91282e9f117ed85eb",
+          "stream_id": "S_08AA3F3C31"
+        },
+        {
+          "channel_name": "FANCODE - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "kid": "59410808ba6e9198106152d447b84b3b",
+          "key": "06cdafdbc983147a5e19f6f3fac21e47",
+          "stream_id": "S_3BFD3D5A73"
+        },
+        {
+          "channel_name": "SKY CRICKET - AQ",
+          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+          "stream_id": "S_BF7EAD8895"
+        },
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8",
+          "stream_id": "S_42515CD253"
+        }
+      ],
+      "match_id": "M_61F5B20D09"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
       "event_name": "Perth Scorchers Vs Hobart Hurricanes",
       "eventInfo": {
         "teamA": "Perth Scorchers",
@@ -4097,6 +3038,63 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "India Vs Sri Lanka",
+      "eventInfo": {
+        "teamA": "India",
+        "teamB": "Sri Lanka",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
+        "eventName": "T20 International",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+        "startTime": "2026-12-22 07:30:45 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd",
+          "kid": "ea624855d71fa25142c38707f3c84f6a",
+          "key": "3949dce507866d6f6a90884828b3092f",
+          "stream_id": "S_19A5191BFE"
+        },
+        {
+          "channel_name": "WILLOW - ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd",
+          "kid": "ea624855d71fa25142c38707f3c84f6a",
+          "key": "3949dce507866d6f6a90884828b3092f",
+          "stream_id": "S_9BBAD350A5"
+        },
+        {
+          "channel_name": "TNT SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+          "kid": "cc91508324ce9dcaf425a43d58f1d9d4",
+          "key": "643e5474d9edd87c7d9091c8c97994ca",
+          "stream_id": "S_B241E669F5"
+        },
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+          "stream_id": "S_BDA81B7617"
+        },
+        {
+          "channel_name": "HOTSTAR HIN - IN",
+          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd?",
+          "kid": "effcadcbcc634296a6cf65e231f10000",
+          "key": "569c794c69ea496e9ad1887f557ea4dc",
+          "stream_id": "S_5101483A00"
+        },
+        {
+          "channel_name": "HOTSTAR ENG - IN",
+          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd",
+          "kid": "14d0c8ee09944c32bafea44a987d0000",
+          "key": "74d35f4034b14854bd3ca83dd3aa2fb1",
+          "stream_id": "S_7D0CE515E5"
+        }
+      ],
+      "match_id": "M_88D7A88792"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Boxing",
       "event_name": "Yair Rodriguez Vs Steve Garcia",
       "eventInfo": {
@@ -4226,62 +3224,6 @@
     {
       "status": "ENDED",
       "Category": "Cricket",
-      "event_name": "THU vs SIX",
-      "eventInfo": {
-        "teamA": "THU",
-        "teamB": "SIX",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187764/image",
-        "eventName": "Big Bash League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "startTime": "2026-12-19 02:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8rydhbhfya/out/v1/c441658d13684294b45ccaf534830e75/cenc.mpd",
-          "kid": "4e021b785b5ffa48561069c0e68b7892",
-          "key": "22d074d52403c3671788c9bb6bb9f473",
-          "stream_id": "S_5A89169B0A"
-        },
-        {
-          "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/8rydhbhfya/out/v1/c441658d13684294b45ccaf534830e75/cenc.mpd",
-          "kid": "4e021b785b5ffa48561069c0e68b7892",
-          "key": "22d074d52403c3671788c9bb6bb9f473",
-          "stream_id": "S_434EB72FDB"
-        },
-        {
-          "channel_name": "PTV SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "stream_id": "S_94C3FC8B5D"
-        },
-        {
-          "channel_name": "SandBrix HD",
-          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
-          "stream_id": "S_B56A3DDD3B"
-        },
-        {
-          "channel_name": "TEN SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "stream_id": "S_69FC7ADB5A"
-        },
-        {
-          "channel_name": "TAPMAD FHD",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-          "stream_id": "S_ED3CAC2A50"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/OOOOAAAAAQ.m3u8",
-          "stream_id": "S_019681D1B8"
-        }
-      ],
-      "match_id": "M_FA3FC37306"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Cricket",
       "event_name": "WI-W vs PAK-W",
       "eventInfo": {
         "teamA": "WI-W",
@@ -4325,6 +3267,309 @@
     {
       "status": "ENDED",
       "Category": "Football",
+      "event_name": "Aston Villa vs London City",
+      "eventInfo": {
+        "teamA": "Aston Villa",
+        "teamB": "London City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/266375/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/326573/image",
+        "eventName": "Women's Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
+        "startTime": "2026-12-19 06:45:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/reoev8m4cg/out/v1/82a35f78bcfd4419a61061be6a1b0121/cenc.mpd",
+          "kid": "3088b98eaebb53279264b334f207e90d",
+          "key": "92cf88d7b1faabae7824cccfc25b3e99",
+          "stream_id": "S_C176CC9E18"
+        },
+        {
+          "channel_name": "SKY SPORTS EPL",
+          "stream_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8",
+          "stream_id": "S_94DBDBAB0B"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.44/hls/GTTT.m3u8",
+          "stream_id": "S_B6E07A9229"
+        }
+      ],
+      "match_id": "M_66DC339D2E"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Augsburg vs Paderborn",
+      "eventInfo": {
+        "teamA": "Augsburg",
+        "teamB": "Paderborn",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2600/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2561/image",
+        "eventName": "Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+        "startTime": "2026-12-19 08:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fz0ggr31fm/out/v1/8d8a55a7719d457ea593bc8367e19195/cenc.mpd",
+          "kid": "26995032dc518c9534a44c8971aec678",
+          "key": "2015bd5aed76031873527604723f1539",
+          "stream_id": "S_20C4322BE7"
+        },
+        {
+          "channel_name": "SKY BUNDESLIGA FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrejffyflm/out/v1/ad9a8d717bfc45d095f23a92925d7b1f/cenc.mpd",
+          "kid": "5e0ee93e86d783f011561f18ff8f34e6",
+          "key": "b570eceee332c7e50f87fca1f51e0966",
+          "stream_id": "S_929CC92920"
+        },
+        {
+          "channel_name": "BUNDESLIGA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62914/load-playlist-multi",
+          "stream_id": "S_7D52949281"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/LEEEQQQA.m3u8",
+          "stream_id": "S_409345C6EE"
+        }
+      ],
+      "match_id": "M_C8427162AF"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Başakşehir vs Erzurumspor",
+      "eventInfo": {
+        "teamA": "Başakşehir",
+        "teamB": "Erzurumspor",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3086/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/55603/image",
+        "eventName": "Trendyol Süper Lig",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+        "startTime": "2026-12-19 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/FMMMAAAQQQ.m3u8",
+          "stream_id": "S_E739DC0B56"
+        }
+      ],
+      "match_id": "M_69ED0B9080"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Birmingham vs West Ham",
+      "eventInfo": {
+        "teamA": "Birmingham",
+        "teamB": "West Ham",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/9/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/37/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "2026-12-19 06:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fhqpzqwz97/out/v1/b41e193854074486921bf0cce7c941f2/cenc.mpd",
+          "kid": "5f069e6eb5f58c9562b201e9ca4960eb",
+          "key": "f9ddfb01f765fdb0cdcd55fbf8a79047",
+          "stream_id": "S_86766B7F1B"
+        },
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q6uh45n2rx/out/v1/c55ca4c9ba8b4719aeb63882a386a0f0/cenc.mpd",
+          "kid": "ce0b1bb1797ab852d1d801e91d796a14",
+          "key": "997cbca32c901f497901b42b4d225d5d",
+          "stream_id": "S_EFF5A58479"
+        },
+        {
+          "channel_name": "CBS SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+          "kid": "d9623774ac5c8c351aafe97c5fe70267",
+          "key": "5164e6d05164a2d65fa8fcc962aa4861",
+          "stream_id": "S_9393E5276F"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/NNNN.m3u8",
+          "stream_id": "S_7A46094B62"
+        }
+      ],
+      "match_id": "M_A39D0AB5D0"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Bournemouth vs Coventry",
+      "eventInfo": {
+        "teamA": "Bournemouth",
+        "teamB": "Coventry",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/60/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/11/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "2026-12-19 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "FUBO SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xctuuf1pgk/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd",
+          "kid": "409eca4d172bc4bbe0350b2193262294",
+          "key": "d82a59ae46b6bb9d5c2163896c3f5c3b",
+          "stream_id": "S_5382CB9742"
+        },
+        {
+          "channel_name": "PEACOCK HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62916/load-playlist-multi",
+          "stream_id": "S_5DCAD75CB3"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.50/hls/Q5555.m3u8",
+          "stream_id": "S_A9BE9B4AE8"
+        },
+        {
+          "channel_name": "SERVER 1",
+          "stream_url": "",
+          "stream_id": "S_9AFB5FF1FB"
+        },
+        {
+          "channel_name": "SERVER 2",
+          "stream_url": "",
+          "stream_id": "S_C9FC6D1695"
+        },
+        {
+          "channel_name": "SERVER 3",
+          "stream_url": "",
+          "stream_id": "S_69988C175E"
+        }
+      ],
+      "match_id": "M_275492A1AE"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Brentford vs Newcastle",
+      "eventInfo": {
+        "teamA": "Brentford",
+        "teamB": "Newcastle",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/50/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/39/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "2026-12-19 06:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "FUBO SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
+          "kid": "e09a0900100e5ac77d4adb45a602a86b",
+          "key": "7da511a38053d3e150d38f47ac7d8298",
+          "stream_id": "S_DCCA9FFCCB"
+        },
+        {
+          "channel_name": "TNT SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "kid": "69a5aa835a061ce64a630d1046727e40",
+          "key": "d02feac8a999bd06bf4059bf33411749",
+          "stream_id": "S_9304A8CBF8"
+        },
+        {
+          "channel_name": "SKY SPORT PL FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
+          "kid": "1106fb025da5b31657618344099c6c14",
+          "key": "788284538616a73b56214e90196a6e0f",
+          "stream_id": "S_527D13EAE0"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.55/hls/LLLL.m3u8",
+          "stream_id": "S_34592DC720"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://hdl5.zrcpv.com/6cf6e5bd52f04b5db8f63e0a40c3aaed/JDn0Nh%2FeFMVDtX67Y9noyQlNS5n2jLutuKj5EvRwpvF%2F%2BFzm9gFFun6595jDx8V4U8JhoEWCPqb8pC0W5NYYtuJNSK1faAVqvKn58wBigFM%3D.m3u8",
+          "stream_id": "S_F3C5BC5049"
+        },
+        {
+          "channel_name": "SERVER 1",
+          "stream_url": "",
+          "stream_id": "S_086E7CD0F4"
+        },
+        {
+          "channel_name": "SERVER 2",
+          "stream_url": "",
+          "stream_id": "S_7647182499"
+        },
+        {
+          "channel_name": "SERVER 3",
+          "stream_url": "",
+          "stream_id": "S_EB5DF94EC6"
+        }
+      ],
+      "match_id": "M_5F67ED0024"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Brighton vs Chelsea",
+      "eventInfo": {
+        "teamA": "Brighton",
+        "teamB": "Chelsea",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/266376/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/66768/image",
+        "eventName": "Women's Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
+        "startTime": "2026-12-19 06:45:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oqkp2wzmje/out/v1/fc3ff095cc514d3f80f44b96fe2af2ae/cenc.mpd",
+          "kid": "e4edcb94518ed1d32fd1fea196bcfb76",
+          "key": "3ecf68f579724ac5b74defc723494527",
+          "stream_id": "S_76C209C74D"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.44/hls/GTTTA.m3u8",
+          "stream_id": "S_D76C88F3F5"
+        }
+      ],
+      "match_id": "M_210D044D16"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Bristol City vs Cardiff",
+      "eventInfo": {
+        "teamA": "Bristol City",
+        "teamB": "Cardiff",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/58/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/61/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "2026-12-19 06:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/NNNNA.m3u8",
+          "stream_id": "S_D57A027089"
+        }
+      ],
+      "match_id": "M_234C6D62E0"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
       "event_name": "Bundesliga Conference vs Bundesliga Conference",
       "eventInfo": {
         "teamA": "Bundesliga Conference",
@@ -4333,25 +3578,112 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
         "eventName": "Bundesliga Conference",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-12 08:30:00 PM"
+        "startTime": "2026-12-19 08:25:00 PM"
       },
       "streams": [
         {
           "channel_name": "DAZN ENG FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/peg0u7lcfx/out/v1/062b2e49d5bb499695e5f50f0b91fac0/cenc.mpd",
-          "kid": "5b1f3dbc0ca1753a924f1a4393d18bec",
-          "key": "032e453d99cb77801ef3c46293e15978",
-          "stream_id": "S_1A59A8ECA1"
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ny2kfdytbf/out/v1/b6a59301f52a458eaf9e5917f92c4dd5/cenc.mpd",
+          "kid": "aec05224733114c72be9a90d44a8f4bd",
+          "key": "ea902ffad2f978dac27dbca5b22ca0f0",
+          "stream_id": "S_4C66915569"
         },
         {
           "channel_name": "DAZN DE FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cu3r593vpq/out/v1/89e94d13a5d0433dbfa8bc0d9336b3dd/cenc.mpd",
-          "kid": "03c07ea8ffbaf0f723ee9243936319b2",
-          "key": "b4f3464c657e11ddf1d443a67465509e",
-          "stream_id": "S_900E2229DA"
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5s9ehyo2d2/out/v1/a172c267f25041479428b419fdd5bfd3/cenc.mpd",
+          "kid": "e5a75ed140ec7b3f65c9e3d274efe719",
+          "key": "b2aef45217e3d84c3dda58cc92d0de21",
+          "stream_id": "S_2A33F2EFBE"
         }
       ],
-      "match_id": "M_C6C66B1211"
+      "match_id": "M_BC0A905AED"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Burnley vs Stoke",
+      "eventInfo": {
+        "teamA": "Burnley",
+        "teamB": "Stoke",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/29/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "2026-12-19 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m5jhc11ph6/out/v1/8594fcca3d614cc8ab0feeb88317d8de/cenc.mpd",
+          "kid": "4e57c5410e4a72e3b11482cace780430",
+          "key": "4ced47c02942d83758f20d0ab022ee7d",
+          "stream_id": "S_A4254A5405"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.50/hls/IVVVAaaa.m3u8",
+          "stream_id": "S_BF9BC6A556"
+        }
+      ],
+      "match_id": "M_5C07FCED1C"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Derby vs Lincoln",
+      "eventInfo": {
+        "teamA": "Derby",
+        "teamB": "Lincoln",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/27/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/92/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "2026-12-19 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.55/hls/BKKKAAAA.m3u8",
+          "stream_id": "S_A983EFDBE8"
+        }
+      ],
+      "match_id": "M_0D939F7089"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Elversberg vs HSV",
+      "eventInfo": {
+        "teamA": "Elversberg",
+        "teamB": "HSV",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2598/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2676/image",
+        "eventName": "Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+        "startTime": "2026-12-19 08:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wxjeam5dbi/out/v1/bab059d1fd5e453bb8e2ba840df64c1b/cenc.mpd",
+          "kid": "4e4a6348a983c911d7184f1e71316e60",
+          "key": "2c73e50407f40d7e609bf6b55c9b7d74",
+          "stream_id": "S_DCEC54D610"
+        },
+        {
+          "channel_name": "SKY BUNDESLIGA FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1/0e3c984eb7284664919152f18e7915b1/cenc.mpd",
+          "kid": "42650c79c7a241e79d18488fef3d75da",
+          "key": "42c319fd698c3914b7bfbaa38d08e41e",
+          "stream_id": "S_BC473E4CBE"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/LEEEQQQAAA.m3u8",
+          "stream_id": "S_63D5486205"
+        }
+      ],
+      "match_id": "M_CC1ED26551"
     },
     {
       "status": "ENDED",
@@ -4394,6 +3726,64 @@
     {
       "status": "ENDED",
       "Category": "Football",
+      "event_name": "Grimsby vs Barnet",
+      "eventInfo": {
+        "teamA": "Grimsby",
+        "teamB": "Barnet",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/18/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/77/image",
+        "eventName": "League Two",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/25/image/dark",
+        "startTime": "2026-12-19 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5kbdl2a8qo/out/v1/fcbf4e11ba58452f8167cf8d10b91f38/cenc.mpd",
+          "kid": "c21560e788115a7d1e4f294917752106",
+          "key": "0758716bf8547d81b3eafbda9352d872",
+          "stream_id": "S_700DD34BB8"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.50/hls/IVVV.m3u8",
+          "stream_id": "S_9F0640EB57"
+        }
+      ],
+      "match_id": "M_A575C02F80"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Karlsruhe vs Dresden",
+      "eventInfo": {
+        "teamA": "Karlsruhe",
+        "teamB": "Dresden",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2553/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2595/image",
+        "eventName": "2. Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+        "startTime": "2026-12-19 06:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SKY BUNDESLIGA FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/out/v1/84544ed7c3b04cf08fe395708cfcedc6/cenc.mpd",
+          "kid": "f38ce843871b3e5aa97b8461a093a424",
+          "key": "b51d62eeec9c136513c12ea7ec291f6f",
+          "stream_id": "S_093DAACC78"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/J555AAA.m3u8",
+          "stream_id": "S_B920E55381"
+        }
+      ],
+      "match_id": "M_0CE4773B2E"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
       "event_name": "Konyaspor vs Eyüpspor",
       "eventInfo": {
         "teamA": "Konyaspor",
@@ -4421,38 +3811,533 @@
     {
       "status": "ENDED",
       "Category": "Football",
-      "event_name": "Melbourne City vs Melbourne Victory",
+      "event_name": "Leeds vs Fulham",
       "eventInfo": {
-        "teamA": "Melbourne City",
-        "teamB": "Melbourne Victory",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/42210/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/5970/image",
-        "eventName": "A-League Men",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-        "startTime": "2026-12-19 02:40:00 PM"
+        "teamA": "Leeds",
+        "teamB": "Fulham",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/43/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "2026-12-19 09:00:00 PM"
       },
       "streams": [
         {
-          "channel_name": "TNT SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "kid": "69a5aa835a061ce64a630d1046727e40",
-          "key": "d02feac8a999bd06bf4059bf33411749",
-          "stream_id": "S_0F30BA5CC1"
+          "channel_name": "FUBO SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5th1wwohfv/out/v1/4da9b7d2b1414cb28afd976da2c3b840/cenc.mpd",
+          "kid": "0785d7e1b294ce5bb05674bf6ac65092",
+          "key": "b6803ee18b8e4fee4b2a4325ae4c7a2d",
+          "stream_id": "S_BDC4D6046E"
         },
         {
-          "channel_name": "SportDigital Fussball",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "kid": "0ad4080cdff8c60b1233b22087f0b340",
-          "key": "285f129c5eca01dd08a5d5a14ad801c8",
-          "stream_id": "S_DC912BE782"
+          "channel_name": "SKY MIX DE FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
+          "kid": "fa23a7c0d9c82f0c7b113506e202af8c",
+          "key": "a883237ef30932b731f71aa59a0805c0",
+          "stream_id": "S_FF465BEB8F"
+        },
+        {
+          "channel_name": "SKY MIX DE HD",
+          "stream_url": "https://bl.rutube.ru/livestream/a8983f2de47db830f6a6977cb71a13df/index.m3u8",
+          "stream_id": "S_9B498F5494"
+        },
+        {
+          "channel_name": "USA NETWORK HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62917/load-playlist-multi",
+          "stream_id": "S_0F5D66C89E"
         },
         {
           "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.55/hls/55GGG.m3u8",
-          "stream_id": "S_84F80148D3"
+          "stream_url": "http://193.47.62.44/hls/Q5555A.m3u8",
+          "stream_id": "S_A371763ECC"
+        },
+        {
+          "channel_name": "SERVER 1",
+          "stream_url": "",
+          "stream_id": "S_8FCA64048B"
+        },
+        {
+          "channel_name": "SERVER 2",
+          "stream_url": "",
+          "stream_id": "S_CBE5A3B570"
+        },
+        {
+          "channel_name": "SERVER 3",
+          "stream_url": "",
+          "stream_id": "S_80613D01FD"
         }
       ],
-      "match_id": "M_0E5E819A75"
+      "match_id": "M_B05A546D4C"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Leverkusen vs Frankfurt",
+      "eventInfo": {
+        "teamA": "Leverkusen",
+        "teamB": "Frankfurt",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2681/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2674/image",
+        "eventName": "Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+        "startTime": "2026-12-19 08:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0faazbynrr/out/v1/2eab3d82ee7345a4bddc8bd84e938c03/cenc.mpd",
+          "kid": "24f600f83db2e7d3d13bc2bfb15e6237",
+          "key": "4c0489113fa0725b56482a83c600e9c5",
+          "stream_id": "S_C3FC8C146D"
+        },
+        {
+          "channel_name": "SKY BUNDESLIGA FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/voytp3p31f/out/v1/0865f52bcc8243f48d25d5f1e7b5fd37/cenc.mpd",
+          "kid": "28c270de72ed2ffab8b477c2f3d35c61",
+          "key": "dfe35a85f9ba6326a2f9f8514bac99b8",
+          "stream_id": "S_639877C4FF"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/LEEEQQQAA.m3u8",
+          "stream_id": "S_55C352D729"
+        }
+      ],
+      "match_id": "M_AE02F16754"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Mainz 05 vs Köln",
+      "eventInfo": {
+        "teamA": "Mainz 05",
+        "teamB": "Köln",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2556/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2671/image",
+        "eventName": "Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+        "startTime": "2026-12-19 08:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uxyzviuyeo/out/v1/eb76af6e8df14ae69e0cc5998cfecafb/cenc.mpd",
+          "kid": "0efba3b021f95981931181d31e9d67e9",
+          "key": "b29fcb86197e503605143ab8d495e1f5",
+          "stream_id": "S_1420C460F2"
+        },
+        {
+          "channel_name": "SKY BUNDESLIGA FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ubiowncrej/out/v1/def874d66d3b4dfa99c354ee7d0855c0/cenc.mpd",
+          "kid": "f38ce843871b3e5aa97b8461a093a424",
+          "key": "b51d62eeec9c136513c12ea7ec291f6f",
+          "stream_id": "S_6BA869C03B"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/LEEEQQQAAAQ.m3u8",
+          "stream_id": "S_CFE2464928"
+        }
+      ],
+      "match_id": "M_58E429266B"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Man City vs Hull",
+      "eventInfo": {
+        "teamA": "Man City",
+        "teamB": "Hull",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/17/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/96/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "2026-12-19 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "FUBO SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
+          "kid": "65f9ed4580a4af3c117a339c44cdfe3b",
+          "key": "3e7d40c4b2ca331fe48bd65acae439d7",
+          "stream_id": "S_0CBD62D6EE"
+        },
+        {
+          "channel_name": "FUBO SPORTS ALT",
+          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
+          "kid": "42f72c025dd53039244adc13b7e31dad",
+          "key": "a7bd941a19f6dd14f3004a623a6ad3a1",
+          "stream_id": "S_EA3D270B73"
+        },
+        {
+          "channel_name": "SKY SPORT PL FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
+          "kid": "1106fb025da5b31657618344099c6c14",
+          "key": "788284538616a73b56214e90196a6e0f",
+          "stream_id": "S_398EDEFE3D"
+        },
+        {
+          "channel_name": "PEACOCK HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62915/load-playlist-multi",
+          "stream_id": "S_DE002DD56A"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.50/hls/Q5555AA.m3u8",
+          "stream_id": "S_9160160C1A"
+        },
+        {
+          "channel_name": "SERVER 1",
+          "stream_url": "",
+          "stream_id": "S_FA91047B82"
+        },
+        {
+          "channel_name": "SERVER 2",
+          "stream_url": "",
+          "stream_id": "S_FDE4494C2E"
+        },
+        {
+          "channel_name": "SERVER 3",
+          "stream_url": "",
+          "stream_id": "S_617FE98B3B"
+        }
+      ],
+      "match_id": "M_7220AB2F2C"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Middlesbrough vs Portsmouth",
+      "eventInfo": {
+        "teamA": "Middlesbrough",
+        "teamB": "Portsmouth",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/36/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "2026-12-19 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oimjj7p8jc/out/v1/1a522715dfb8482d85e0c60c8a78b70a/cenc.mpd",
+          "kid": "e3926cbab436689e16a870fcd6ddb14a",
+          "key": "282bf2d5a7229940bededffc3ab0f376",
+          "stream_id": "S_A305477384"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/POPOPOAAAQQ.m3u8",
+          "stream_id": "S_378860CB9D"
+        }
+      ],
+      "match_id": "M_20E7BB60F4"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Millwall vs Charlton",
+      "eventInfo": {
+        "teamA": "Millwall",
+        "teamB": "Charlton",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/25/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/47/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "2026-12-19 06:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/NNNNAA.m3u8",
+          "stream_id": "S_D7BD641B92"
+        }
+      ],
+      "match_id": "M_17E7242C41"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Norwich vs Wolve",
+      "eventInfo": {
+        "teamA": "Norwich",
+        "teamB": "Wolves",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/263/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "2026-12-19 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6sctzuw6gp/out/v1/76a08776af29425bb26cc9054d8374b3/cenc.mpd",
+          "kid": "dbf0d3b1f068db6e2df896687cab862e",
+          "key": "87526bc4e5ff670c7344159543a35956",
+          "stream_id": "S_E9175C3957"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.44/hls/BFFFAAAQQ.m3u8",
+          "stream_id": "S_A2318CAA84"
+        }
+      ],
+      "match_id": "M_4215A06210"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Reading vs Leicester",
+      "eventInfo": {
+        "teamA": "Reading",
+        "teamB": "Leicester",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/28/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/31/image",
+        "eventName": "League One",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+        "startTime": "2026-12-19 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fycbzt6lm9/out/v1/a9c9e9c91c404e079736d0fd1cc346db/cenc.mpd",
+          "kid": "e8b8eda4571853e9b0353156be64cf96",
+          "key": "85ff2fff67be9e4f8eee3f4bd780ade1",
+          "stream_id": "S_59412BB26C"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.50/hls/IVVVAaa.m3u8",
+          "stream_id": "S_797BD9CBC3"
+        }
+      ],
+      "match_id": "M_8BF5779B10"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Sabadell vs Las Palma",
+      "eventInfo": {
+        "teamA": "Sabadell",
+        "teamB": "Las Palmas",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24335/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6577/image",
+        "eventName": "LaLiga 2",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+        "startTime": "2026-12-19 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Laliga Hipermotion",
+          "stream_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+          "kid": "a88617e904504ee291f49f0e60a51d49",
+          "key": "17f92d59fde3b6d2bf4ffb48e8ca720a",
+          "stream_id": "S_34F4C3F668"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/FMMMAAA.m3u8",
+          "stream_id": "S_D041C7CCB4"
+        }
+      ],
+      "match_id": "M_59DE3A8D59"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Sassuolo vs Parma",
+      "eventInfo": {
+        "teamA": "Sassuolo",
+        "teamB": "Parma",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2793/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2690/image",
+        "eventName": "Serie A",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "startTime": "2026-12-19 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mbokglmsq8/out/v1/dea13204cadb45d1ac9712f00f997e3e/cenc.mpd",
+          "kid": "aa223617692d34cd1edc1b470a3eac4f",
+          "key": "b9ee36307f21e8dd5a119ce4967aa32a",
+          "stream_id": "S_F001D95327"
+        },
+        {
+          "channel_name": "FUBO SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0b2eu1zgiw/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd",
+          "kid": "6696a128b4b3042500b44ef06878149f",
+          "key": "14440d2d1b47de0759d77dd0f3ea0823",
+          "stream_id": "S_B5465EA451"
+        },
+        {
+          "channel_name": "DAZN ITALIA FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2gz0ljcbmw/out/v1/558a35dba0274d5ea1dae987c06c4d11/cenc.mpd",
+          "kid": "6ce3e901f93d90927ef35b5362194291",
+          "key": "e10b8ba5c756162decb3cf64e4ad61f5",
+          "stream_id": "S_28D3BBFF9D"
+        },
+        {
+          "channel_name": "Serie A HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62913/load-playlist-multi",
+          "stream_id": "S_0BBCE15840"
+        },
+        {
+          "channel_name": "SPORT1 CZ FHD",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "kid": "11223344556677889900112233445566",
+          "key": "4b80724d0ef86bcb2c21f7999d67739d",
+          "stream_id": "S_34642B7CCA"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/GPPPAAAAQQQQ.m3u8",
+          "stream_id": "S_070E78A714"
+        }
+      ],
+      "match_id": "M_DF463FA9B1"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Sevilla vs Racing Club",
+      "eventInfo": {
+        "teamA": "Sevilla",
+        "teamB": "Racing Club",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2833/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2835/image",
+        "eventName": "LaLiga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+        "startTime": "2026-12-19 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN Multi Commentary",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tkvi8i5vrq/out/v1/b6b7b7cedee64808802e3779784872fa/cenc.mpd",
+          "kid": "1c99633d3841cea5e8325435a36ee75c",
+          "key": "ba16499bbbb3be1ee57de490d07c72ba",
+          "stream_id": "S_60B5AA4FF7"
+        },
+        {
+          "channel_name": "FANCODE FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
+          "key": "f2886951de89b084ef21e4281ec20ab6",
+          "stream_id": "S_DF8703F37B"
+        },
+        {
+          "channel_name": "D SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
+          "kid": "f836853d8eac19446ed9535f5fc568b1",
+          "key": "b3bc5ef00602b29abac7e482d3d9fbf3",
+          "stream_id": "S_C8ACB04631"
+        },
+        {
+          "channel_name": "ESPN DEPORTES FHD",
+          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "kid": "65cb9621899ef1b3815e01f9d441aa9f",
+          "key": "a4fa4d7cb0525057990cd5a34802b0e7",
+          "stream_id": "S_1F589D65EB"
+        },
+        {
+          "channel_name": "Laliga HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62911/load-playlist-multi",
+          "stream_id": "S_5997FC3FA0"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/FMMMAA.m3u8",
+          "stream_id": "S_1E974883DB"
+        }
+      ],
+      "match_id": "M_0457C036D7"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Southampton vs Blackburn",
+      "eventInfo": {
+        "teamA": "Southampton",
+        "teamB": "Blackburn",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/45/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/46/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "2026-12-19 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ksbsogxs75/out/v1/c334855531db495391abb7b61e5ce48c/cenc.mpd",
+          "kid": "6c940ba49fafebae5bf3b20d3a05601d",
+          "key": "c31267e8a49a1c84acdca429c29430a9",
+          "stream_id": "S_3B41E9D39A"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.50/hls/IVVVAaaaa.m3u8",
+          "stream_id": "S_5AB71B885C"
+        }
+      ],
+      "match_id": "M_9FF810035B"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "St. Pauli vs Hertha",
+      "eventInfo": {
+        "teamA": "St. Pauli",
+        "teamB": "Hertha",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2526/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2528/image",
+        "eventName": "2. Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+        "startTime": "2026-12-19 06:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SKY BUNDESLIGA FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1/0e3c984eb7284664919152f18e7915b1/cenc.mpd",
+          "kid": "42650c79c7a241e79d18488fef3d75da",
+          "key": "42c319fd698c3914b7bfbaa38d08e41e",
+          "stream_id": "S_659CC8CF60"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/J555AAAA.m3u8",
+          "stream_id": "S_5BFACFA92B"
+        }
+      ],
+      "match_id": "M_A1C36689EC"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Swansea vs Preston",
+      "eventInfo": {
+        "teamA": "Swansea",
+        "teamB": "Preston",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/74/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/21/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "2026-12-19 06:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kayyhpamdg/out/v1/76a3834081f14930aeb20b871b3fed36/cenc.mpd",
+          "kid": "2554a8fb71a7015a9adee1ca88ab91e5",
+          "key": "4e817d476c113bcd5ab73a37cd4ea50b",
+          "stream_id": "S_A1A5C8B353"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/NNNNAAA.m3u8",
+          "stream_id": "S_8B4366798E"
+        }
+      ],
+      "match_id": "M_8A61CF82E2"
     },
     {
       "status": "ENDED",
@@ -4500,6 +4385,28 @@
     {
       "status": "ENDED",
       "Category": "Football",
+      "event_name": "Watford vs Bolton",
+      "eventInfo": {
+        "teamA": "Watford",
+        "teamB": "Bolton",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/5/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "2026-12-19 06:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/NNNNAAAA.m3u8",
+          "stream_id": "S_F6C673AAA6"
+        }
+      ],
+      "match_id": "M_3A08DF5B2C"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
       "event_name": "Wellington vs Auckland",
       "eventInfo": {
         "teamA": "Wellington",
@@ -4520,6 +4427,64 @@
         }
       ],
       "match_id": "M_CD499661DF"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Wolfsburg vs Bielefeld",
+      "eventInfo": {
+        "teamA": "Wolfsburg",
+        "teamB": "Bielefeld",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2524/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2540/image",
+        "eventName": "2. Bundesliga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+        "startTime": "2026-12-19 06:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SKY BUNDESLIGA FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5khejitbfa/out/v1/cd1b46757d9741bfbf3edbc84a179f39/cenc.mpd",
+          "kid": "eb5d2d0b9a495fd6d6e3564017b4114c",
+          "key": "e6c14d3d9c6b4f3933991cb90324f1da",
+          "stream_id": "S_41B61C4A17"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/J555AAAAA.m3u8",
+          "stream_id": "S_04A2A6E02F"
+        }
+      ],
+      "match_id": "M_CBE3BCF829"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Wrexham vs QPR",
+      "eventInfo": {
+        "teamA": "Wrexham",
+        "teamB": "QPR",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/64/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "2026-12-19 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecitwvfxjf/out/v1/f54d9392fd4543b28aa60016e2b725aa/cenc.mpd",
+          "kid": "1bd76a1b3102d3f45ba63296a5cc2157",
+          "key": "feaec7b9cf25831bf65bdfe83d593b57",
+          "stream_id": "S_6880F6E55A"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.55/hls/BKKKAAAAQ.m3u8",
+          "stream_id": "S_DE7D267E5F"
+        }
+      ],
+      "match_id": "M_774524259F"
     },
     {
       "status": "ENDED",
