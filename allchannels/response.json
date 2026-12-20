@@ -619,9 +619,9 @@
         "id": "willow_n",
         "name": "Willow",
         "Bearer": null,
-        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd",
-        "k1": "cd502992984f0196acf899b6979489c9",
-        "k2": "ea0e1fe8b328277c5db17d6008b697a7"
+        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/km144hhlhb/out/v1/320be19429a34b2a86f9d43d754af99d/cenc.mpd",
+        "k1": "6f321a3b081ee22fcf0a99f876aa00fc",
+        "k2": "20a39ac17e72a85c8a14808c0a77cb04"
     },
     {
         "id": "hls",
@@ -780,8 +780,8 @@
         "name": "Unite8 Sports 1",
         "Bearer": null,
         "url": "https://stream-sprout-proxy.lovable.app/api/proxy?u=https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
-        "k1": "371df2f8c5b84fdb83c2ef1460037740",
-        "k2": "a12aba4fd8b8a07d4cf4612a70950aca"
+        "k1": "38774c25e6e2419ba3a277ea50d51534",
+        "k2": "7ddadd3e0c61d294139f2b35add0baa7"
     },
     {
         "id": "pmnt1",
@@ -835,7 +835,7 @@
         "id": "ios",
         "name": "iOS Link",
         "Bearer": null,
-        "url": "https://in-mc-vod.fancode.com/mumbai/4251163_english_hls_cd269e845982509_1ta-di_h264/index.m3u8",
+        "url": "https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8",
         "k1": null,
         "k2": null
     },
@@ -854,5 +854,21 @@
         "url": "https://rigiy.st/live-tv?ch=fox-sports-503",
         "k1": null,
         "k2": null
+    },
+    {
+        "id": "zestsd",
+        "name": "Zest SD",
+        "Bearer": null,
+        "url": "https://stream-sprout-proxy.lovable.app/api/proxy?u=https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
+        "k1": "7a2f20150996448c906ca3f8b829f0d2",
+        "k2": "4a0e64c5c29f148371e1a6a65a6d5a7e"
+    },
+    {
+        "id": "dazn_fhd",
+        "name": "DAZN",
+        "Bearer": null,
+        "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/4s6lsi6q9h/out/v1/9a3c984a2d6f4cd1850c2e25d9fd4eac/cenc.mpd",
+        "k1": "b581d1e0e7b78b1e7d752fb5ba9371f9",
+        "k2": "4438d629e3aeef1ba1a3527983e45808"
     }
 ]
