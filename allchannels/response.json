@@ -131,7 +131,7 @@
         "id": "foxy",
         "name": "Fox Cricket",
         "Bearer": null,
-        "url": "https://rigiy.st/event/fox-cricket-m",
+        "url": "https://rigiy.st/live-tv?ch=fox-sports-501",
         "k1": null,
         "k2": null
     },
@@ -139,9 +139,9 @@
         "id": "skynz1uhd",
         "name": "Sky Sport 1 UHD",
         "Bearer": null,
-        "url": "https://dice-live-oc.akamaized.net/hdntl=exp=1780148566~acl=%2f*~id=60177268-3267-48d1-83ac-24bbdcfe0d43~data=hdntl,dWlkPVZndzRwYnw4MmQ3NzUyNy04YWQ4LTRlMjgtYWVkYy1kZjM3MGRkNjYyMGEmaXA9MTE0LjIzLjExOC4yMzEmZXhwPTE3ODAxNDg1OTMmZWlkPTI5NDkyMSZjaWQ9ZGNlLnNreW56Jm9pZD0zMTgmdHlwZT1MSVZF~hmac=6b54e159b69f9c073ca20ebabb49c4fd2595f96be5f3d2166e7705cb476886dc/dash/live/2093666/294921-318514/manifest-d.mpd",
-        "k1": "4d346b1d1ae64d4a800409cffa14983e",
-        "k2": "208c972bd2da4359ac94e6944fe378b6"
+        "url": "https://streamflix-relay.chrizmonsaji.workers.dev/?url=https%3A%2F%2Fsxcce.dpdns.org%2Flive%2F1412271.m3u8",
+        "k1": null,
+        "k2": null
     },
     {
         "id": "skynz4",
@@ -811,9 +811,9 @@
         "id": "willow_bbl",
         "name": "Willow BBL",
         "Bearer": null,
-        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/enc/edh8mvf6it/out/v1/2756383fb95e44ae83057050fa7a30ef/cenc.mpd",
-        "k1": "04d6eb6c9963894493d4ff6d8b00a063",
-        "k2": "2fdb5b59d9d6d8da10923494b12b7146"
+        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/enc/0sv5bfuuo3/out/v1/af593d7ab84940b3bc2f3ad86dd4ff90/cenc.mpd",
+        "k1": "00ba1246b8dc4783fb36511dc0333e1f",
+        "k2": "0626f88483f3aec1592f4ef815b92ebc"
     },
     {
         "id": "willow_womens",
@@ -870,5 +870,13 @@
         "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/4s6lsi6q9h/out/v1/9a3c984a2d6f4cd1850c2e25d9fd4eac/cenc.mpd",
         "k1": "b581d1e0e7b78b1e7d752fb5ba9371f9",
         "k2": "4438d629e3aeef1ba1a3527983e45808"
+    },
+    {
+        "id": "fox505",
+        "name": "Fox 505",
+        "Bearer": null,
+        "url": "https://rigiy.st/live-tv?ch=fox-sports-505",
+        "k1": null,
+        "k2": null
     }
 ]
