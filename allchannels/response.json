@@ -811,9 +811,9 @@
         "id": "willow_bbl",
         "name": "Willow BBL",
         "Bearer": null,
-        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/enc/0sv5bfuuo3/out/v1/af593d7ab84940b3bc2f3ad86dd4ff90/cenc.mpd",
-        "k1": "00ba1246b8dc4783fb36511dc0333e1f",
-        "k2": "0626f88483f3aec1592f4ef815b92ebc"
+        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/enc/rfdnkkirbc/out/v1/eec7c7ea0b5a40ae8c15562a1579b5f3/cenc.mpd",
+        "k1": "ce9ed6327283800ba15d04f215906084",
+        "k2": "b9e0ce8befa3c427df393476f18047e1"
     },
     {
         "id": "willow_womens",
@@ -827,9 +827,9 @@
         "id": "willow_men",
         "name": "Willow Men",
         "Bearer": null,
-        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd",
-        "k1": "3630a97ffaca4d3c0583544bea59ceab",
-        "k2": "de1207365f0e033854e6320284c46436"
+        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/fvjj4kn51c/out/v1/e544a3a6c4934913b9782c2c79f30e5b/cenc.mpd",
+        "k1": "9462863cec81e52e085be6f0f34e9a74",
+        "k2": "becb52bf23db292ea249e5417d396f24"
     },
     {
         "id": "ios",
