@@ -878,5 +878,13 @@
         "url": "https://rigiy.st/live-tv?ch=fox-sports-505",
         "k1": null,
         "k2": null
+    },
+    {
+        "id": "fs2",
+        "name": "Fox Sports 2 ",
+        "Bearer": null,
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
+        "k1": "09453ce820d65fbc675de3185f9e454c",
+        "k2": "98cff9600995fa381c76fdacf3c7edae"
     }
 ]
