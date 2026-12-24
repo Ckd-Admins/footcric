@@ -2,97 +2,12 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "03:34:19 AM 24-12-2026",
+  "last_update_time": "08:04:05 AM 24-12-2026",
   "total_matches": 91,
-  "live_match": 3,
+  "live_match": 16,
   "matches": [
     {
       "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Jacksonville State Gamecocks vs Louisiana Ragin Cajuns",
-      "eventInfo": {
-        "teamA": "Jacksonville State Gamecocks",
-        "teamB": "Louisiana Ragin Cajuns",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/305180/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4364/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "2026-12-24 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "kid": "d3250252765347a0c2603c6cb4869f8c",
-          "key": "0c19319460da7e9ed816db46ce839b37",
-          "stream_id": "S_4E49AABABE"
-        },
-        {
-          "channel_name": "SERVER 1 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63344/load-playlist-multi?&.m3u8",
-          "stream_id": "S_2A15A16674"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.50/hls/LFFF.m3u8",
-          "stream_id": "S_286D553C47"
-        }
-      ],
-      "match_id": "M_172867E8B2"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "KK Crvena Zvezda Meridianbet vs Kosner Baskonia",
-      "eventInfo": {
-        "teamA": "KK Crvena Zvezda Meridianbet",
-        "teamB": "Kosner Baskonia",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/57183/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3553/image",
-        "eventName": "Euroleague",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
-        "startTime": "2026-12-24 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://live.vivo155.com/live/sd-2-3926786.m3u8?txSecret=be588e134d0d3099e915430ccb02d6fe&txTime=6B2C2C83",
-          "stream_id": "S_EE986C3FD2"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.50/hls/LFFFA.m3u8",
-          "stream_id": "S_E91B2E7D5F"
-        }
-      ],
-      "match_id": "M_9066322EE0"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "EA7 Emporio Armani Milano vs Paris Basketball",
-      "eventInfo": {
-        "teamA": "EA7 Emporio Armani Milano",
-        "teamB": "Paris Basketball",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3580/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/295374/image",
-        "eventName": "Euroleague",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
-        "startTime": "2026-12-24 01:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "YAHOO SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/u64jsmcmni/out/v1/e515a6193dbd406490e8bbad214dac55/cenc.mpd",
-          "kid": "d6b2a631aa11e559d6afff25aceb1a92",
-          "key": "46850a955085e407041827e8fa127f20",
-          "stream_id": "S_7D491F7AA5"
-        }
-      ],
-      "match_id": "M_2C22AE86C9"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "American football",
       "event_name": "Air Force Falcons vs UTSA Roadrunners",
       "eventInfo": {
@@ -114,7 +29,7 @@
       "match_id": "M_5CB655D6F4"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Orlando Magic vs Charlotte Hornets",
       "eventInfo": {
@@ -146,7 +61,7 @@
       "match_id": "M_0C03852169"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Washington Wizards vs Cleveland Cavaliers",
       "eventInfo": {
@@ -161,8 +76,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=6915ac39fd226fab3605eb6c465e9d05efcf560d-26-1798099211-1798045211",
-          "stream_id": "S_7C1DEBA660"
+          "stream_url": "http://193.47.62.59/hls/DEDEDE.m3u8",
+          "stream_id": "S_E09B400DCF"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -183,7 +98,7 @@
       "match_id": "M_92F37466BF"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Atlanta Hawks vs Detroit Pistons",
       "eventInfo": {
@@ -198,8 +113,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba1/index.m3u8?token=52e272bb41a9b42f9fd3a495e96f458378368851-0d-1798099209-1798045209",
-          "stream_id": "S_1CD83AE220"
+          "stream_url": "http://193.47.62.41/hls/ATTT.m3u8",
+          "stream_id": "S_4D1656C935"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -215,7 +130,7 @@
       "match_id": "M_C5DE584CB1"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Miami Heat vs Chicago Bulls",
       "eventInfo": {
@@ -230,8 +145,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=81aabe82fd4541445ac72bf7798e3478dc110b9b-a9-1798099212-1798045212",
-          "stream_id": "S_A02EDDAA50"
+          "stream_url": "http://193.47.62.41/hls/ATTTA.m3u8",
+          "stream_id": "S_3B4AD43729"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -247,7 +162,7 @@
       "match_id": "M_2E4FFD50A4"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Philadelphia 76ers vs Houston Rockets",
       "eventInfo": {
@@ -262,8 +177,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=407fbb168cf9c6fdb6098db5b4facef20297fe9b-1f-1798099215-1798045215",
-          "stream_id": "S_8D0BA99F06"
+          "stream_url": "http://193.47.62.59/hls/DEDEDEA.m3u8",
+          "stream_id": "S_59A9A5293D"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -279,7 +194,7 @@
       "match_id": "M_42B87932C5"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "New York Knicks vs Utah Jazz",
       "eventInfo": {
@@ -294,8 +209,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=0e78566343b4cb5d7fd67415076a2257751d0d8b-a1-1798099214-1798045214",
-          "stream_id": "S_B2D237B971"
+          "stream_url": "http://193.47.62.44/hls/KIKIKIA.m3u8",
+          "stream_id": "S_943CCA5602"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -311,7 +226,7 @@
       "match_id": "M_BE51D6E8DA"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Brooklyn Nets vs San Antonio Spurs",
       "eventInfo": {
@@ -326,8 +241,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=6aa8162d88216521d64f15878f4a601d35512fab-9e-1798099213-1798045213",
-          "stream_id": "S_A4EF08660B"
+          "stream_url": "http://193.47.62.55/hls/RRRR.m3u8",
+          "stream_id": "S_DC28A87729"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -343,7 +258,7 @@
       "match_id": "M_05E300CD80"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Boston Celtics vs Portland Trail Blazers",
       "eventInfo": {
@@ -358,8 +273,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=1f9e7711a249c1ad65b594f23ef2a821c2f28955-8a-1798099212-1798045212",
-          "stream_id": "S_E880701CF8"
+          "stream_url": "http://193.47.62.50/hls/POPOPO.m3u8",
+          "stream_id": "S_49491A1B4C"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -375,7 +290,7 @@
       "match_id": "M_7BA7CC3C7A"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Oregon State Beavers vs Stanford Cardinal",
       "eventInfo": {
@@ -397,7 +312,7 @@
       "match_id": "M_CDF6D76C30"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "WWE",
       "event_name": "DYNAMITE vs DYNAMITE",
       "eventInfo": {
@@ -447,7 +362,7 @@
       "match_id": "M_812C09AAFC"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Milwaukee Bucks vs Minnesota Timberwolves",
       "eventInfo": {
@@ -462,8 +377,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba10/index.m3u8?token=ac8fee4537b2dac20fe46c02032c2ebb9f82c72d-a7-1798099217-1798045217",
-          "stream_id": "S_F88ADE7D30"
+          "stream_url": "http://193.47.62.55/hls/RRRRA.m3u8",
+          "stream_id": "S_9AE5F42766"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -479,7 +394,7 @@
       "match_id": "M_B04598F68B"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Memphis Grizzlies vs Toronto Raptors",
       "eventInfo": {
@@ -501,8 +416,8 @@
         },
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba11/index.m3u8?token=ac8a8409dcef3b9ea556bd33aa1801b0294fb4c2-79-1798099218-1798045218",
-          "stream_id": "S_4969F504FB"
+          "stream_url": "http://193.47.62.50/hls/POPOPOA.m3u8",
+          "stream_id": "S_B7D165F2CD"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -523,7 +438,7 @@
       "match_id": "M_E3A56F2ABF"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "New Orleans Pelicans vs Oklahoma City Thunder",
       "eventInfo": {
@@ -538,8 +453,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba9/index.m3u8?token=80532228bd529be90d36db656e5dae1a43856fff-74-1798099216-1798045216",
-          "stream_id": "S_4957258B12"
+          "stream_url": "http://193.47.62.41/hls/ATTTAA.m3u8",
+          "stream_id": "S_C586ACC483"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -555,7 +470,7 @@
       "match_id": "M_7BF6047E30"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Phoenix Suns vs Indiana Pacers",
       "eventInfo": {
@@ -570,8 +485,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba12/index.m3u8?token=8854cbbf96c7d2329a04bd8316ff55bb4a7df119-ed-1798099219-1798045219",
-          "stream_id": "S_CE7648B847"
+          "stream_url": "http://193.47.62.44/hls/KIKIKIAA.m3u8",
+          "stream_id": "S_6D1A722B8A"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -587,7 +502,7 @@
       "match_id": "M_D9DCC4DFB1"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "New Mexico Lobos vs Liberty Flames",
       "eventInfo": {
@@ -602,8 +517,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://11.ftlly.com:443/disney1/mono.m3u8?token=22c43fefb35bce03533e26622b005a5aed176e99-34-1798067707-1798049707",
-          "stream_id": "S_D9427F1A86"
+          "stream_url": "http://193.47.62.48/hls/LFFF.m3u8",
+          "stream_id": "S_BDC514483D"
         }
       ],
       "match_id": "M_829691461E"
@@ -624,8 +539,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba13/index.m3u8?token=8d7f6e26190247b37df8337f838d8e11b191be2b-17-1798099220-1798045220",
-          "stream_id": "S_826EFFE9D8"
+          "stream_url": "http://193.47.62.59/hls/DEDEDEAA.m3u8",
+          "stream_id": "S_CA71D1FC3A"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -656,8 +571,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba14/index.m3u8?token=39c65174fdbd6480c19bcd9237800f77f007c949-50-1798099221-1798045221",
-          "stream_id": "S_7F92ED62A3"
+          "stream_url": "http://193.47.62.50/hls/POPOPOAA.m3u8",
+          "stream_id": "S_DAC82B7736"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -688,8 +603,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba15/index.m3u8?token=e4c53a99af55f7858144b131d9b92aa48ae8d7c0-85-1798099222-1798045222",
-          "stream_id": "S_709CC81C6F"
+          "stream_url": "http://193.47.62.55/hls/RRRR.m3u8",
+          "stream_id": "S_06CAAE2FC1"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -847,8 +762,8 @@
         },
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba12/index.m3u8?token=8854cbbf96c7d2329a04bd8316ff55bb4a7df119-ed-1798099219-1798045219",
-          "stream_id": "S_79180851DF"
+          "stream_url": "http://193.47.62.44/hls/KIKIKIAA.m3u8",
+          "stream_id": "S_E67B564B7F"
         },
         {
           "channel_name": "WILLOW - AQ",
@@ -3080,6 +2995,91 @@
         }
       ],
       "match_id": "M_E6689A5074"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "American football",
+      "event_name": "Jacksonville State Gamecocks vs Louisiana Ragin Cajuns",
+      "eventInfo": {
+        "teamA": "Jacksonville State Gamecocks",
+        "teamB": "Louisiana Ragin Cajuns",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/305180/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4364/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "2026-12-24 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "kid": "d3250252765347a0c2603c6cb4869f8c",
+          "key": "0c19319460da7e9ed816db46ce839b37",
+          "stream_id": "S_4E49AABABE"
+        },
+        {
+          "channel_name": "SERVER 1 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63344/load-playlist-multi?&.m3u8",
+          "stream_id": "S_2A15A16674"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.50/hls/LFFF.m3u8",
+          "stream_id": "S_286D553C47"
+        }
+      ],
+      "match_id": "M_172867E8B2"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Basketball",
+      "event_name": "KK Crvena Zvezda Meridianbet vs Kosner Baskonia",
+      "eventInfo": {
+        "teamA": "KK Crvena Zvezda Meridianbet",
+        "teamB": "Kosner Baskonia",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/57183/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3553/image",
+        "eventName": "Euroleague",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+        "startTime": "2026-12-24 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://live.vivo155.com/live/sd-2-3926786.m3u8?txSecret=be588e134d0d3099e915430ccb02d6fe&txTime=6B2C2C83",
+          "stream_id": "S_EE986C3FD2"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.50/hls/LFFFA.m3u8",
+          "stream_id": "S_E91B2E7D5F"
+        }
+      ],
+      "match_id": "M_9066322EE0"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Basketball",
+      "event_name": "EA7 Emporio Armani Milano vs Paris Basketball",
+      "eventInfo": {
+        "teamA": "EA7 Emporio Armani Milano",
+        "teamB": "Paris Basketball",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3580/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/295374/image",
+        "eventName": "Euroleague",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+        "startTime": "2026-12-24 01:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "YAHOO SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/u64jsmcmni/out/v1/e515a6193dbd406490e8bbad214dac55/cenc.mpd",
+          "kid": "d6b2a631aa11e559d6afff25aceb1a92",
+          "key": "46850a955085e407041827e8fa127f20",
+          "stream_id": "S_7D491F7AA5"
+        }
+      ],
+      "match_id": "M_2C22AE86C9"
     }
   ]
 }
