@@ -2,127 +2,39 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "03:34:36 PM 24-12-2026",
-  "total_matches": 90,
-  "live_match": 2,
+  "last_update_time": "10:34:21 PM 24-12-2026",
+  "total_matches": 93,
+  "live_match": 5,
   "matches": [
     {
       "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "D3 Trophy T20 vs D3 Trophy T20",
+      "Category": "Football",
+      "event_name": "Al-Nasr Dubai vs Khor Fakkan",
       "eventInfo": {
-        "teamA": "D3 Trophy T20",
-        "teamB": "D3 Trophy T20",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "eventName": "D3 Trophy T20 2026",
-        "event_logo": "https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",
-        "startTime": "2026-12-24 12:30:00 PM"
+        "teamA": "Al-Nasr Dubai",
+        "teamB": "Khor Fakkan",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/46332/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/234227/image",
+        "eventName": "UAE Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
+        "startTime": "2026-12-24 06:50:00 PM"
       },
       "streams": [
         {
-          "channel_name": "T SPORTS HD",
-          "stream_url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
-          "stream_id": "S_6C9EC23E93"
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel21.flv",
+          "stream_id": "S_8A4F786C44"
         },
         {
-          "channel_name": "T SPORTS - AQ",
-          "stream_url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
-          "stream_id": "S_0C3E6502AC"
-        },
-        {
-          "channel_name": "T SPORTS FHD",
-          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8",
-          "stream_id": "S_5ABA67D273"
-        },
-        {
-          "channel_name": "FANCODE [IND]",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251685_english_hls_92d468b59966895_1ta-di_h264/index.m3u8",
-          "stream_id": "S_859E4C3335"
-        },
-        {
-          "channel_name": "T SPORTS BDIX",
-          "stream_url": "http://103.16.24.4:8083/19.m3u8",
-          "stream_id": "S_6118552D52"
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/YYYYAA.m3u8",
+          "stream_id": "S_8EDCDDD997"
         }
       ],
-      "match_id": "M_EE0CDEC81E"
+      "match_id": "M_B25A6EE952"
     },
     {
       "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "Melbourne Renegades vs Hobart Hurricanes",
-      "eventInfo": {
-        "teamA": "Melbourne Renegades",
-        "teamB": "Hobart Hurricanes",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187761/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187759/image",
-        "eventName": "Big Bash League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "startTime": "2026-12-24 02:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lenkr9jwnw/out/v1/df3eb99779494a9a84140752d643c2ea/cenc.mpd",
-          "kid": "bf4289be24564a98c56b96a3df4a9a3b",
-          "key": "6483198812cc20841dfcf6381f97da3c",
-          "stream_id": "S_1459E273F7"
-        },
-        {
-          "channel_name": "FANCODE - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "kid": "59410808ba6e9198106152d447b84b3b",
-          "key": "06cdafdbc983147a5e19f6f3fac21e47",
-          "stream_id": "S_1871120FCA"
-        },
-        {
-          "channel_name": "SKY CRICKET - AQ",
-          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "stream_id": "S_6F3F7E88AE"
-        },
-        {
-          "channel_name": "WILLOW S2 - AQ",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lenkr9jwnw/out/v1/df3eb99779494a9a84140752d643c2ea/cenc.mpd",
-          "kid": "bf4289be24564a98c56b96a3df4a9a3b",
-          "key": "6483198812cc20841dfcf6381f97da3c",
-          "stream_id": "S_68F75E77A3"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-          "stream_id": "S_4EC076FEFD"
-        },
-        {
-          "channel_name": "EUROSPORT EN AQ",
-          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-          "stream_id": "S_BA4D7BC261"
-        },
-        {
-          "channel_name": "PTV SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "stream_id": "S_F91347B5CC"
-        },
-        {
-          "channel_name": "TEN SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "stream_id": "S_8E14A4B411"
-        },
-        {
-          "channel_name": "SandBrix - HD",
-          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
-          "stream_id": "S_2A69695412"
-        },
-        {
-          "channel_name": "FOX CRICKET FHD",
-          "stream_url": "",
-          "stream_id": "S_A61637DB18"
-        }
-      ],
-      "match_id": "M_263EF997F6"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "India vs Sri Lanka",
       "eventInfo": {
@@ -136,6 +48,13 @@
       },
       "streams": [
         {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f95tu57kj6/out/v1/ac67e0b3c82146d3a51211d40a7ca055/cenc.mpd",
+          "kid": "dce366b0b7bffab14be4297bda4e8d07",
+          "key": "8fbce3270553e25a95bf281de4b5ece5",
+          "stream_id": "S_DDF8B07FF3"
+        },
+        {
           "channel_name": "TNT SPORTS - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
           "kid": "69a5aa835a061ce64a630d1046727e40",
@@ -143,9 +62,97 @@
           "stream_id": "S_A5C8FDBBDD"
         },
         {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "stream_id": "S_3C7F192CC3"
+        },
+        {
+          "channel_name": "WILLOW SPORTS",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd",
+          "kid": "290e09c837da78d5cd961978d390515c",
+          "key": "b748836c71e6a4ca68ef5b5652db6247",
+          "stream_id": "S_6F240D95AE"
+        },
+        {
+          "channel_name": "WILLOW S2 - AQ",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd",
+          "kid": "0715129714edf048e953ce89d53f53db",
+          "key": "ebbd9f709f4748b8e21a947098f54e5f",
+          "stream_id": "S_8481CC546A"
+        },
+        {
+          "channel_name": "HOTSTAR EN - [IND]",
+          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd?",
+          "kid": "e85897bf6e594d698b7c82646c8e0000",
+          "key": "d2dda31234ae40538843e871cd4dcc2a",
+          "stream_id": "S_D36CBB7B67"
+        },
+        {
+          "channel_name": "HOTSTAR HINDI - [IND]",
+          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?",
+          "kid": "b9f1cb8a1361457bbd8097f8c2590000",
+          "key": "1960274b7ba344cb899eba2e80916774",
+          "stream_id": "S_51A5C9277B"
+        },
+        {
+          "channel_name": "HOTSTAR KAN - [IND]",
+          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd?",
+          "kid": "eb2f9710abf44bb1bcf51400ccc00000",
+          "key": "5f29f372823346e78934431f2a924065",
+          "stream_id": "S_DC7A6388C3"
+        },
+        {
+          "channel_name": "HOTSTAR TAM - [IND]",
+          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd?",
+          "kid": "01cc63d414394296bb3e6cfaffee0000",
+          "key": "c1fba587fc8b4218ade5ace1e62e5aaf",
+          "stream_id": "S_CA8D0C4357"
+        },
+        {
+          "channel_name": "HOTSTAR TEL - [IND]",
+          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd?",
+          "kid": "4634b32328f242e3be51c3e06cde0000",
+          "key": "42e90ab215bf4a438b55851b5e0f50dc",
+          "stream_id": "S_0AD5DE6DEC"
+        },
+        {
+          "channel_name": "SS SPORTS HINDI - [IND]",
+          "stream_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd?",
+          "kid": "11073b8f426e5092a2effada3bfaf721",
+          "key": "5d1c59a8052956bd056810f260161e5f,a1ce6b9514f35174bda80ddd425bfd88:5c5e158724eced92f92ca8286fb28fd9",
+          "stream_id": "S_6F994A224A"
+        },
+        {
+          "channel_name": "SS SPORTS HIN - [IND]",
+          "stream_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?",
+          "kid": "45825561f4ef516691a9e16d1d35dd1d",
+          "key": "3951fe7fbf4b0b33e6246fc401f76797,bf95222d9be85d85a91281e796e99481:bc932276031b3e63758cf67b147c3557,f217e9fe133e5b948c323abef1e39b47:63640dc4430d14003def0c97a2dbab4d,eda3132244745c10920b01536bc8a75b:2b5f8bdba279032943a040078bb22b35,06dd6287c4b956419d15d6c8e513aeed:a82d6b850b5c281c0054fc6d55e1c6ba",
+          "stream_id": "S_873C8FBB18"
+        },
+        {
+          "channel_name": "HOTSTAR EN FHD [IND]",
+          "stream_url": "https://live-jiol.cdn.hotstar.com/hls/live/2024725/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_ap.m3u8?a=ns&hdnea=exp=1798198988~acl=/hls/live/2024725/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026~ttl=86400~type=free~data=ip=XaNF2EjDqbeE0GBLIH2lyH-userid=8W4KWRqOhibYtWscoDJbGC2iz5ialLi35dIXGQqbFbfw-did=bYm7mpPZh1EPNLq8IreK7L-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=a8a64b1b8c71409951272c42a5da023b2d92b162f8312a23a0d0bd194cbeb1a7",
+          "stream_id": "S_5CF75CAFA6"
+        },
+        {
+          "channel_name": "WILLOW SP - [IND]",
+          "stream_url": "https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/playlist.m3u8",
+          "stream_id": "S_7C01CA18A4"
+        },
+        {
+          "channel_name": "FOX CRICKET FHD",
+          "stream_url": "",
+          "stream_id": "S_4719D910DD"
+        },
+        {
+          "channel_name": "STAR SPORTS FHD",
+          "stream_url": "https://spchown.bondsplive.site/852142/logosp.webp?&e=.m3u8",
+          "stream_id": "S_D7AFFA6CC2"
+        },
+        {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-20b23cf8a3f83e86e198.m3u8?cdn=1",
-          "stream_id": "S_15403031EB"
+          "stream_url": "http://193.47.62.41/hls/BBBBAx.m3u8",
+          "stream_id": "S_D50B25AA50"
         },
         {
           "channel_name": "WILLOW - AQ",
@@ -237,36 +244,7 @@
       "match_id": "M_A71402E4C5"
     },
     {
-      "status": "UPCOMING",
-      "Category": "Boxing",
-      "event_name": "Jack Paul vs Cedric Doumbe",
-      "eventInfo": {
-        "teamA": "Jack Paul",
-        "teamB": "Cedric Doumbe",
-        "teamAFlag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
-        "teamBFlag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
-        "eventName": "MVP",
-        "event_logo": "https://cat-logo.pages.dev/boxing-gloves-1-1.png",
-        "startTime": "2026-12-24 08:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV",
-          "stream_url": "",
-          "stream_id": "S_2E7314FDB8"
-        },
-        {
-          "channel_name": "SKY SPORTS NZ - AQ",
-          "stream_url": "https://skygo-playz-links.vercel.app/skynz7.mpd",
-          "kid": "df2d9b6fca9b4f3697bda9614398b991",
-          "key": "d10a74b6649741bf8e2687c03f955c90",
-          "stream_id": "S_C50CA3B1F1"
-        }
-      ],
-      "match_id": "M_C1BCFBA1DC"
-    },
-    {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Göztepe vs Çorum FK",
       "eventInfo": {
@@ -280,15 +258,52 @@
       },
       "streams": [
         {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
-          "stream_id": "S_3208A0970E"
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel6.flv",
+          "stream_id": "S_9463B2180B"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-6.flv?auth_key=3000001798115676-0-0-182f3cf7ffa42f7188999a696c972872",
+          "stream_id": "S_187A6A19BC"
+        },
+        {
+          "channel_name": "HD STREAM [BK[",
+          "stream_url": "https://live2.zktsva.app/live/795819.m3u8",
+          "stream_id": "S_99509A7003"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/YYYYAAA.m3u8",
+          "stream_id": "S_7EEBAF654F"
         }
       ],
       "match_id": "M_FC3F31137D"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Al-Sharjah vs Al-Ain",
+      "eventInfo": {
+        "teamA": "Al-Sharjah",
+        "teamB": "Al-Ain",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34060/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/37082/image",
+        "eventName": "UAE Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
+        "startTime": "2026-12-24 09:35:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "http://193.47.62.41/hls/YYYYAA.m3u8",
+          "stream_id": "S_A8E32F9609"
+        }
+      ],
+      "match_id": "M_A2809DB68E"
+    },
+    {
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Trabzonspor vs Sebat Spor Kulübü",
       "eventInfo": {
@@ -302,9 +317,16 @@
       },
       "streams": [
         {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
-          "stream_id": "S_EB88283EC9"
+          "channel_name": "Sportdigital FUSSBALL",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "kid": "0ad4080cdff8c60b1233b22087f0b340",
+          "key": "285f129c5eca01dd08a5d5a14ad801c8",
+          "stream_id": "S_CCEA427E63"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.55/hls/JRRRAAAA.m3u8",
+          "stream_id": "S_8E622CC2AA"
         }
       ],
       "match_id": "M_60447ACBEB"
@@ -333,6 +355,77 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Boxing",
+      "event_name": "Jack Paul vs Cedric Doumbe",
+      "eventInfo": {
+        "teamA": "Jack Paul",
+        "teamB": "Cedric Doumbe",
+        "teamAFlag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
+        "teamBFlag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
+        "eventName": "MVP",
+        "event_logo": "https://cat-logo.pages.dev/boxing-gloves-1-1.png",
+        "startTime": "2026-12-25 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zmepnd4czt/out/v1/2455e72e9cc742eea0288afee0621677/cenc.mpd?",
+          "kid": "134ffafa95c01e892acb9f3375add7b0",
+          "key": "b3376385597b8b5e1b194aed8c8899d7",
+          "stream_id": "S_C477DD73B8"
+        },
+        {
+          "channel_name": "DAZN PPV HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63383/load-playlist-multi?&.m3u8",
+          "stream_id": "S_7D33B91FE6"
+        },
+        {
+          "channel_name": "SERVER 1 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63381/load-playlist-multi?&.m3u8",
+          "stream_id": "S_583A4C8807"
+        },
+        {
+          "channel_name": "SERVER 2 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63382/load-playlist-multi?&.m3u8",
+          "stream_id": "S_CEB6B3C790"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_DD5395C397"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.44/hls/LLLL.m3u8",
+          "stream_id": "S_EC7F1BD835"
+        }
+      ],
+      "match_id": "M_0B15929CE3"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Tulane Green Wave vs Wyoming Cowboys",
+      "eventInfo": {
+        "teamA": "Tulane Green Wave",
+        "teamB": "Wyoming Cowboys",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4285/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4347/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "2026-12-25 01:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_id": "S_FE00A11468"
+        }
+      ],
+      "match_id": "M_7E26F63AB8"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "American football",
       "event_name": "Philadelphia Eagles vs Houston Texans",
       "eventInfo": {
@@ -347,8 +440,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
-          "stream_id": "S_2F9AE85866"
+          "stream_url": "https://khala.futvivosk.com/global/espn5/index.m3u8?token=631dd717e0510d976bc5d16303f2e6a3888936e4-92-1798162220-1798108220",
+          "stream_id": "S_47F48CA5E2"
         }
       ],
       "match_id": "M_E6211BD832"
@@ -2511,8 +2604,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://edge.candyshop.st/live3/tv401910174/index.m3u8?st=w2excuoSzSAx9y7k25djQQ&e=1798090207",
-          "stream_id": "S_12B3C41873"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_id": "S_28C584EA27"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -2548,8 +2641,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://candyshop.st/live3/tv401910172/index.m3u8?st=-UgK9pTTWO7WBlcpfV0psQ&e=1798090206",
-          "stream_id": "S_E335A13B20"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_id": "S_37788FCC12"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -2580,8 +2673,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://edge2.candyshop.st/live3/tv401910177/index.m3u8?st=awgJDjvJE9WrnbZrSyIX-g&e=1798092007",
-          "stream_id": "S_EE4041E1CF"
+          "stream_url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=b84c51756521e7e000e9bd248e595a2babd47453-c8-1798162209-1798108209",
+          "stream_id": "S_E14BF166BD"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -2612,8 +2705,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-28f682bd6f9740962cee.m3u8?cdn=1",
-          "stream_id": "S_4C0B23B947"
+          "stream_url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=f4e76704c71c53e2bab7b860e4ed4a3f2f4cdd71-65-1798162212-1798108212",
+          "stream_id": "S_950C965081"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -2644,8 +2737,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-300a08bda3c7ba2c384e.m3u8?cdn=1",
-          "stream_id": "S_01B71F3626"
+          "stream_url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=ee27c0963294ce19268ed9729fd685d8c09998e0-86-1798162211-1798108211",
+          "stream_id": "S_4BE7B9B4CF"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -2676,8 +2769,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-14f83b916575b9ba6604.m3u8?cdn=1",
-          "stream_id": "S_A5C488CE20"
+          "stream_url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=1934fc946ec0859cbc31c416c191c466cefcc8f7-bd-1798162210-1798108210",
+          "stream_id": "S_AEB2A0C9FC"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -2708,8 +2801,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-856446671acb69242e82.m3u8?cdn=1",
-          "stream_id": "S_599E40492C"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_id": "S_6B955CF186"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -2812,8 +2905,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-7066eec71b7411b93280.m3u8?cdn=1",
-          "stream_id": "S_79C448CCCF"
+          "stream_url": "https://khala.futvivosk.com/global/nba10/index.m3u8?token=2ce346f411a6e9ef0f46146e2c4ecb0393184612-01-1798162214-1798108214",
+          "stream_id": "S_D9A573A71F"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -2851,8 +2944,8 @@
         },
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-33d28d801ca948126570.m3u8?cdn=1",
-          "stream_id": "S_9C8A8A6843"
+          "stream_url": "https://khala.futvivosk.com/global/nba11/index.m3u8?token=d7ae27aeff1057146c598c9e3443341b716e0daa-45-1798162214-1798108214",
+          "stream_id": "S_75922901F5"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -2888,8 +2981,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-a816b6a46acc3c18edd3.m3u8?cdn=1",
-          "stream_id": "S_D6815A0189"
+          "stream_url": "https://khala.futvivosk.com/global/nba9/index.m3u8?token=e8fdf26895cd550231a0f7eda7ccff92065f417f-c1-1798162213-1798108213",
+          "stream_id": "S_57AAEF4BE4"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -2920,8 +3013,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-20b23cf8a3f83e86e198.m3u8?cdn=1",
-          "stream_id": "S_FE4DBE04C7"
+          "stream_url": "https://khala.futvivosk.com/global/nba12/index.m3u8?token=2119005ef64730938f61a87b96d12d61f1841dd3-ef-1798162215-1798108215",
+          "stream_id": "S_8B099F2867"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -2952,8 +3045,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63375/load-playlist",
-          "stream_id": "S_9B6393D552"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_id": "S_0307577F3C"
         }
       ],
       "match_id": "M_829691461E"
@@ -2979,8 +3072,8 @@
         },
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-bfc74bd7c95a747930b7.m3u8?cdn=1",
-          "stream_id": "S_20FADB3546"
+          "stream_url": "https://khala.futvivosk.com/global/nba13/index.m3u8?token=bd1eca7266698cb3e236530dd6954b8d3cffa543-1d-1798162216-1798108216",
+          "stream_id": "S_82F08DF919"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -3058,8 +3151,8 @@
         },
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.55/hls/RRRR.m3u8",
-          "stream_id": "S_06CAAE2FC1"
+          "stream_url": "https://khala.futvivosk.com/global/nba15/index.m3u8?token=6b51030a857e6df3ed2de942f8fe88fb4631acbc-41-1798162218-1798108218",
+          "stream_id": "S_01DAF3D989"
         },
         {
           "channel_name": "SM IPTV Live [FHD]",
@@ -3073,6 +3166,116 @@
         }
       ],
       "match_id": "M_3B3090868D"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Cricket",
+      "event_name": "Melbourne Renegades vs Hobart Hurricanes",
+      "eventInfo": {
+        "teamA": "Melbourne Renegades",
+        "teamB": "Hobart Hurricanes",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187761/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187759/image",
+        "eventName": "Big Bash League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "startTime": "2026-12-24 02:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lenkr9jwnw/out/v1/df3eb99779494a9a84140752d643c2ea/cenc.mpd",
+          "kid": "bf4289be24564a98c56b96a3df4a9a3b",
+          "key": "6483198812cc20841dfcf6381f97da3c",
+          "stream_id": "S_1459E273F7"
+        },
+        {
+          "channel_name": "FANCODE - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "kid": "59410808ba6e9198106152d447b84b3b",
+          "key": "06cdafdbc983147a5e19f6f3fac21e47",
+          "stream_id": "S_1871120FCA"
+        },
+        {
+          "channel_name": "SKY CRICKET - AQ",
+          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+          "stream_id": "S_6F3F7E88AE"
+        },
+        {
+          "channel_name": "WILLOW S2 - AQ",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lenkr9jwnw/out/v1/df3eb99779494a9a84140752d643c2ea/cenc.mpd",
+          "kid": "bf4289be24564a98c56b96a3df4a9a3b",
+          "key": "6483198812cc20841dfcf6381f97da3c",
+          "stream_id": "S_68F75E77A3"
+        },
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "stream_id": "S_4EC076FEFD"
+        },
+        {
+          "channel_name": "EUROSPORT EN AQ",
+          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+          "stream_id": "S_BA4D7BC261"
+        },
+        {
+          "channel_name": "PTV SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "stream_id": "S_F91347B5CC"
+        },
+        {
+          "channel_name": "TEN SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "stream_id": "S_8E14A4B411"
+        },
+        {
+          "channel_name": "SandBrix - HD",
+          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
+          "stream_id": "S_2A69695412"
+        },
+        {
+          "channel_name": "FOX CRICKET FHD",
+          "stream_url": "",
+          "stream_id": "S_A61637DB18"
+        }
+      ],
+      "match_id": "M_263EF997F6"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Cricket",
+      "event_name": "D3 Trophy T20 vs D3 Trophy T20",
+      "eventInfo": {
+        "teamA": "D3 Trophy T20",
+        "teamB": "D3 Trophy T20",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "eventName": "D3 Trophy T20 2026",
+        "event_logo": "https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",
+        "startTime": "2026-12-24 06:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "T SPORTS HD",
+          "stream_url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
+          "stream_id": "S_6C24A4CF92"
+        },
+        {
+          "channel_name": "T SPORTS - AQ",
+          "stream_url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
+          "stream_id": "S_0BCB9589B2"
+        },
+        {
+          "channel_name": "T SPORTS FHD",
+          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8",
+          "stream_id": "S_F92A15D784"
+        },
+        {
+          "channel_name": "FANCODE [IND]",
+          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251687_english_hls_d31e618a5759730_1ta-di_h264/index.m3u8",
+          "stream_id": "S_DD00CDAC1C"
+        }
+      ],
+      "match_id": "M_4B967A6AA3"
     }
   ]
 }
