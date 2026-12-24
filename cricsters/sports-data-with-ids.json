@@ -2,625 +2,12 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "08:04:05 AM 24-12-2026",
-  "total_matches": 91,
-  "live_match": 16,
+  "last_update_time": "03:34:36 PM 24-12-2026",
+  "total_matches": 90,
+  "live_match": 2,
   "matches": [
     {
       "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Air Force Falcons vs UTSA Roadrunners",
-      "eventInfo": {
-        "teamA": "Air Force Falcons",
-        "teamB": "UTSA Roadrunners",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4334/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/188116/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "2026-12-24 04:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
-          "stream_id": "S_E622CDAC6E"
-        }
-      ],
-      "match_id": "M_5CB655D6F4"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Orlando Magic vs Charlotte Hornets",
-      "eventInfo": {
-        "teamA": "Orlando Magic",
-        "teamB": "Charlotte Hornets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3437/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3430/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-24 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_7AA248FC8B"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=518160ef26ea9b6555b9a2d51376babc&wsABSTime=1798097429",
-          "stream_id": "S_3019608CB6"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel45.flv?wsSecret=e96c439514d6ae1bab18ae7a57c805ac&wsABSTime=1798097190",
-          "stream_id": "S_61AE9912BC"
-        }
-      ],
-      "match_id": "M_0C03852169"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Washington Wizards vs Cleveland Cavaliers",
-      "eventInfo": {
-        "teamA": "Washington Wizards",
-        "teamB": "Cleveland Cavaliers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3431/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3432/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-24 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.59/hls/DEDEDE.m3u8",
-          "stream_id": "S_E09B400DCF"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_880EDC91B8"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=e85ea390bd72e2debc42228fc5d7dae4&wsABSTime=1798097543",
-          "stream_id": "S_0BDEC28501"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=a80f00d4ed521f92d8936126509a4a2f&wsABSTime=1798097546",
-          "stream_id": "S_09F59EE9E0"
-        }
-      ],
-      "match_id": "M_92F37466BF"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Atlanta Hawks vs Detroit Pistons",
-      "eventInfo": {
-        "teamA": "Atlanta Hawks",
-        "teamB": "Detroit Pistons",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3423/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3424/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-24 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.41/hls/ATTT.m3u8",
-          "stream_id": "S_4D1656C935"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_140D8828EB"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel25.flv",
-          "stream_id": "S_55498C64E0"
-        }
-      ],
-      "match_id": "M_C5DE584CB1"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Miami Heat vs Chicago Bulls",
-      "eventInfo": {
-        "teamA": "Miami Heat",
-        "teamB": "Chicago Bulls",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3435/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3409/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-24 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.41/hls/ATTTA.m3u8",
-          "stream_id": "S_3B4AD43729"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_AAB4836F9C"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel31.flv",
-          "stream_id": "S_BDFE7DBA24"
-        }
-      ],
-      "match_id": "M_2E4FFD50A4"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Philadelphia 76ers vs Houston Rockets",
-      "eventInfo": {
-        "teamA": "Philadelphia 76ers",
-        "teamB": "Houston Rockets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3420/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-24 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.59/hls/DEDEDEA.m3u8",
-          "stream_id": "S_59A9A5293D"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_7753953C12"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel45.flv?wsSecret=9e2f12b6f074960e782b23823b686d86&wsABSTime=1798097449",
-          "stream_id": "S_9F9FD684A4"
-        }
-      ],
-      "match_id": "M_42B87932C5"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "New York Knicks vs Utah Jazz",
-      "eventInfo": {
-        "teamA": "New York Knicks",
-        "teamB": "Utah Jazz",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3421/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3434/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-24 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.44/hls/KIKIKIA.m3u8",
-          "stream_id": "S_943CCA5602"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_817AA696C1"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel48.flv?wsSecret=3c81d71a4acfc822ae902d9874fe8f1e&wsABSTime=1798097389",
-          "stream_id": "S_972467EB47"
-        }
-      ],
-      "match_id": "M_BE51D6E8DA"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Brooklyn Nets vs San Antonio Spurs",
-      "eventInfo": {
-        "teamA": "Brooklyn Nets",
-        "teamB": "San Antonio Spurs",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3436/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-24 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.55/hls/RRRR.m3u8",
-          "stream_id": "S_DC28A87729"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_5E8CC174E6"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel47.flv?wsSecret=7e45872012c79478907644ce45c481c0&wsABSTime=1798097224",
-          "stream_id": "S_AAF20C6DAA"
-        }
-      ],
-      "match_id": "M_05E300CD80"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Boston Celtics vs Portland Trail Blazers",
-      "eventInfo": {
-        "teamA": "Boston Celtics",
-        "teamB": "Portland Trail Blazers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3422/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3414/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-24 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.50/hls/POPOPO.m3u8",
-          "stream_id": "S_49491A1B4C"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_9AE9E84136"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel27.flv",
-          "stream_id": "S_4DCEC223DF"
-        }
-      ],
-      "match_id": "M_7BA7CC3C7A"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Oregon State Beavers vs Stanford Cardinal",
-      "eventInfo": {
-        "teamA": "Oregon State Beavers",
-        "teamB": "Stanford Cardinal",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4299/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4379/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "2026-12-24 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
-          "stream_id": "S_3F6BA39EE8"
-        }
-      ],
-      "match_id": "M_CDF6D76C30"
-    },
-    {
-      "status": "LIVE",
-      "Category": "WWE",
-      "event_name": "DYNAMITE vs DYNAMITE",
-      "eventInfo": {
-        "teamA": "DYNAMITE",
-        "teamB": "DYNAMITE",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
-        "eventName": "AEW Dynamite",
-        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
-        "startTime": "2026-12-24 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1/d67356c474724ecc9ced667c7630dcab/cenc.mpd",
-          "kid": "66e14add60c30be992503fa9a0ae5e20",
-          "key": "8c736ae52ce3cab1e918d5f9e8ed6c62",
-          "stream_id": "S_08524E7E98"
-        },
-        {
-          "channel_name": "WWE LIVE FHD",
-          "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
-          "stream_id": "S_AD57527138"
-        },
-        {
-          "channel_name": "FOX SPORTS ES AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd",
-          "kid": "9f327d24c66fbd84e15ab5c9ead7c7a4",
-          "key": "83837185529c0c4048f81386c2d36426",
-          "stream_id": "S_8CFE8E4A9E"
-        },
-        {
-          "channel_name": "EUROSPORT - AQ",
-          "stream_url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
-          "kid": "12ed56d780abcfebcd23aa27e4ac5015",
-          "key": "6784567890abcfebcd23aa27e4ac2814",
-          "stream_id": "S_89616DBB73"
-        },
-        {
-          "channel_name": "AEW TV AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/out/v1/2670a89c18a64dba9a38e6985df2ce85/cenc.mpd",
-          "kid": "90ea3ce17c88e287c41edc55f5d08073",
-          "key": "99542fa51629e7ece3f934388c0e954d",
-          "stream_id": "S_7B5121E5AE"
-        }
-      ],
-      "match_id": "M_812C09AAFC"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Milwaukee Bucks vs Minnesota Timberwolves",
-      "eventInfo": {
-        "teamA": "Milwaukee Bucks",
-        "teamB": "Minnesota Timberwolves",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3410/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3426/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-24 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.55/hls/RRRRA.m3u8",
-          "stream_id": "S_9AE5F42766"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_32B745AC1F"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
-          "stream_id": "S_CB5580A0CA"
-        }
-      ],
-      "match_id": "M_B04598F68B"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Memphis Grizzlies vs Toronto Raptors",
-      "eventInfo": {
-        "teamA": "Memphis Grizzlies",
-        "teamB": "Toronto Raptors",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3415/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3433/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-24 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "kid": "14eeabf30c14b7fbf3008c03099ce011",
-          "key": "17d2ac8dbc5429bd70af3433aa12158d",
-          "stream_id": "S_875D0C6840"
-        },
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.50/hls/POPOPOA.m3u8",
-          "stream_id": "S_B7D165F2CD"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_BC70990554"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel49.flv?wsSecret=e0f31c2ba6030b10ec5ce6b2fc5fbe4e&wsABSTime=1798097362",
-          "stream_id": "S_2C373734F6"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=cff06c0b5f4294c63991ddccf41c1184&wsABSTime=1798097432",
-          "stream_id": "S_716D24AEB9"
-        }
-      ],
-      "match_id": "M_E3A56F2ABF"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "New Orleans Pelicans vs Oklahoma City Thunder",
-      "eventInfo": {
-        "teamA": "New Orleans Pelicans",
-        "teamB": "Oklahoma City Thunder",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3418/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-24 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.41/hls/ATTTAA.m3u8",
-          "stream_id": "S_C586ACC483"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_B5B503F66E"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel50.flv?wsSecret=8c9ea150b41d3829e2c3dd9afdaa0456&wsABSTime=1798097385",
-          "stream_id": "S_ADF3DD9975"
-        }
-      ],
-      "match_id": "M_7BF6047E30"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Phoenix Suns vs Indiana Pacers",
-      "eventInfo": {
-        "teamA": "Phoenix Suns",
-        "teamB": "Indiana Pacers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3416/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3419/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-24 08:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.44/hls/KIKIKIAA.m3u8",
-          "stream_id": "S_6D1A722B8A"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_9CD97193BC"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=fb076728353a40b9f00c6a171232872f&wsABSTime=1798097453",
-          "stream_id": "S_B1D79B494A"
-        }
-      ],
-      "match_id": "M_D9DCC4DFB1"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "New Mexico Lobos vs Liberty Flames",
-      "eventInfo": {
-        "teamA": "New Mexico Lobos",
-        "teamB": "Liberty Flames",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4384/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/290824/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "2026-12-24 08:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.48/hls/LFFF.m3u8",
-          "stream_id": "S_BDC514483D"
-        }
-      ],
-      "match_id": "M_829691461E"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Los Angeles Lakers vs Denver Nuggets",
-      "eventInfo": {
-        "teamA": "Los Angeles Lakers",
-        "teamB": "Denver Nuggets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3427/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3417/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-24 09:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.59/hls/DEDEDEAA.m3u8",
-          "stream_id": "S_CA71D1FC3A"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_DF0F8649BB"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel27.flv",
-          "stream_id": "S_2E99E1744F"
-        }
-      ],
-      "match_id": "M_30B0972528"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Sacramento Kings vs Dallas Mavericks",
-      "eventInfo": {
-        "teamA": "Sacramento Kings",
-        "teamB": "Dallas Mavericks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3411/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-24 09:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.50/hls/POPOPOAA.m3u8",
-          "stream_id": "S_DAC82B7736"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_B70B1A77D7"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel25.flv",
-          "stream_id": "S_ACC9C7F2A3"
-        }
-      ],
-      "match_id": "M_943C3E46DA"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Los Angeles Clippers vs Golden State Warriors",
-      "eventInfo": {
-        "teamA": "Los Angeles Clippers",
-        "teamB": "Golden State Warriors",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3425/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3428/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-24 09:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.55/hls/RRRR.m3u8",
-          "stream_id": "S_06CAAE2FC1"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_B5E579EC29"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
-          "stream_id": "S_7E5D6A0AC6"
-        }
-      ],
-      "match_id": "M_3B3090868D"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "D3 Trophy T20 vs D3 Trophy T20",
       "eventInfo": {
@@ -630,34 +17,39 @@
         "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
         "eventName": "D3 Trophy T20 2026",
         "event_logo": "https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",
-        "startTime": "2026-12-24 11:00:00 AM"
+        "startTime": "2026-12-24 12:30:00 PM"
       },
       "streams": [
         {
           "channel_name": "T SPORTS HD",
           "stream_url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
-          "stream_id": "S_AE6571B4D3"
+          "stream_id": "S_6C9EC23E93"
         },
         {
           "channel_name": "T SPORTS - AQ",
           "stream_url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
-          "stream_id": "S_2E0BBB4AAF"
+          "stream_id": "S_0C3E6502AC"
         },
         {
           "channel_name": "T SPORTS FHD",
           "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8",
-          "stream_id": "S_66B0353AA8"
+          "stream_id": "S_5ABA67D273"
         },
         {
           "channel_name": "FANCODE [IND]",
           "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251685_english_hls_92d468b59966895_1ta-di_h264/index.m3u8",
-          "stream_id": "S_9BC59A4054"
+          "stream_id": "S_859E4C3335"
+        },
+        {
+          "channel_name": "T SPORTS BDIX",
+          "stream_url": "http://103.16.24.4:8083/19.m3u8",
+          "stream_id": "S_6118552D52"
         }
       ],
-      "match_id": "M_CBFEB0EDA8"
+      "match_id": "M_EE0CDEC81E"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "Melbourne Renegades vs Hobart Hurricanes",
       "eventInfo": {
@@ -672,10 +64,10 @@
       "streams": [
         {
           "channel_name": "WILLOW - AQ",
-          "stream_url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ymh6wh6kzn/out/v1/266382c28bdd467f9f7c03b2402c0ebc/cenc.mpd",
-          "kid": "97b3570819c0fd915d77c7cb556d7643",
-          "key": "52e960bc4f4b4fcd441aee1d08b9d57e",
-          "stream_id": "S_C266EDBB56"
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lenkr9jwnw/out/v1/df3eb99779494a9a84140752d643c2ea/cenc.mpd",
+          "kid": "bf4289be24564a98c56b96a3df4a9a3b",
+          "key": "6483198812cc20841dfcf6381f97da3c",
+          "stream_id": "S_1459E273F7"
         },
         {
           "channel_name": "FANCODE - AQ",
@@ -691,10 +83,10 @@
         },
         {
           "channel_name": "WILLOW S2 - AQ",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ymh6wh6kzn/out/v1/266382c28bdd467f9f7c03b2402c0ebc/cenc.mpd",
-          "kid": "97b3570819c0fd915d77c7cb556d7643",
-          "key": "52e960bc4f4b4fcd441aee1d08b9d57e",
-          "stream_id": "S_AF73C6E4DE"
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lenkr9jwnw/out/v1/df3eb99779494a9a84140752d643c2ea/cenc.mpd",
+          "kid": "bf4289be24564a98c56b96a3df4a9a3b",
+          "key": "6483198812cc20841dfcf6381f97da3c",
+          "stream_id": "S_68F75E77A3"
         },
         {
           "channel_name": "TAPMAD - AQ",
@@ -725,16 +117,6 @@
           "channel_name": "FOX CRICKET FHD",
           "stream_url": "",
           "stream_id": "S_A61637DB18"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/WWWWWAA.m3u8",
-          "stream_id": "S_52580399F3"
-        },
-        {
-          "channel_name": "FANCODE [IND]",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251276_english_hls_b7bb1a075c56134_7ta-di_h264/index.m3u8",
-          "stream_id": "S_1FDB13307D"
         }
       ],
       "match_id": "M_263EF997F6"
@@ -762,8 +144,8 @@
         },
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.44/hls/KIKIKIAA.m3u8",
-          "stream_id": "S_E67B564B7F"
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-20b23cf8a3f83e86e198.m3u8?cdn=1",
+          "stream_id": "S_15403031EB"
         },
         {
           "channel_name": "WILLOW - AQ",
@@ -970,28 +352,6 @@
         }
       ],
       "match_id": "M_E6211BD832"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "FATA Cheetas vs Peshawar Markhors",
-      "eventInfo": {
-        "teamA": "FATA Cheetas",
-        "teamB": "Peshawar Markhors",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187784/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1326866/image",
-        "eventName": "National T20 Silver League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/41201/image/dark",
-        "startTime": "2026-12-25 12:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
-          "stream_id": "S_9341E02211"
-        }
-      ],
-      "match_id": "M_EACDEDA413"
     },
     {
       "status": "UPCOMING",
@@ -3080,6 +2440,639 @@
         }
       ],
       "match_id": "M_2C22AE86C9"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "American football",
+      "event_name": "Air Force Falcons vs UTSA Roadrunners",
+      "eventInfo": {
+        "teamA": "Air Force Falcons",
+        "teamB": "UTSA Roadrunners",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4334/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/188116/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "2026-12-24 04:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_id": "S_E622CDAC6E"
+        }
+      ],
+      "match_id": "M_5CB655D6F4"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Basketball",
+      "event_name": "Orlando Magic vs Charlotte Hornets",
+      "eventInfo": {
+        "teamA": "Orlando Magic",
+        "teamB": "Charlotte Hornets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3437/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3430/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-24 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_7AA248FC8B"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=518160ef26ea9b6555b9a2d51376babc&wsABSTime=1798097429",
+          "stream_id": "S_3019608CB6"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel45.flv?wsSecret=e96c439514d6ae1bab18ae7a57c805ac&wsABSTime=1798097190",
+          "stream_id": "S_61AE9912BC"
+        }
+      ],
+      "match_id": "M_0C03852169"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Basketball",
+      "event_name": "Washington Wizards vs Cleveland Cavaliers",
+      "eventInfo": {
+        "teamA": "Washington Wizards",
+        "teamB": "Cleveland Cavaliers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3431/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3432/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-24 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://edge.candyshop.st/live3/tv401910174/index.m3u8?st=w2excuoSzSAx9y7k25djQQ&e=1798090207",
+          "stream_id": "S_12B3C41873"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_880EDC91B8"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=e85ea390bd72e2debc42228fc5d7dae4&wsABSTime=1798097543",
+          "stream_id": "S_0BDEC28501"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=a80f00d4ed521f92d8936126509a4a2f&wsABSTime=1798097546",
+          "stream_id": "S_09F59EE9E0"
+        }
+      ],
+      "match_id": "M_92F37466BF"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Basketball",
+      "event_name": "Atlanta Hawks vs Detroit Pistons",
+      "eventInfo": {
+        "teamA": "Atlanta Hawks",
+        "teamB": "Detroit Pistons",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3423/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3424/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-24 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://candyshop.st/live3/tv401910172/index.m3u8?st=-UgK9pTTWO7WBlcpfV0psQ&e=1798090206",
+          "stream_id": "S_E335A13B20"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_140D8828EB"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel25.flv",
+          "stream_id": "S_55498C64E0"
+        }
+      ],
+      "match_id": "M_C5DE584CB1"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Basketball",
+      "event_name": "Miami Heat vs Chicago Bulls",
+      "eventInfo": {
+        "teamA": "Miami Heat",
+        "teamB": "Chicago Bulls",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3435/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3409/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-24 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://edge2.candyshop.st/live3/tv401910177/index.m3u8?st=awgJDjvJE9WrnbZrSyIX-g&e=1798092007",
+          "stream_id": "S_EE4041E1CF"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_AAB4836F9C"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel31.flv",
+          "stream_id": "S_BDFE7DBA24"
+        }
+      ],
+      "match_id": "M_2E4FFD50A4"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Basketball",
+      "event_name": "Philadelphia 76ers vs Houston Rockets",
+      "eventInfo": {
+        "teamA": "Philadelphia 76ers",
+        "teamB": "Houston Rockets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3420/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-24 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-28f682bd6f9740962cee.m3u8?cdn=1",
+          "stream_id": "S_4C0B23B947"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_7753953C12"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel45.flv?wsSecret=9e2f12b6f074960e782b23823b686d86&wsABSTime=1798097449",
+          "stream_id": "S_9F9FD684A4"
+        }
+      ],
+      "match_id": "M_42B87932C5"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Basketball",
+      "event_name": "New York Knicks vs Utah Jazz",
+      "eventInfo": {
+        "teamA": "New York Knicks",
+        "teamB": "Utah Jazz",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3421/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3434/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-24 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-300a08bda3c7ba2c384e.m3u8?cdn=1",
+          "stream_id": "S_01B71F3626"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_817AA696C1"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel48.flv?wsSecret=3c81d71a4acfc822ae902d9874fe8f1e&wsABSTime=1798097389",
+          "stream_id": "S_972467EB47"
+        }
+      ],
+      "match_id": "M_BE51D6E8DA"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Basketball",
+      "event_name": "Brooklyn Nets vs San Antonio Spurs",
+      "eventInfo": {
+        "teamA": "Brooklyn Nets",
+        "teamB": "San Antonio Spurs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3436/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-24 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-14f83b916575b9ba6604.m3u8?cdn=1",
+          "stream_id": "S_A5C488CE20"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_5E8CC174E6"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel47.flv?wsSecret=7e45872012c79478907644ce45c481c0&wsABSTime=1798097224",
+          "stream_id": "S_AAF20C6DAA"
+        }
+      ],
+      "match_id": "M_05E300CD80"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Basketball",
+      "event_name": "Boston Celtics vs Portland Trail Blazers",
+      "eventInfo": {
+        "teamA": "Boston Celtics",
+        "teamB": "Portland Trail Blazers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3422/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3414/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-24 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-856446671acb69242e82.m3u8?cdn=1",
+          "stream_id": "S_599E40492C"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_9AE9E84136"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel27.flv",
+          "stream_id": "S_4DCEC223DF"
+        }
+      ],
+      "match_id": "M_7BA7CC3C7A"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "American football",
+      "event_name": "Oregon State Beavers vs Stanford Cardinal",
+      "eventInfo": {
+        "teamA": "Oregon State Beavers",
+        "teamB": "Stanford Cardinal",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4299/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4379/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "2026-12-24 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_id": "S_3F6BA39EE8"
+        }
+      ],
+      "match_id": "M_CDF6D76C30"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "WWE",
+      "event_name": "DYNAMITE vs DYNAMITE",
+      "eventInfo": {
+        "teamA": "DYNAMITE",
+        "teamB": "DYNAMITE",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
+        "eventName": "AEW Dynamite",
+        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
+        "startTime": "2026-12-24 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1/d67356c474724ecc9ced667c7630dcab/cenc.mpd",
+          "kid": "66e14add60c30be992503fa9a0ae5e20",
+          "key": "8c736ae52ce3cab1e918d5f9e8ed6c62",
+          "stream_id": "S_08524E7E98"
+        },
+        {
+          "channel_name": "WWE LIVE FHD",
+          "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
+          "stream_id": "S_AD57527138"
+        },
+        {
+          "channel_name": "FOX SPORTS ES AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd",
+          "kid": "9f327d24c66fbd84e15ab5c9ead7c7a4",
+          "key": "83837185529c0c4048f81386c2d36426",
+          "stream_id": "S_8CFE8E4A9E"
+        },
+        {
+          "channel_name": "EUROSPORT - AQ",
+          "stream_url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
+          "kid": "12ed56d780abcfebcd23aa27e4ac5015",
+          "key": "6784567890abcfebcd23aa27e4ac2814",
+          "stream_id": "S_89616DBB73"
+        },
+        {
+          "channel_name": "AEW TV AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/out/v1/2670a89c18a64dba9a38e6985df2ce85/cenc.mpd",
+          "kid": "90ea3ce17c88e287c41edc55f5d08073",
+          "key": "99542fa51629e7ece3f934388c0e954d",
+          "stream_id": "S_7B5121E5AE"
+        }
+      ],
+      "match_id": "M_812C09AAFC"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Basketball",
+      "event_name": "Milwaukee Bucks vs Minnesota Timberwolves",
+      "eventInfo": {
+        "teamA": "Milwaukee Bucks",
+        "teamB": "Minnesota Timberwolves",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3410/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3426/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-24 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-7066eec71b7411b93280.m3u8?cdn=1",
+          "stream_id": "S_79C448CCCF"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_32B745AC1F"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
+          "stream_id": "S_CB5580A0CA"
+        }
+      ],
+      "match_id": "M_B04598F68B"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Basketball",
+      "event_name": "Memphis Grizzlies vs Toronto Raptors",
+      "eventInfo": {
+        "teamA": "Memphis Grizzlies",
+        "teamB": "Toronto Raptors",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3415/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3433/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-24 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "kid": "14eeabf30c14b7fbf3008c03099ce011",
+          "key": "17d2ac8dbc5429bd70af3433aa12158d",
+          "stream_id": "S_875D0C6840"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-33d28d801ca948126570.m3u8?cdn=1",
+          "stream_id": "S_9C8A8A6843"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_BC70990554"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel49.flv?wsSecret=e0f31c2ba6030b10ec5ce6b2fc5fbe4e&wsABSTime=1798097362",
+          "stream_id": "S_2C373734F6"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=cff06c0b5f4294c63991ddccf41c1184&wsABSTime=1798097432",
+          "stream_id": "S_716D24AEB9"
+        }
+      ],
+      "match_id": "M_E3A56F2ABF"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Basketball",
+      "event_name": "New Orleans Pelicans vs Oklahoma City Thunder",
+      "eventInfo": {
+        "teamA": "New Orleans Pelicans",
+        "teamB": "Oklahoma City Thunder",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3418/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-24 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-a816b6a46acc3c18edd3.m3u8?cdn=1",
+          "stream_id": "S_D6815A0189"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_B5B503F66E"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel50.flv?wsSecret=8c9ea150b41d3829e2c3dd9afdaa0456&wsABSTime=1798097385",
+          "stream_id": "S_ADF3DD9975"
+        }
+      ],
+      "match_id": "M_7BF6047E30"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Basketball",
+      "event_name": "Phoenix Suns vs Indiana Pacers",
+      "eventInfo": {
+        "teamA": "Phoenix Suns",
+        "teamB": "Indiana Pacers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3416/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3419/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-24 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-20b23cf8a3f83e86e198.m3u8?cdn=1",
+          "stream_id": "S_FE4DBE04C7"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_9CD97193BC"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=fb076728353a40b9f00c6a171232872f&wsABSTime=1798097453",
+          "stream_id": "S_B1D79B494A"
+        }
+      ],
+      "match_id": "M_D9DCC4DFB1"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "American football",
+      "event_name": "New Mexico Lobos vs Liberty Flames",
+      "eventInfo": {
+        "teamA": "New Mexico Lobos",
+        "teamB": "Liberty Flames",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4384/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/290824/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "2026-12-24 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63375/load-playlist",
+          "stream_id": "S_9B6393D552"
+        }
+      ],
+      "match_id": "M_829691461E"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Basketball",
+      "event_name": "Los Angeles Lakers vs Denver Nuggets",
+      "eventInfo": {
+        "teamA": "Los Angeles Lakers",
+        "teamB": "Denver Nuggets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3427/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3417/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-24 09:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63379\\/load-playlist",
+          "stream_id": "S_0ACBEE5C81"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-bfc74bd7c95a747930b7.m3u8?cdn=1",
+          "stream_id": "S_20FADB3546"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_DF0F8649BB"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel27.flv",
+          "stream_id": "S_2E99E1744F"
+        }
+      ],
+      "match_id": "M_30B0972528"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Basketball",
+      "event_name": "Sacramento Kings vs Dallas Mavericks",
+      "eventInfo": {
+        "teamA": "Sacramento Kings",
+        "teamB": "Dallas Mavericks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3411/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-24 09:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63377\\/load-playlist",
+          "stream_id": "S_8DFA9D7F6B"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://live-en.aisports.cc/moviebox/5794353377215762240_1_7614829592666588416/playlist.m3u8?sign=da0be2c915e62734e929904033b0a2d2&t=1798084300",
+          "stream_id": "S_A19C0013EB"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_B70B1A77D7"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel25.flv",
+          "stream_id": "S_ACC9C7F2A3"
+        }
+      ],
+      "match_id": "M_943C3E46DA"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Basketball",
+      "event_name": "Los Angeles Clippers vs Golden State Warriors",
+      "eventInfo": {
+        "teamA": "Los Angeles Clippers",
+        "teamB": "Golden State Warriors",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3425/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3428/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-24 09:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63378\\/load-playlist",
+          "stream_id": "S_66987E3F01"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://live-en.aisports.cc/moviebox/2912049615698644800_1_2072534524675638528/playlist.m3u8?sign=2bf49dd844416fed40a972e26b8b963f&t=1798084314",
+          "stream_id": "S_2E35234CAC"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "http://193.47.62.55/hls/RRRR.m3u8",
+          "stream_id": "S_06CAAE2FC1"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_B5E579EC29"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
+          "stream_id": "S_7E5D6A0AC6"
+        }
+      ],
+      "match_id": "M_3B3090868D"
     }
   ]
 }
