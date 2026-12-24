@@ -299,9 +299,9 @@
         "id": "fc2",
         "name": "Fancode 2",
         "Bearer": null,
-        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-        "k1": "1994b1df7dfd2e8a8d7b9bf3fb900285",
-        "k2": "22a1444b3da18e139191665b3d652835"
+        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+        "k1": "59410808ba6e9198106152d447b84b3b",
+        "k2": "06cdafdbc983147a5e19f6f3fac21e47"
     },
     {
         "id": "f1tvamzn",
@@ -827,9 +827,9 @@
         "id": "willow_men",
         "name": "Willow Men",
         "Bearer": null,
-        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/fvjj4kn51c/out/v1/e544a3a6c4934913b9782c2c79f30e5b/cenc.mpd",
-        "k1": "9462863cec81e52e085be6f0f34e9a74",
-        "k2": "becb52bf23db292ea249e5417d396f24"
+        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/f95tu57kj6/out/v1/ac67e0b3c82146d3a51211d40a7ca055/cenc.mpd",
+        "k1": "dce366b0b7bffab14be4297bda4e8d07",
+        "k2": "8fbce3270553e25a95bf281de4b5ece5"
     },
     {
         "id": "ios",
