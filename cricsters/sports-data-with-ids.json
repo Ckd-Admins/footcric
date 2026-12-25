@@ -2,130 +2,12 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "03:34:07 PM 25-12-2026",
+  "last_update_time": "10:34:07 PM 25-12-2026",
   "total_matches": 85,
-  "live_match": 3,
+  "live_match": 6,
   "matches": [
     {
       "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Mohammedan SC vs Chattogram City FC",
-      "eventInfo": {
-        "teamA": "Mohammedan SC",
-        "teamB": "Chattogram City FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/233643/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1150986/image",
-        "eventName": "Bangladesh Football League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
-        "startTime": "2026-12-25 02:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8",
-          "stream_id": "S_E33CCAE164"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=7d7a6cd048245b413e2fd0e7240e42ba&wsABSTime=1798229157",
-          "stream_id": "S_A399EC1463"
-        }
-      ],
-      "match_id": "M_AECD8DC185"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "PWD SC vs Bashundhara Kings",
-      "eventInfo": {
-        "teamA": "PWD SC",
-        "teamB": "Bashundhara Kings",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/509474/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/264278/image",
-        "eventName": "Bangladesh Football League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
-        "startTime": "2026-12-25 02:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8",
-          "stream_id": "S_9CBD9E5846"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel10.flv",
-          "stream_id": "S_F5528B413F"
-        }
-      ],
-      "match_id": "M_5D84414D71"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Dhaka Wanderers Club vs Bangladesh Police FC",
-      "eventInfo": {
-        "teamA": "Dhaka Wanderers Club",
-        "teamB": "Bangladesh Police FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/375011/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/241598/image",
-        "eventName": "Bangladesh Football League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
-        "startTime": "2026-12-25 02:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8",
-          "stream_id": "S_42905B99B9"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=fd63949be818c4477209be43412744b1&wsABSTime=1798229046",
-          "stream_id": "S_0AE31F05D7"
-        }
-      ],
-      "match_id": "M_D584EBDD07"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "D3 Trophy T20 vs D3 Trophy T20",
-      "eventInfo": {
-        "teamA": "D3 Trophy T20",
-        "teamB": "D3 Trophy T20",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "eventName": "D3 Trophy T20 2026",
-        "event_logo": "https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",
-        "startTime": "2026-12-25 06:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "T SPORTS HD",
-          "stream_url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
-          "stream_id": "S_6C4D0E6DFB"
-        },
-        {
-          "channel_name": "T SPORTS - AQ",
-          "stream_url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
-          "stream_id": "S_0526E837D3"
-        },
-        {
-          "channel_name": "T SPORTS FHD",
-          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8",
-          "stream_id": "S_9B30E41285"
-        },
-        {
-          "channel_name": "FANCODE [IND]",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251687_english_hls_d31e618a5759730_1ta-di_h264/index.m3u8",
-          "stream_id": "S_65DC3D310F"
-        }
-      ],
-      "match_id": "M_B96A6B369D"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Al-Jazira vs Al-Dhafra",
       "eventInfo": {
@@ -139,15 +21,30 @@
       },
       "streams": [
         {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
-          "stream_id": "S_B361DC69B9"
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel14.flv",
+          "stream_id": "S_E5AB77BCCF"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/JUJUJUA.m3u8",
+          "stream_id": "S_889A841C96"
+        },
+        {
+          "channel_name": "FHD STREAM",
+          "stream_url": "https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8",
+          "stream_id": "S_EDD6529987"
+        },
+        {
+          "channel_name": "HD STREAM [BK[",
+          "stream_url": "https://live2.zktsva.app/live/289650.m3u8",
+          "stream_id": "S_843172C9AF"
         }
       ],
       "match_id": "M_E6F10F411B"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Mixed Martial Arts",
       "event_name": "ONE vs ONE",
       "eventInfo": {
@@ -183,7 +80,7 @@
       "match_id": "M_BF258A95F5"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Al Ittifaq vs A'ali",
       "eventInfo": {
@@ -197,15 +94,25 @@
       },
       "streams": [
         {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
-          "stream_id": "S_9A308B5F4F"
+          "channel_name": "BAHRAIN SPORTS",
+          "stream_url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
+          "stream_id": "S_F3839777C2"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel17.flv",
+          "stream_id": "S_84F766E7DE"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/NJNJNJ.m3u8",
+          "stream_id": "S_4E87E948EE"
         }
       ],
       "match_id": "M_F94D5BFAE4"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Manama vs Al Najma",
       "eventInfo": {
@@ -219,15 +126,20 @@
       },
       "streams": [
         {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
-          "stream_id": "S_8057AA5E49"
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel13.flv",
+          "stream_id": "S_8A86114E9D"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/NJNJNJA.m3u8",
+          "stream_id": "S_C0CA770490"
         }
       ],
       "match_id": "M_000673FA0D"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Shabab Al-Ahli Dubai vs Al-Wahda FC",
       "eventInfo": {
@@ -241,15 +153,20 @@
       },
       "streams": [
         {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
-          "stream_id": "S_92FC8C1A6B"
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel20.flv",
+          "stream_id": "S_C449F0BABC"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/JUJUJUA.m3u8",
+          "stream_id": "S_BBA5F4C426"
         }
       ],
       "match_id": "M_C49372BC32"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "New York Knicks vs San Antonio Spurs",
       "eventInfo": {
@@ -263,9 +180,23 @@
       },
       "streams": [
         {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=ee27c0963294ce19268ed9729fd685d8c09998e0-86-1798162211-1798108211",
-          "stream_id": "S_0058B5C0A5"
+          "channel_name": "TSN SPORTS AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "kid": "abc5b2883121012850ebda05b528c5ec",
+          "key": "e5250924f4b738905f7163a0134587a7",
+          "stream_id": "S_99C3B77F99"
+        },
+        {
+          "channel_name": "TSN SPORTS 5 AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "kid": "385ceb9714b75e0cef61254f80b31002",
+          "key": "18dce92a2891fee68d21ede5173230f8",
+          "stream_id": "S_3E1DC7DDBD"
+        },
+        {
+          "channel_name": "SETANTA SPORTS RU AQ",
+          "stream_url": "https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8",
+          "stream_id": "S_0EE82B5D20"
         }
       ],
       "match_id": "M_C86154B74A"
@@ -285,9 +216,18 @@
       },
       "streams": [
         {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
-          "stream_id": "S_AE1623A4F2"
+          "channel_name": "TSN SPORTS AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "kid": "14eeabf30c14b7fbf3008c03099ce011",
+          "key": "17d2ac8dbc5429bd70af3433aa12158d",
+          "stream_id": "S_FF659EAA32"
+        },
+        {
+          "channel_name": "TSN SPORTS 3 AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "kid": "d3250252765347a0c2603c6cb4869f8c",
+          "key": "0c19319460da7e9ed816db46ce839b37",
+          "stream_id": "S_42E66877E4"
         }
       ],
       "match_id": "M_3A6CD3363A"
@@ -307,9 +247,18 @@
       },
       "streams": [
         {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=b84c51756521e7e000e9bd248e595a2babd47453-c8-1798162209-1798108209",
-          "stream_id": "S_B1E8A2403C"
+          "channel_name": "TSN SPORTS AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "kid": "abc5b2883121012850ebda05b528c5ec",
+          "key": "e5250924f4b738905f7163a0134587a7",
+          "stream_id": "S_B7C94FFCD9"
+        },
+        {
+          "channel_name": "TSN SPORTS 5 AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "kid": "385ceb9714b75e0cef61254f80b31002",
+          "key": "18dce92a2891fee68d21ede5173230f8",
+          "stream_id": "S_0723A38B1B"
         }
       ],
       "match_id": "M_A2E472067F"
@@ -329,9 +278,18 @@
       },
       "streams": [
         {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
-          "stream_id": "S_77D90FFAEE"
+          "channel_name": "TSN SPORTS AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "kid": "14eeabf30c14b7fbf3008c03099ce011",
+          "key": "17d2ac8dbc5429bd70af3433aa12158d",
+          "stream_id": "S_635E2785CD"
+        },
+        {
+          "channel_name": "TSN SPORTS 3 AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "kid": "d3250252765347a0c2603c6cb4869f8c",
+          "key": "0c19319460da7e9ed816db46ce839b37",
+          "stream_id": "S_587DFA96EA"
         }
       ],
       "match_id": "M_6CE69486D7"
@@ -351,9 +309,18 @@
       },
       "streams": [
         {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba13/index.m3u8?token=bd1eca7266698cb3e236530dd6954b8d3cffa543-1d-1798162216-1798108216",
-          "stream_id": "S_29D3159091"
+          "channel_name": "TSN SPORTS AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "kid": "abc5b2883121012850ebda05b528c5ec",
+          "key": "e5250924f4b738905f7163a0134587a7",
+          "stream_id": "S_8E0B39ACDF"
+        },
+        {
+          "channel_name": "TSN SPORTS 5 AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "kid": "385ceb9714b75e0cef61254f80b31002",
+          "key": "18dce92a2891fee68d21ede5173230f8",
+          "stream_id": "S_FF42EFA3AB"
         }
       ],
       "match_id": "M_3C9344E810"
@@ -2890,6 +2857,124 @@
         }
       ],
       "match_id": "M_0B15929CE3"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Football",
+      "event_name": "Mohammedan SC vs Chattogram City FC",
+      "eventInfo": {
+        "teamA": "Mohammedan SC",
+        "teamB": "Chattogram City FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/233643/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1150986/image",
+        "eventName": "Bangladesh Football League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
+        "startTime": "2026-12-25 02:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8",
+          "stream_id": "S_E33CCAE164"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=7d7a6cd048245b413e2fd0e7240e42ba&wsABSTime=1798229157",
+          "stream_id": "S_A399EC1463"
+        }
+      ],
+      "match_id": "M_AECD8DC185"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Football",
+      "event_name": "PWD SC vs Bashundhara Kings",
+      "eventInfo": {
+        "teamA": "PWD SC",
+        "teamB": "Bashundhara Kings",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/509474/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/264278/image",
+        "eventName": "Bangladesh Football League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
+        "startTime": "2026-12-25 02:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8",
+          "stream_id": "S_9CBD9E5846"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel10.flv",
+          "stream_id": "S_F5528B413F"
+        }
+      ],
+      "match_id": "M_5D84414D71"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Football",
+      "event_name": "Dhaka Wanderers Club vs Bangladesh Police FC",
+      "eventInfo": {
+        "teamA": "Dhaka Wanderers Club",
+        "teamB": "Bangladesh Police FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/375011/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/241598/image",
+        "eventName": "Bangladesh Football League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
+        "startTime": "2026-12-25 02:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8",
+          "stream_id": "S_42905B99B9"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=fd63949be818c4477209be43412744b1&wsABSTime=1798229046",
+          "stream_id": "S_0AE31F05D7"
+        }
+      ],
+      "match_id": "M_D584EBDD07"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Cricket",
+      "event_name": "D3 Trophy T20 vs D3 Trophy T20",
+      "eventInfo": {
+        "teamA": "D3 Trophy T20",
+        "teamB": "D3 Trophy T20",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "eventName": "D3 Trophy T20 2026",
+        "event_logo": "https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",
+        "startTime": "2026-12-25 06:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "T SPORTS HD",
+          "stream_url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
+          "stream_id": "S_6C4D0E6DFB"
+        },
+        {
+          "channel_name": "T SPORTS - AQ",
+          "stream_url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
+          "stream_id": "S_0526E837D3"
+        },
+        {
+          "channel_name": "T SPORTS FHD",
+          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8",
+          "stream_id": "S_9B30E41285"
+        },
+        {
+          "channel_name": "FANCODE [IND]",
+          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251688_english_hls_7c707bb04c63129_1ta-di_h264/index.m3u8",
+          "stream_id": "S_6B38F98C0E"
+        }
+      ],
+      "match_id": "M_B96A6B369D"
     }
   ]
 }
