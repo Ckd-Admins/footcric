@@ -2,700 +2,34 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "06:04:23 AM 27-12-2026",
-  "total_matches": 83,
-  "live_match": 15,
+  "last_update_time": "12:34:08 PM 27-12-2026",
+  "total_matches": 82,
+  "live_match": 6,
   "matches": [
     {
       "status": "LIVE",
-      "Category": "American football",
-      "event_name": "North Carolina Tar Heels vs Illinois Fighting Illini",
-      "eventInfo": {
-        "teamA": "North Carolina Tar Heels",
-        "teamB": "Illinois Fighting Illini",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4307/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4293/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "2026-12-27 02:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
-          "kid": "85b277daf5aae05833fe43a68f587968",
-          "key": "d52d7e9bc0bcd98787efd547ac91eca0",
-          "stream_id": "S_EC4CB69476"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.41/hls/C666A.m3u8",
-          "stream_id": "S_7E6D7DA1C9"
-        },
-        {
-          "channel_name": "SERVER 1 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63434/load-playlist-multi?&.m3u8",
-          "stream_id": "S_933D1ADD78"
-        }
-      ],
-      "match_id": "M_01BD25FB3C"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Atlanta Hawks vs Charlotte Hornets",
-      "eventInfo": {
-        "teamA": "Atlanta Hawks",
-        "teamB": "Charlotte Hornets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3423/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3430/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-27 02:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SKY SPORTS MIX",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
-          "kid": "fa23a7c0d9c82f0c7b113506e202af8c",
-          "key": "a883237ef30932b731f71aa59a0805c0",
-          "stream_id": "S_DD1AD0C537"
-        },
-        {
-          "channel_name": "NOVA SPORTS",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
-          "kid": "11223344556677889900112233445566",
-          "key": "4b80724d0ef86bcb2c21f7999d67739d",
-          "stream_id": "S_C5F57FB30E"
-        },
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63435\\/load-playlist",
-          "stream_id": "S_0157F60446"
-        },
-        {
-          "channel_name": "FHD STREAM",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/512caa87-1adb-4ddd-a68d-b0f9326e900e/master.m3u8",
-          "stream_id": "S_24BCDC05C1"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/CZZZAAQQA.m3u8",
-          "stream_id": "S_3D8E623AAF"
-        }
-      ],
-      "match_id": "M_D1F7EC2EC6"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
-      "event_name": "Sweden U20 vs Finland U20",
-      "eventInfo": {
-        "teamA": "Sweden U20",
-        "teamB": "Finland U20",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/39512/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6391/image",
-        "eventName": "World Junior Ice Hockey Championships",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
-        "startTime": "2026-12-27 02:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "FOCK SPORTSU",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "kid": "abc5b2883121012850ebda05b528c5ec",
-          "key": "e5250924f4b738905f7163a0134587a7",
-          "stream_id": "S_FE338731A5"
-        }
-      ],
-      "match_id": "M_934161D92A"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Indianapolis Colts vs Cincinnati Bengals",
-      "eventInfo": {
-        "teamA": "Indianapolis Colts",
-        "teamB": "Cincinnati Bengals",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4421/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4416/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "2026-12-27 03:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "kid": "385ceb9714b75e0cef61254f80b31002",
-          "key": "18dce92a2891fee68d21ede5173230f8",
-          "stream_id": "S_5E039815DD"
-        },
-        {
-          "channel_name": "ESPN DEPORTES - AQ",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "kid": "65cb9621899ef1b3815e01f9d441aa9f",
-          "key": "a4fa4d7cb0525057990cd5a34802b0e7",
-          "stream_id": "S_E35BDC94DC"
-        },
-        {
-          "channel_name": "SporTV BR FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
-          "kid": "51c0ef23b17297e5c01cd7f36dd0a6ce",
-          "key": "8823f713ba6fdb9bbe0a2ad82d309a4b",
-          "stream_id": "S_84525919CF"
-        },
-        {
-          "channel_name": "SERVER 1 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63432/load-playlist-multi?&.m3u8",
-          "stream_id": "S_2D4E02B9A9"
-        },
-        {
-          "channel_name": "SERVER 2 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63430/load-playlist-multi?&.m3u8",
-          "stream_id": "S_4CA50EAAB9"
-        },
-        {
-          "channel_name": "SERVER 3 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63431/load-playlist-multi?&.m3u8",
-          "stream_id": "S_6B9A261082"
-        }
-      ],
-      "match_id": "M_ACE5651B9A"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Utah Jazz vs Indiana Pacers",
-      "eventInfo": {
-        "teamA": "Utah Jazz",
-        "teamB": "Indiana Pacers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3434/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3419/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-27 04:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SPORTCAAT",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel27.flv",
-          "stream_id": "S_0B4AB21F51"
-        },
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.41/hls/CZZZAAQQAA.m3u8",
-          "stream_id": "S_B9CD488D28"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_28192A9E5F"
-        }
-      ],
-      "match_id": "M_0D5F2566AB"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Brooklyn Nets vs New Orleans Pelicans",
-      "eventInfo": {
-        "teamA": "Brooklyn Nets",
-        "teamB": "New Orleans Pelicans",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3436/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/5539/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-27 05:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.44/hls/VRVRVR.m3u8",
-          "stream_id": "S_5DAF425FDF"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_1F619B1CBB"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=d005f08ea5e753f7ef2d00e433156ed1&wsABSTime=1798360341",
-          "stream_id": "S_6BAF035B22"
-        }
-      ],
-      "match_id": "M_A4021FC7C8"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
-      "event_name": "Florida Panthers vs Tampa Bay Lightning",
-      "eventInfo": {
-        "teamA": "Florida Panthers",
-        "teamB": "Tampa Bay Lightning",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3687/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3694/image",
-        "eventName": "NHL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "2026-12-27 05:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/33fba811-faa7-47ce-b909-d2c1b3568d38/master.m3u8",
-          "stream_id": "S_B812B7DD37"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_0093568935"
-        }
-      ],
-      "match_id": "M_8D073DE7FA"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Orlando Magic vs Toronto Raptors",
-      "eventInfo": {
-        "teamA": "Orlando Magic",
-        "teamB": "Toronto Raptors",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3437/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3433/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-27 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.59/hls/VRVRVRAA.m3u8",
-          "stream_id": "S_47BB782A0A"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_2EBF6EBFA8"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel31.flv",
-          "stream_id": "S_5E2F7774AE"
-        }
-      ],
-      "match_id": "M_6884B3B1D8"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
-      "event_name": "Carolina Hurricanes vs Pittsburgh Penguins",
-      "eventInfo": {
-        "teamA": "Carolina Hurricanes",
-        "teamB": "Pittsburgh Penguins",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3680/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3697/image",
-        "eventName": "NHL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "2026-12-27 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/6a083743-98e3-4025-b003-07ee78004999/master.m3u8",
-          "stream_id": "S_7DFC720E1A"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_177D2D52FF"
-        }
-      ],
-      "match_id": "M_E9E6D9F03C"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
-      "event_name": "Nashville Predators vs Detroit Red Wings",
-      "eventInfo": {
-        "teamA": "Nashville Predators",
-        "teamB": "Detroit Red Wings",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3705/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3685/image",
-        "eventName": "NHL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "2026-12-27 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/f555626f-5aae-426c-933c-0577bb8dabb7/master.m3u8",
-          "stream_id": "S_DE612D7129"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_D870A55C77"
-        }
-      ],
-      "match_id": "M_AC8B3ECBA9"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
-      "event_name": "Minnesota Wild vs Winnipeg Jets",
-      "eventInfo": {
-        "teamA": "Minnesota Wild",
-        "teamB": "Winnipeg Jets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3689/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3676/image",
-        "eventName": "NHL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "2026-12-27 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/042cbce1-db63-43f8-891d-d98f97e9566b/master.m3u8",
-          "stream_id": "S_F210E42750"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_476693C261"
-        }
-      ],
-      "match_id": "M_6F171BD433"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
-      "event_name": "Montréal Canadiens vs Toronto Maple Leafs",
-      "eventInfo": {
-        "teamA": "Montréal Canadiens",
-        "teamB": "Toronto Maple Leafs",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3690/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3693/image",
-        "eventName": "NHL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "2026-12-27 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/09a44c05-668e-4de4-9761-ef1427b036f3/master.m3u8",
-          "stream_id": "S_6F458FEFFF"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_B2764959E6"
-        }
-      ],
-      "match_id": "M_5723048AD0"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
-      "event_name": "Buffalo Sabres vs New Jersey Devils",
-      "eventInfo": {
-        "teamA": "Buffalo Sabres",
-        "teamB": "New Jersey Devils",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3678/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3704/image",
-        "eventName": "NHL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "2026-12-27 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b100aeed-9f43-4615-a07d-c03f9a8078d7/master.m3u8",
-          "stream_id": "S_158442FA4C"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_10834C4407"
-        }
-      ],
-      "match_id": "M_353AB2D50C"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
-      "event_name": "Boston Bruins vs New York Islanders",
-      "eventInfo": {
-        "teamA": "Boston Bruins",
-        "teamB": "New York Islanders",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3677/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3703/image",
-        "eventName": "NHL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "2026-12-27 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/739f1918-3cc6-4c85-beec-f7deff59f71e/master.m3u8",
-          "stream_id": "S_2840155135"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_3242EF83C5"
-        }
-      ],
-      "match_id": "M_72163FD861"
-    },
-    {
-      "status": "LIVE",
       "Category": "Cricket",
-      "event_name": "Australia vs New Zealand",
+      "event_name": "Central Stags vs Wellington Firebirds",
       "eventInfo": {
-        "teamA": "Australia",
-        "teamB": "New Zealand",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
-        "eventName": "Trans-Tasman Trophy",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
-        "startTime": "2026-12-27 06:30:00 AM"
+        "teamA": "Central Stags",
+        "teamB": "Wellington Firebirds",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/241848/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/241847/image",
+        "eventName": "Super Smash",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11166/image/dark",
+        "startTime": "2026-12-27 08:45:00 AM"
       },
       "streams": [
         {
-          "channel_name": "FANCODE AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
-          "key": "f2886951de89b084ef21e4281ec20ab6",
-          "stream_id": "S_F259B7FA78"
-        },
-        {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "kid": "69a5aa835a061ce64a630d1046727e40",
-          "key": "d02feac8a999bd06bf4059bf33411749",
-          "stream_id": "S_DD6667A589"
-        },
-        {
-          "channel_name": "TAPMAD - AQ [50 FPS]",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-          "stream_id": "S_E3A344F41A"
-        },
-        {
-          "channel_name": "WILLOW SPORTS AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
-          "kid": "290e09c837da78d5cd961978d390515c",
-          "key": "b748836c71e6a4ca68ef5b5652db6247",
-          "stream_id": "S_A736B1940D"
-        },
-        {
-          "channel_name": "TEN SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "stream_id": "S_F75E3028D1"
-        },
-        {
-          "channel_name": "PTV SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "stream_id": "S_022C949B96"
+          "channel_name": "SONYLIV AQ (Asia)",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Criclive2612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798369251~acl=/*~id=23146646626043835200727300616233~hmac=b8a5ed1b23168094f6472c2b2af36d85f54c441b29014fb21dafd9a5ae8def78",
+          "stream_id": "S_E274CB7213"
         }
       ],
-      "match_id": "M_26B9BAE0E4"
+      "match_id": "M_E178D5A14E"
     },
     {
-      "status": "UPCOMING",
-      "Category": "WWE",
-      "event_name": "COLLISION vs COLLISION",
-      "eventInfo": {
-        "teamA": "COLLISION",
-        "teamB": "COLLISION",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
-        "eventName": "AEW COLLISION",
-        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
-        "startTime": "2026-12-27 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "FOX SPORTS ES AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd",
-          "kid": "9f327d24c66fbd84e15ab5c9ead7c7a4",
-          "key": "83837185529c0c4048f81386c2d36426",
-          "stream_id": "S_7947CC86F4"
-        },
-        {
-          "channel_name": "WWE LIVE FHD",
-          "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
-          "stream_id": "S_D0B25547FE"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62986/load-playlist",
-          "stream_id": "S_A637D43806"
-        },
-        {
-          "channel_name": "EUROSPORT - AQ",
-          "stream_url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
-          "kid": "12ed56d780abcfebcd23aa27e4ac5015",
-          "key": "6784567890abcfebcd23aa27e4ac2814",
-          "stream_id": "S_517C06D4D9"
-        },
-        {
-          "channel_name": "AEW TV AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/out/v1/2670a89c18a64dba9a38e6985df2ce85/cenc.mpd",
-          "kid": "90ea3ce17c88e287c41edc55f5d08073",
-          "key": "99542fa51629e7ece3f934388c0e954d",
-          "stream_id": "S_0DAE57367B"
-        },
-        {
-          "channel_name": "TNT FHD",
-          "stream_url": "",
-          "stream_id": "S_F81AF73F2C"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://pl.playlist6.space/playlist/62986/simplefuturetower92/caxi",
-          "stream_id": "S_95C85F9716"
-        },
-        {
-          "channel_name": "TNT SD",
-          "stream_url": "",
-          "stream_id": "S_4E7049060C"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.59/hls/JBBBAa.m3u8",
-          "stream_id": "S_0FA9A610EF"
-        }
-      ],
-      "match_id": "M_E4446D19B2"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Minnesota Vikings vs Washington Commanders",
-      "eventInfo": {
-        "teamA": "Minnesota Vikings",
-        "teamB": "Washington Commanders",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4423/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4432/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "2026-12-27 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "kid": "385ceb9714b75e0cef61254f80b31002",
-          "key": "18dce92a2891fee68d21ede5173230f8",
-          "stream_id": "S_4AE5EEFF81"
-        },
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/89e71c87-3871-4e2e-aa0e-19599c779bb8/master.m3u8",
-          "stream_id": "S_DF8899123B"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_71B669C3AA"
-        }
-      ],
-      "match_id": "M_C7715C632D"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Chicago Bulls vs Detroit Pistons",
-      "eventInfo": {
-        "teamA": "Chicago Bulls",
-        "teamB": "Detroit Pistons",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3409/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3424/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-27 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.41/hls/VRVRVRAAAA.m3u8",
-          "stream_id": "S_5293CB7096"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_B493F929C7"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
-          "stream_id": "S_A779251828"
-        }
-      ],
-      "match_id": "M_F47CB546FD"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Dallas Mavericks vs Phoenix Suns",
-      "eventInfo": {
-        "teamA": "Dallas Mavericks",
-        "teamB": "Phoenix Suns",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3411/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3416/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2026-12-27 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.44/hls/VRVRVRA.m3u8",
-          "stream_id": "S_869C81F0AA"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_5B786A2ADD"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel27.flv",
-          "stream_id": "S_FD74EF51AC"
-        }
-      ],
-      "match_id": "M_3FE56216A7"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Hockey",
-      "event_name": "Washington Capitals vs Columbus Blue Jackets",
-      "eventInfo": {
-        "teamA": "Washington Capitals",
-        "teamB": "Columbus Blue Jackets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3691/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3683/image",
-        "eventName": "NHL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "2026-12-27 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9932c02d-2a45-4d4c-8a96-c0df550c996d/master.m3u8",
-          "stream_id": "S_8FAF574376"
-        },
-        {
-          "channel_name": "SM IPTV Live [FHD]",
-          "stream_url": "",
-          "stream_id": "S_BAB27D729E"
-        }
-      ],
-      "match_id": "M_3BB84E626E"
-    },
-    {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Los Angeles Kings vs Utah Mammoth",
       "eventInfo": {
@@ -708,6 +42,11 @@
         "startTime": "2026-12-27 09:00:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63464/load-playlist",
+          "stream_id": "S_4DC4DDDDFC"
+        },
         {
           "channel_name": "SM IPTV Live",
           "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/80caddbb-a136-4e92-b3fb-5aab09391e09/master.m3u8",
@@ -722,7 +61,7 @@
       "match_id": "M_A1577EA101"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Calgary Flames vs Vancouver Canucks",
       "eventInfo": {
@@ -735,6 +74,25 @@
         "startTime": "2026-12-27 09:00:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "PREMIER SPORTS AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "kid": "1444f4235529f183f0a5a486befe9cdb",
+          "key": "e5e3fec67a1bb3472a2089c8a0a2557f",
+          "stream_id": "S_CCBAB9456A"
+        },
+        {
+          "channel_name": "SPORTSNET AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8amj32mu6f/out/v1/87192d687a094a6eb5e826b3173a7e7d/cenc.mpd",
+          "kid": "e4677fbd9c686c673b7373d64b127686",
+          "key": "a1ea2be4b249c53c0b36ccf03f5f8b74",
+          "stream_id": "S_D8B60D90FD"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63462/load-playlist",
+          "stream_id": "S_EE66398582"
+        },
         {
           "channel_name": "SM IPTV Live",
           "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/28d9fc38-19e7-4857-a919-3014876edc69/master.m3u8",
@@ -749,7 +107,7 @@
       "match_id": "M_E68696E130"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "San Jose Sharks vs Vegas Golden Knights",
       "eventInfo": {
@@ -762,6 +120,18 @@
         "startTime": "2026-12-27 09:00:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "NOVA SPORT CZ AQ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+          "kid": "11223344556677889900112233445566",
+          "key": "4b80724d0ef86bcb2c21f7999d67739d",
+          "stream_id": "S_7B99365536"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63463/load-playlist",
+          "stream_id": "S_41167F2DF9"
+        },
         {
           "channel_name": "SM IPTV Live",
           "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/965fb5f3-269a-4f54-8b51-68d48804be2c/master.m3u8",
@@ -776,7 +146,7 @@
       "match_id": "M_2CE3C27828"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Los Angeles Clippers vs Memphis Grizzlies",
       "eventInfo": {
@@ -790,6 +160,26 @@
       },
       "streams": [
         {
+          "channel_name": "NBA GRIZZLIES AQ",
+          "stream_url": "https://digitalstream.nba.com/s/q/iq__2FtzfnPKvqSkFV66tfXHL4Qduhzf/rep/playout/default/hls-clear/playlist.m3u8",
+          "stream_id": "S_509C3AD00C"
+        },
+        {
+          "channel_name": "NBA CLIPPERS AQ",
+          "stream_url": "https://digitalstream.nba.com/s/q/iq__2YB6sT4ZLLj4hzWwCd7fEWJXj1Zg/rep/playout/default/hls-clear/playlist.m3u8",
+          "stream_id": "S_C1397E0BDA"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63466/load-playlist",
+          "stream_id": "S_FE9B82DF16"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
+          "stream_id": "S_FBFBB5FC23"
+        },
+        {
           "channel_name": "SM IPTV Live",
           "stream_url": "http://193.47.62.59/hls/VRVRVRAAA.m3u8",
           "stream_id": "S_D224015035"
@@ -800,15 +190,15 @@
           "stream_id": "S_9510CA48E8"
         },
         {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
-          "stream_id": "S_FBFBB5FC23"
+          "channel_name": "SD STREAM",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/38ae1306-ec98-4b39-bf19-6749201e1174/master.m3u8",
+          "stream_id": "S_7560ECBED9"
         }
       ],
       "match_id": "M_6E277F425D"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Melbourne City vs Auckland FC",
       "eventInfo": {
@@ -823,8 +213,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
-          "stream_id": "S_7B791804BD"
+          "stream_url": "http://193.47.62.44/hls/QAQAQAAAA.m3u8",
+          "stream_id": "S_25BEC3EDB8"
         }
       ],
       "match_id": "M_47C4072895"
@@ -903,8 +293,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
-          "stream_id": "S_389102CA8D"
+          "stream_url": "http://193.47.62.41/hls/FRFRFRa.m3u8",
+          "stream_id": "S_99B84B9702"
         }
       ],
       "match_id": "M_F511892221"
@@ -925,8 +315,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
-          "stream_id": "S_1FF99DC3AF"
+          "stream_url": "http://193.47.62.44/hls/QAQAQAAAAA.m3u8",
+          "stream_id": "S_A29AFCEE0E"
         }
       ],
       "match_id": "M_9ECBAB7491"
@@ -1077,8 +467,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney1/index.m3u8?token=85175705aa9371dea369b40dede953a50b21e196-5d-1798369229-1798315229",
-          "stream_id": "S_0B39694C4C"
+          "stream_url": "https://khala.futvivosk.com/global/disney1/index.m3u8?token=009f73d5c3d1cdc40d4061e537241a2382a94c55-33-1798389026-1798335026",
+          "stream_id": "S_31B5A95426"
         }
       ],
       "match_id": "M_0C191D136B"
@@ -1121,8 +511,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney2/index.m3u8?token=da08abfa920e8eb2e28baf6f8112c5e28d622453-72-1798369239-1798315239",
-          "stream_id": "S_3A18AFAFCC"
+          "stream_url": "https://khala.futvivosk.com/global/disney2/index.m3u8?token=28e9e57c985b10b8ed7d0596f1e3de2aa2edcaca-1a-1798389036-1798335036",
+          "stream_id": "S_97C6F3FDB6"
         }
       ],
       "match_id": "M_99AF1E6347"
@@ -1143,8 +533,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=f106b00eab50298ad5838df5e4204d5299407a64-7a-1798369232-1798315232",
-          "stream_id": "S_885F61AAB4"
+          "stream_url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=2915c709c8a0b23aa9a5b8c997ceb53fe2f737a0-53-1798389029-1798335029",
+          "stream_id": "S_4D243A81D3"
         }
       ],
       "match_id": "M_0B0AE38EE7"
@@ -1165,8 +555,8 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney4/index.m3u8?token=73fe4525a139a5a7f41c9cdef62710a96473cf92-45-1798369235-1798315235",
-          "stream_id": "S_A04BBAB4FE"
+          "stream_url": "https://khala.futvivosk.com/global/disney4/index.m3u8?token=0b6dddce89a1f4d787a7f6b8e2cd5479fe327b61-2a-1798389032-1798335032",
+          "stream_id": "S_A4F8282AFF"
         }
       ],
       "match_id": "M_074FBEECB6"
@@ -1490,6 +880,59 @@
         }
       ],
       "match_id": "M_939D969713"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "WWE",
+      "event_name": "COLLISION vs COLLISION",
+      "eventInfo": {
+        "teamA": "COLLISION",
+        "teamB": "COLLISION",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
+        "eventName": "AEW COLLISION",
+        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
+        "startTime": "2027-01-03 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "FOX SPORTS ES AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd",
+          "kid": "8836fb04d62dc64c9f8a39ef8640d5eb",
+          "key": "d4f05ce56c5231b7cdf53455bea58621",
+          "stream_id": "S_C8E25A202D"
+        },
+        {
+          "channel_name": "WWE LIVE FHD",
+          "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
+          "stream_id": "S_B031290261"
+        },
+        {
+          "channel_name": "EUROSPORT - AQ",
+          "stream_url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
+          "kid": "12ed56d780abcfebcd23aa27e4ac5015",
+          "key": "6784567890abcfebcd23aa27e4ac2814",
+          "stream_id": "S_C712E4BF17"
+        },
+        {
+          "channel_name": "TNT FHD",
+          "stream_url": "",
+          "stream_id": "S_349042F2DE"
+        },
+        {
+          "channel_name": "AEW TV AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/out/v1/2670a89c18a64dba9a38e6985df2ce85/cenc.mpd",
+          "kid": "90ea3ce17c88e287c41edc55f5d08073",
+          "key": "99542fa51629e7ece3f934388c0e954d",
+          "stream_id": "S_43BD6F507A"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://pl.playlist6.space/playlist/62986/simplefuturetower92/caxi",
+          "stream_id": "S_884D54B80B"
+        }
+      ],
+      "match_id": "M_1D49F6CBDB"
     },
     {
       "status": "UPCOMING",
@@ -2978,102 +2421,747 @@
     },
     {
       "status": "FINISHED",
-      "Category": "Football",
-      "event_name": "Newcastle United vs Manchester City",
+      "Category": "American football",
+      "event_name": "North Carolina Tar Heels vs Illinois Fighting Illini",
       "eventInfo": {
-        "teamA": "Newcastle United",
-        "teamB": "Manchester City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/39/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/17/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-27 02:00:00 AM"
+        "teamA": "North Carolina Tar Heels",
+        "teamB": "Illinois Fighting Illini",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4307/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4293/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "2026-12-27 02:30:00 AM"
       },
       "streams": [
         {
-          "channel_name": "PEACOCK TV - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w04adoohf9/out/v1/bdcc6da7ce764c04aa8e00b8b87c88bd/cenc.mpd",
-          "kid": "3e8b3a1fcca4aea8c6c48af1491554d7",
-          "key": "f6a36b2dbbee45ace655f21eee8bfbc1",
-          "stream_id": "S_AAB4EF98DF"
-        },
-        {
-          "channel_name": "FUBO SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
-          "kid": "42f72c025dd53039244adc13b7e31dad",
-          "key": "a7bd941a19f6dd14f3004a623a6ad3a1",
-          "stream_id": "S_A77DA6BE99"
-        },
-        {
-          "channel_name": "NBC SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd",
-          "kid": "36a385124dcdfb2f0969935065e03afa",
-          "key": "ccecd65514dff22eae493b975ccf9a9e",
-          "stream_id": "S_D421B95415"
-        },
-        {
-          "channel_name": "Sky EPL DE - AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-          "kid": "1106fb025da5b31657618344099c6c14",
-          "key": "788284538616a73b56214e90196a6e0f",
-          "stream_id": "S_452A7AEE52"
-        },
-        {
-          "channel_name": "SKY TOP EVENT - AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "kid": "368bd4ebe301406897324bc777650411",
-          "key": "69d27c2c2b7de927d67aacc973259901",
-          "stream_id": "S_FC2579651C"
-        },
-        {
-          "channel_name": "FUBO SPORTS HD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
-          "kid": "65f9ed4580a4af3c117a339c44cdfe3b",
-          "key": "3e7d40c4b2ca331fe48bd65acae439d7",
-          "stream_id": "S_0085EC88B3"
-        },
-        {
-          "channel_name": "MYCO - AQ",
-          "stream_url": "https://ml-pull-rtmp-pk1.myco.io/EPLBONGO7/hls/index.m3u8",
-          "stream_id": "S_9E5C43BDA9"
-        },
-        {
-          "channel_name": "NBC SPORTS HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63433/load-playlist-multi?",
-          "stream_id": "S_402642E123"
-        },
-        {
-          "channel_name": "HD STREAM",
-          "stream_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558720_gqzm.m3u8?auth_key=1798316289-0-0-8d54bfb872b2e21cbf3aae89ce6ad16b&token=118a8572edabb1b3&device=4&platform=rrty",
-          "stream_id": "S_0842EFFCEE"
-        },
-        {
-          "channel_name": "BeIN Arabic",
-          "stream_url": "https://20iptv.s3.us-east-1.amazonaws.com/bein1/720p/manifest.m3u8",
-          "stream_id": "S_E48C01AC57"
-        },
-        {
-          "channel_name": "BeIN Arabic HD",
-          "stream_url": "https://cdn.ylpkooralive.online/live1/master.m3u8",
-          "stream_id": "S_64E3267030"
-        },
-        {
-          "channel_name": "BeIN Arabic SD",
-          "stream_url": "https://ez.romera.site/wwwer1/index.m3u8",
-          "stream_id": "S_D714D1B5FD"
+          "channel_name": "TSN SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
+          "kid": "85b277daf5aae05833fe43a68f587968",
+          "key": "d52d7e9bc0bcd98787efd547ac91eca0",
+          "stream_id": "S_EC4CB69476"
         },
         {
           "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.50/hls/HJJJA.m3u8",
-          "stream_id": "S_1B8B943474"
+          "stream_url": "http://193.47.62.41/hls/C666A.m3u8",
+          "stream_id": "S_7E6D7DA1C9"
         },
         {
-          "channel_name": "SM IPTV Live - HQ",
-          "stream_url": "",
-          "stream_id": "S_0506ED8247"
+          "channel_name": "SERVER 1 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63434/load-playlist-multi?&.m3u8",
+          "stream_id": "S_933D1ADD78"
         }
       ],
-      "match_id": "M_1B8C1E38BA"
+      "match_id": "M_01BD25FB3C"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Basketball",
+      "event_name": "Atlanta Hawks vs Charlotte Hornets",
+      "eventInfo": {
+        "teamA": "Atlanta Hawks",
+        "teamB": "Charlotte Hornets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3423/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3430/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-27 02:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SKY SPORTS MIX",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
+          "kid": "fa23a7c0d9c82f0c7b113506e202af8c",
+          "key": "a883237ef30932b731f71aa59a0805c0",
+          "stream_id": "S_DD1AD0C537"
+        },
+        {
+          "channel_name": "NOVA SPORTS",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+          "kid": "11223344556677889900112233445566",
+          "key": "4b80724d0ef86bcb2c21f7999d67739d",
+          "stream_id": "S_C5F57FB30E"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63435\\/load-playlist",
+          "stream_id": "S_0157F60446"
+        },
+        {
+          "channel_name": "FHD STREAM",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/512caa87-1adb-4ddd-a68d-b0f9326e900e/master.m3u8",
+          "stream_id": "S_24BCDC05C1"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/CZZZAAQQA.m3u8",
+          "stream_id": "S_3D8E623AAF"
+        }
+      ],
+      "match_id": "M_D1F7EC2EC6"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "American football",
+      "event_name": "Indianapolis Colts vs Cincinnati Bengals",
+      "eventInfo": {
+        "teamA": "Indianapolis Colts",
+        "teamB": "Cincinnati Bengals",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4421/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4416/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "2026-12-27 03:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "kid": "385ceb9714b75e0cef61254f80b31002",
+          "key": "18dce92a2891fee68d21ede5173230f8",
+          "stream_id": "S_5E039815DD"
+        },
+        {
+          "channel_name": "ESPN DEPORTES - AQ",
+          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "kid": "65cb9621899ef1b3815e01f9d441aa9f",
+          "key": "a4fa4d7cb0525057990cd5a34802b0e7",
+          "stream_id": "S_E35BDC94DC"
+        },
+        {
+          "channel_name": "SporTV BR FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
+          "kid": "51c0ef23b17297e5c01cd7f36dd0a6ce",
+          "key": "8823f713ba6fdb9bbe0a2ad82d309a4b",
+          "stream_id": "S_84525919CF"
+        },
+        {
+          "channel_name": "SERVER 1 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63432/load-playlist-multi?&.m3u8",
+          "stream_id": "S_2D4E02B9A9"
+        },
+        {
+          "channel_name": "SERVER 2 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63430/load-playlist-multi?&.m3u8",
+          "stream_id": "S_4CA50EAAB9"
+        },
+        {
+          "channel_name": "SERVER 3 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63431/load-playlist-multi?&.m3u8",
+          "stream_id": "S_6B9A261082"
+        }
+      ],
+      "match_id": "M_ACE5651B9A"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Basketball",
+      "event_name": "Utah Jazz vs Indiana Pacers",
+      "eventInfo": {
+        "teamA": "Utah Jazz",
+        "teamB": "Indiana Pacers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3434/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3419/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-27 04:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SPORTCAAT",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel27.flv",
+          "stream_id": "S_0B4AB21F51"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "http://193.47.62.41/hls/CZZZAAQQAA.m3u8",
+          "stream_id": "S_B9CD488D28"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_28192A9E5F"
+        }
+      ],
+      "match_id": "M_0D5F2566AB"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Basketball",
+      "event_name": "Brooklyn Nets vs New Orleans Pelicans",
+      "eventInfo": {
+        "teamA": "Brooklyn Nets",
+        "teamB": "New Orleans Pelicans",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3436/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/5539/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-27 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "http://193.47.62.44/hls/VRVRVR.m3u8",
+          "stream_id": "S_5DAF425FDF"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_1F619B1CBB"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=d005f08ea5e753f7ef2d00e433156ed1&wsABSTime=1798360341",
+          "stream_id": "S_6BAF035B22"
+        }
+      ],
+      "match_id": "M_A4021FC7C8"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Hockey",
+      "event_name": "Florida Panthers vs Tampa Bay Lightning",
+      "eventInfo": {
+        "teamA": "Florida Panthers",
+        "teamB": "Tampa Bay Lightning",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3687/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3694/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "2026-12-27 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PREMIER SPORTS AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "kid": "1444f4235529f183f0a5a486befe9cdb",
+          "key": "e5e3fec67a1bb3472a2089c8a0a2557f",
+          "stream_id": "S_428CC1D972"
+        },
+        {
+          "channel_name": "SKY TOP EVENT DE AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "kid": "368bd4ebe301406897324bc777650411",
+          "key": "69d27c2c2b7de927d67aacc973259901",
+          "stream_id": "S_4A6F154EF6"
+        },
+        {
+          "channel_name": "NOVA SPORT CZ AQ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+          "kid": "11223344556677889900112233445566",
+          "key": "4b80724d0ef86bcb2c21f7999d67739d",
+          "stream_id": "S_1286EB0556"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/33fba811-faa7-47ce-b909-d2c1b3568d38/master.m3u8",
+          "stream_id": "S_B812B7DD37"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_0093568935"
+        }
+      ],
+      "match_id": "M_8D073DE7FA"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Basketball",
+      "event_name": "Orlando Magic vs Toronto Raptors",
+      "eventInfo": {
+        "teamA": "Orlando Magic",
+        "teamB": "Toronto Raptors",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3437/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3433/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-27 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "http://193.47.62.59/hls/VRVRVRAA.m3u8",
+          "stream_id": "S_47BB782A0A"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_2EBF6EBFA8"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel31.flv",
+          "stream_id": "S_5E2F7774AE"
+        }
+      ],
+      "match_id": "M_6884B3B1D8"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Hockey",
+      "event_name": "Carolina Hurricanes vs Pittsburgh Penguins",
+      "eventInfo": {
+        "teamA": "Carolina Hurricanes",
+        "teamB": "Pittsburgh Penguins",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3680/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3697/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "2026-12-27 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63449/load-playlist",
+          "stream_id": "S_BD22162F11"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/6a083743-98e3-4025-b003-07ee78004999/master.m3u8",
+          "stream_id": "S_7DFC720E1A"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_177D2D52FF"
+        }
+      ],
+      "match_id": "M_E9E6D9F03C"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Hockey",
+      "event_name": "Nashville Predators vs Detroit Red Wings",
+      "eventInfo": {
+        "teamA": "Nashville Predators",
+        "teamB": "Detroit Red Wings",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3705/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3685/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "2026-12-27 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63451/load-playlist",
+          "stream_id": "S_807B4C74AC"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/f555626f-5aae-426c-933c-0577bb8dabb7/master.m3u8",
+          "stream_id": "S_DE612D7129"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_D870A55C77"
+        }
+      ],
+      "match_id": "M_AC8B3ECBA9"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Hockey",
+      "event_name": "Minnesota Wild vs Winnipeg Jets",
+      "eventInfo": {
+        "teamA": "Minnesota Wild",
+        "teamB": "Winnipeg Jets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3689/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3676/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "2026-12-27 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SPORTSNET AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/0ywm5zjcen/0ywm5zjcen/cenc.mpd",
+          "kid": "8c26b8371485fea59e5dc664af6cec09",
+          "key": "981917f15d021b849b0b37e0b601c55e",
+          "stream_id": "S_D0CE3E9B4C"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63446/load-playlist",
+          "stream_id": "S_BEEFC49233"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/042cbce1-db63-43f8-891d-d98f97e9566b/master.m3u8",
+          "stream_id": "S_F210E42750"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_476693C261"
+        }
+      ],
+      "match_id": "M_6F171BD433"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Hockey",
+      "event_name": "Montréal Canadiens vs Toronto Maple Leafs",
+      "eventInfo": {
+        "teamA": "Montréal Canadiens",
+        "teamB": "Toronto Maple Leafs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3690/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3693/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "2026-12-27 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PREMIER SPORTS AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+          "kid": "1a5df53609ebc9857898c490f4724918",
+          "key": "77f62980d582ec541280796acf8b2d19",
+          "stream_id": "S_97DFB64747"
+        },
+        {
+          "channel_name": "NOVA SPORT CZ AQ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+          "kid": "11223344556677889900112233445566",
+          "key": "4b80724d0ef86bcb2c21f7999d67739d",
+          "stream_id": "S_2B8CFCF5C5"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63450/load-playlist",
+          "stream_id": "S_56CF0D6550"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/09a44c05-668e-4de4-9761-ef1427b036f3/master.m3u8",
+          "stream_id": "S_6F458FEFFF"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_B2764959E6"
+        }
+      ],
+      "match_id": "M_5723048AD0"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Hockey",
+      "event_name": "Buffalo Sabres vs New Jersey Devils",
+      "eventInfo": {
+        "teamA": "Buffalo Sabres",
+        "teamB": "New Jersey Devils",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3678/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3704/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "2026-12-27 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63447/load-playlist",
+          "stream_id": "S_7DD91DCDD8"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b100aeed-9f43-4615-a07d-c03f9a8078d7/master.m3u8",
+          "stream_id": "S_158442FA4C"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_10834C4407"
+        }
+      ],
+      "match_id": "M_353AB2D50C"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Hockey",
+      "event_name": "Boston Bruins vs New York Islanders",
+      "eventInfo": {
+        "teamA": "Boston Bruins",
+        "teamB": "New York Islanders",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3677/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3703/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "2026-12-27 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/739f1918-3cc6-4c85-beec-f7deff59f71e/master.m3u8",
+          "stream_id": "S_2840155135"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_3242EF83C5"
+        }
+      ],
+      "match_id": "M_72163FD861"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Cricket",
+      "event_name": "Australia vs New Zealand",
+      "eventInfo": {
+        "teamA": "Australia",
+        "teamB": "New Zealand",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
+        "eventName": "Trans-Tasman Trophy",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
+        "startTime": "2026-12-27 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dzshihzprz/out/v1/c399b301da674d598194732b8d381442/cenc.mpd",
+          "kid": "ec3b4c1c5d271f5b34b6aa1eb5b9b806",
+          "key": "97c8025f004c6d79d6c7c8599be34e0f",
+          "stream_id": "S_30C2235A0C"
+        },
+        {
+          "channel_name": "FANCODE AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
+          "key": "f2886951de89b084ef21e4281ec20ab6",
+          "stream_id": "S_F259B7FA78"
+        },
+        {
+          "channel_name": "TNT SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "kid": "69a5aa835a061ce64a630d1046727e40",
+          "key": "d02feac8a999bd06bf4059bf33411749",
+          "stream_id": "S_DD6667A589"
+        },
+        {
+          "channel_name": "AUSTRALIA TV AQ",
+          "stream_url": "https://host-64-235-250-99.contentfabric.io/qlibs/ilibBFVVnZD2HsyW1Rmi5atMjddq2NQ/q/hq__ZX46WUcC7xB3NZThwaBgzcpb6YNQDuuM7jKDpUJghwveyYAAsrbHBbZPWh8vjWtijxkHGEDupA8/rep/playout/default/hls-aes128/playlist.m3u8?authorization=acssjci6Lm16P8uSEuTzRTBgSUekxrsLZXRL3VT7HiW4itjgmaQaxqRrbyJzFzGzyAAKUKBhTJAXuFNQQSicZVyCRAJ3YeRTH7y7g2DVqbZsRDG76G8PTqXKwT5iX9orz5vp1xQynURJaTCyA6wXC4PMQKWmNiKK1ToTzwFuxbPZmoipDraUMwjr78xrLkYt1YBLMMsCiLn37Yjr2eX7or213ppEFCVbzZHWqzfEXWZnj4kWKomut6MgaZTPDy1AMuEvDEBVtzkgGsEqwkfQ2j9Mvg9ZtjSRkSG67kC5ChwKzJYbHshqGbffHsmVkZzpRbBTzjbynCqEeHyBfNW733z7TevGeAKZdpDuPguGkTnqEdvSYxDbKXJrpKfCoknttrPbxC7eqJ1PQyidseZTNdfa6g3S1ABUMeZRvfD6otrR8nhgJquPTkfJk1KeWPuFSL2LKd2CJyZ4aiyyKesL8Wrkvz5yoKZ3RGbsSfEZQY5nBkSgJkpwDErDxV9MA75nTy3NueHSYtgRpjb8v8viyWkq1YgyipDBp3iM3RVw9VTUHTdyBX2R4JbwDRog6ibVskfyCWG8V3fvWrgDm9KC&sid=272BEE726481",
+          "stream_id": "S_11EAE1E635"
+        },
+        {
+          "channel_name": "TAPMAD - AQ [50 FPS]",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+          "stream_id": "S_7AF6601516"
+        },
+        {
+          "channel_name": "WILLOW SPORTS AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+          "kid": "290e09c837da78d5cd961978d390515c",
+          "key": "b748836c71e6a4ca68ef5b5652db6247",
+          "stream_id": "S_A736B1940D"
+        },
+        {
+          "channel_name": "TEN SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "stream_id": "S_F75E3028D1"
+        },
+        {
+          "channel_name": "PTV SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "stream_id": "S_022C949B96"
+        },
+        {
+          "channel_name": "FANCODE AQ (IND)",
+          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d072153_2ta-di_h264/index.m3u8",
+          "stream_id": "S_58463F828E"
+        }
+      ],
+      "match_id": "M_26B9BAE0E4"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "American football",
+      "event_name": "Minnesota Vikings vs Washington Commanders",
+      "eventInfo": {
+        "teamA": "Minnesota Vikings",
+        "teamB": "Washington Commanders",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4423/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4432/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "2026-12-27 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "kid": "14eeabf30c14b7fbf3008c03099ce011",
+          "key": "17d2ac8dbc5429bd70af3433aa12158d",
+          "stream_id": "S_F198DD6AB5"
+        },
+        {
+          "channel_name": "TSN SPORTS 5 AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "kid": "385ceb9714b75e0cef61254f80b31002",
+          "key": "18dce92a2891fee68d21ede5173230f8",
+          "stream_id": "S_625BA07CB3"
+        },
+        {
+          "channel_name": "ESPN DEPORTES - AQ",
+          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "kid": "65cb9621899ef1b3815e01f9d441aa9f",
+          "key": "a4fa4d7cb0525057990cd5a34802b0e7",
+          "stream_id": "S_980B4B3399"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63455/load-playlist",
+          "stream_id": "S_DD65DE9EB9"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-e707cd5c31449d3c14e8.m3u8?cdn=1",
+          "stream_id": "S_4CDED16932"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_71B669C3AA"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/89e71c87-3871-4e2e-aa0e-19599c779bb8/master.m3u8",
+          "stream_id": "S_B6934DD042"
+        }
+      ],
+      "match_id": "M_C7715C632D"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Basketball",
+      "event_name": "Chicago Bulls vs Detroit Pistons",
+      "eventInfo": {
+        "teamA": "Chicago Bulls",
+        "teamB": "Detroit Pistons",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3409/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3424/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-27 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBA BULLS AQ",
+          "stream_url": "https://digitalstream.nba.com/s/q/iq__3h7AL9qGKeYZCJh7XiHsUCnRyh89/rep/playout/default/hls-clear/playlist.m3u8",
+          "stream_id": "S_EFB98FC14B"
+        },
+        {
+          "channel_name": "NBA PISTONS AQ",
+          "stream_url": "https://digitalstream.nba.com/s/q/iq__3Xs6tg8VjVFo3H3xzQA8pgrRsC3c/rep/playout/default/hls-clear/playlist.m3u8",
+          "stream_id": "S_B0A5F7E566"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-f8997998f327ab053dbd.m3u8?cdn=1",
+          "stream_id": "S_89DD8F092E"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_B493F929C7"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
+          "stream_id": "S_A779251828"
+        }
+      ],
+      "match_id": "M_F47CB546FD"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Basketball",
+      "event_name": "Dallas Mavericks vs Phoenix Suns",
+      "eventInfo": {
+        "teamA": "Dallas Mavericks",
+        "teamB": "Phoenix Suns",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3411/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3416/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2026-12-27 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBA SUNS AQ",
+          "stream_url": "https://digitalstream.nba.com/s/q/iq__iJgknxVZrxzM54ti24SftDujU3c/rep/playout/default/hls-clear/playlist.m3u8",
+          "stream_id": "S_F4CC823DE6"
+        },
+        {
+          "channel_name": "NBA MAVERICK AQ",
+          "stream_url": "https://digitalstream.nba.com/s/q/iq__3Rmzp98U5uMkmyp7PBXm75SQ5pcn/rep/playout/default/hls-clear/playlist.m3u8",
+          "stream_id": "S_F8578ADEAA"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63459/load-playlist",
+          "stream_id": "S_D3B392F186"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel27.flv",
+          "stream_id": "S_FD74EF51AC"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-fe6e876d0b7841909773.m3u8?cdn=1",
+          "stream_id": "S_88518FBEA1"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_5B786A2ADD"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.44/hls/VRVRVRA.m3u8",
+          "stream_id": "S_EA8CCAB298"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/453c0529-b2a5-434c-b4b0-e3d4007330c9/master.m3u8",
+          "stream_id": "S_4AC20E6D0E"
+        }
+      ],
+      "match_id": "M_3FE56216A7"
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Hockey",
+      "event_name": "Washington Capitals vs Columbus Blue Jackets",
+      "eventInfo": {
+        "teamA": "Washington Capitals",
+        "teamB": "Columbus Blue Jackets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3691/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3683/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "2026-12-27 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63457/load-playlist",
+          "stream_id": "S_2FB1DE1FDE"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9932c02d-2a45-4d4c-8a96-c0df550c996d/master.m3u8",
+          "stream_id": "S_8FAF574376"
+        },
+        {
+          "channel_name": "SM IPTV Live [FHD]",
+          "stream_url": "",
+          "stream_id": "S_BAB27D729E"
+        }
+      ],
+      "match_id": "M_3BB84E626E"
     }
   ]
 }
