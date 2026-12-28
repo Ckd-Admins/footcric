@@ -886,5 +886,13 @@
         "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
         "k1": "09453ce820d65fbc675de3185f9e454c",
         "k2": "98cff9600995fa381c76fdacf3c7edae"
+    },
+    {
+        "id": "eurosportsd",
+        "name": "Eurosport SD",
+        "Bearer": null,
+        "url": "https://wbd.skandha.tv/EuroSport/EuroSport.isml/.mpd",
+        "k1": "12ed56d780abcfebcd23aa27e4ac5014",
+        "k2": "6784567890abcfebcd23aa27e4ac2813"
     }
 ]
