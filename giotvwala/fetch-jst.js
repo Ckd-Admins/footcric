@@ -1,18 +1,18 @@
 const fs = require("fs");
 const path = require("path");
+const zlib = require("zlib");
 
 const TARGET_URL = "https://gikotv.amitbala1993.workers.dev/jstr4web.json";
 const OUTPUT_PATH = path.join(__dirname, "jst.json");
-const KEY = "harshtv2026"; 
+const KEY = "hartv";
 
-function xorEncode(text, key) {
-  const textBytes = Buffer.from(text, "utf8");
+function xorEncode(buf, key) {
   const keyBytes = Buffer.from(key, "utf8");
-  const out = Buffer.alloc(textBytes.length);
-  for (let i = 0; i < textBytes.length; i++) {
-    out[i] = textBytes[i] ^ keyBytes[i % keyBytes.length];
+  const out = Buffer.alloc(buf.length);
+  for (let i = 0; i < buf.length; i++) {
+    out[i] = buf[i] ^ keyBytes[i % keyBytes.length];
   }
-  return out.toString("base64");
+  return out;
 }
 
 async function main() {
@@ -32,10 +32,7 @@ async function main() {
   console.log("Fetching:", TARGET_URL);
 
   const res = await fetch(TARGET_URL, { headers });
-
-  if (!res.ok) {
-    throw new Error(`HTTP ${res.status} ${res.statusText}`);
-  }
+  if (!res.ok) throw new Error(`HTTP ${res.status} ${res.statusText}`);
 
   const text = await res.text();
 
@@ -46,8 +43,16 @@ async function main() {
     throw new Error("Response valid JSON nahi hai: " + e.message);
   }
 
-  const encoded = xorEncode(text, KEY);
+  // 1. Gzip compress
+  const gz = zlib.gzipSync(Buffer.from(text, "utf8"));
 
+  // 2. XOR with key
+  const xored = xorEncode(gz, KEY);
+
+  // 3. Base64 encode
+  const encoded = xored.toString("base64");
+
+  // Compare with old file — agar same hai to touch na karein
   let oldText = "";
   if (fs.existsSync(OUTPUT_PATH)) {
     oldText = fs.readFileSync(OUTPUT_PATH, "utf8");
@@ -60,7 +65,9 @@ async function main() {
 
   fs.writeFileSync(OUTPUT_PATH, encoded, "utf8");
   console.log("Saved to:", OUTPUT_PATH);
+  console.log("Original JSON size:", text.length, "bytes");
   console.log("Encoded size:", encoded.length, "bytes");
+  console.log("Compression ratio:", ((encoded.length / text.length) * 100).toFixed(1) + "%");
 }
 
 main().catch((err) => {
