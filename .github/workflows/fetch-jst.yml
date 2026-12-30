@@ -5,6 +5,9 @@ on:
     - cron: '0 */6 * * *'   # har 6 ghante (UTC)
   workflow_dispatch:         # manual trigger ke liye
 
+permissions:
+  contents: write
+  
 jobs:
   fetch:
     runs-on: ubuntu-latest
