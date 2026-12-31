@@ -894,5 +894,13 @@
         "url": "https://wbd.skandha.tv/EuroSport/EuroSport.isml/.mpd",
         "k1": "12ed56d780abcfebcd23aa27e4ac5014",
         "k2": "6784567890abcfebcd23aa27e4ac2813"
+    },
+    {
+        "id": "fox_bbl",
+        "name": "Fox Cricket ",
+        "Bearer": null,
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd",
+        "k1": "3fde22d2acee6652aa6db76827cb9754",
+        "k2": "820fe0ab0e825c9478fc783caee46f3e"
     }
 ]
