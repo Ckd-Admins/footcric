@@ -2,31 +2,64 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "03:23:38 AM 01-01-2027",
+  "last_update_time": "08:03:42 AM 01-01-2027",
   "total_matches": 69,
   "live_match": 6,
   "matches": [
     {
       "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Cavaliers vs Clipper",
+      "Category": "American football",
+      "event_name": "Bengals vs Raven",
       "eventInfo": {
-        "teamA": "Cavaliers",
-        "teamB": "Clippers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3432/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3425/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2027-01-01 02:00:00 AM"
+        "teamA": "Bengals",
+        "teamB": "Ravens",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4416/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4413/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "2027-01-01 07:15:00 AM"
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link",
-          "stream_id": "S_76ABF05F84"
+          "channel_name": "TSN 1 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "kid": "14eeabf30c14b7fbf3008c03099ce011",
+          "key": "17d2ac8dbc5429bd70af3433aa12158d",
+          "stream_id": "S_2737CE55B9"
+        },
+        {
+          "channel_name": "TSN 4 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "kid": "abc5b2883121012850ebda05b528c5ec",
+          "key": "e5250924f4b738905f7163a0134587a7",
+          "stream_id": "S_BA5FDE37B2"
+        },
+        {
+          "channel_name": "TSN 5 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "kid": "385ceb9714b75e0cef61254f80b31002",
+          "key": "18dce92a2891fee68d21ede5173230f8",
+          "stream_id": "S_8079DBC220"
+        },
+        {
+          "channel_name": "SKY TOP EVENT DE",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "kid": "368bd4ebe301406897324bc777650411",
+          "key": "69d27c2c2b7de927d67aacc973259901",
+          "stream_id": "S_B15A937697"
+        },
+        {
+          "channel_name": "5Sport LIVE",
+          "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8",
+          "stream_id": "S_4B052DC5A3"
+        },
+        {
+          "channel_name": "NFL FHD",
+          "stream_url": "http://193.47.62.55/hls/NNNN.m3u8",
+          "stream_id": "S_F3AE1D68D8"
         }
       ],
-      "match_id": "M_8D751ECB93"
+      "match_id": "M_2999CA5B89"
     },
     {
       "status": "LIVE",
@@ -66,93 +99,128 @@
     },
     {
       "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Hawks vs Buck",
-      "eventInfo": {
-        "teamA": "Hawks",
-        "teamB": "Bucks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3423/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3410/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2027-01-01 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link",
-          "stream_id": "S_B9606532FD"
-        }
-      ],
-      "match_id": "M_BCE5425E98"
-    },
-    {
-      "status": "LIVE",
       "Category": "American football",
-      "event_name": "Ole Miss vs USC",
+      "event_name": "Missouri vs Baylor",
       "eventInfo": {
-        "teamA": "Ole Miss",
-        "teamB": "USC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4385/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4290/image",
+        "teamA": "Missouri",
+        "teamB": "Baylor",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4314/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4359/image",
         "eventName": "NCAA Division FBS",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "2027-01-01 02:45:00 AM"
+        "startTime": "2027-01-01 06:30:00 AM"
       },
       "streams": [
         {
-          "channel_name": "ESPN DEPORTES FHD",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "kid": "65cb9621899ef1b3815e01f9d441aa9f",
-          "key": "a4fa4d7cb0525057990cd5a34802b0e7",
-          "stream_id": "S_36F6E18FC0"
+          "channel_name": "CFB HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63802/load-playlist",
+          "stream_id": "S_5262745DC8"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/J888.m3u8",
+          "stream_id": "S_F36AAF174B"
         }
       ],
-      "match_id": "M_DB35235599"
+      "match_id": "M_76C844928D"
     },
     {
       "status": "LIVE",
       "Category": "Basketball",
-      "event_name": "Pacers vs Magic",
+      "event_name": "Pelicans vs Laker",
       "eventInfo": {
-        "teamA": "Pacers",
-        "teamB": "Magic",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3419/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3437/image",
+        "teamA": "Pelicans",
+        "teamB": "Lakers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3427/image",
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2027-01-01 02:00:00 AM"
+        "startTime": "2027-01-01 07:00:00 AM"
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link",
-          "stream_id": "S_584BA68E0A"
+          "channel_name": "NBA FHD",
+          "stream_url": "https://live-ng.kinescopecdn.net/fd34effa-a798-4943-861e-631b6c241e3d/master.m3u8",
+          "stream_id": "S_54DE60392A"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.59/hls/OPPPAAA.m3u8",
+          "stream_id": "S_1C3F952598"
         }
       ],
-      "match_id": "M_1B9DB8F879"
+      "match_id": "M_4C65B18807"
     },
     {
       "status": "LIVE",
       "Category": "Basketball",
-      "event_name": "Timberwolves vs Nugget",
+      "event_name": "Suns vs Knick",
       "eventInfo": {
-        "teamA": "Timberwolves",
-        "teamB": "Nuggets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3426/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3417/image",
+        "teamA": "Suns",
+        "teamB": "Knicks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3416/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3421/image",
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2027-01-01 03:00:00 AM"
+        "startTime": "2027-01-01 08:00:00 AM"
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link",
-          "stream_id": "S_615A9620A8"
+          "channel_name": "NBA TV FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd",
+          "kid": "84077d18bcf234a42de3745be106a87f",
+          "key": "aee3069c062ec8ee6bfdd32985f287ef",
+          "stream_id": "S_36B0297EDA"
+        },
+        {
+          "channel_name": "NBA FHD",
+          "stream_url": "https://live-ng.kinescopecdn.net/418ed5ea-bca2-4a53-9865-82371d2007dc/master.m3u8",
+          "stream_id": "S_A9F905FF1B"
+        },
+        {
+          "channel_name": "NBA FHD (2)",
+          "stream_url": "https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8",
+          "stream_id": "S_BB66BAA54C"
+        },
+        {
+          "channel_name": "5Sport FHD",
+          "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8",
+          "stream_id": "S_18661CC82C"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/OPPPA.m3u8",
+          "stream_id": "S_F4BA7288DF"
         }
       ],
-      "match_id": "M_419E66C828"
+      "match_id": "M_4FAA15975C"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Thunder vs Heat",
+      "eventInfo": {
+        "teamA": "Thunder",
+        "teamB": "Heat",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3418/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3435/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2027-01-01 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBA FHD",
+          "stream_url": "https://live-ng.kinescopecdn.net/8696a979-b055-4817-8076-f99e87032fb6/master.m3u8",
+          "stream_id": "S_834CD324FD"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.44/hls/OPPPAA.m3u8",
+          "stream_id": "S_5548DB37EE"
+        }
+      ],
+      "match_id": "M_5C8536F04C"
     },
     {
       "status": "UPCOMING",
@@ -371,9 +439,11 @@
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link",
-          "stream_id": "S_127B3188EB"
+          "channel_name": "TNT SPORTS 1",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "kid": "69a5aa835a061ce64a630d1046727e40",
+          "key": "d02feac8a999bd06bf4059bf33411749",
+          "stream_id": "S_ADE63BD8DA"
         }
       ],
       "match_id": "M_890A89A48D"
@@ -1020,56 +1090,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Bengals vs Raven",
-      "eventInfo": {
-        "teamA": "Bengals",
-        "teamB": "Ravens",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4416/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4413/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "2027-01-01 07:15:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN 1 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "kid": "14eeabf30c14b7fbf3008c03099ce011",
-          "key": "17d2ac8dbc5429bd70af3433aa12158d",
-          "stream_id": "S_2737CE55B9"
-        },
-        {
-          "channel_name": "TSN 4 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "kid": "abc5b2883121012850ebda05b528c5ec",
-          "key": "e5250924f4b738905f7163a0134587a7",
-          "stream_id": "S_BA5FDE37B2"
-        },
-        {
-          "channel_name": "TSN 5 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "kid": "385ceb9714b75e0cef61254f80b31002",
-          "key": "18dce92a2891fee68d21ede5173230f8",
-          "stream_id": "S_8079DBC220"
-        },
-        {
-          "channel_name": "SKY TOP EVENT DE",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "kid": "368bd4ebe301406897324bc777650411",
-          "key": "69d27c2c2b7de927d67aacc973259901",
-          "stream_id": "S_B15A937697"
-        },
-        {
-          "channel_name": "5Sport LIVE",
-          "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8",
-          "stream_id": "S_4B052DC5A3"
-        }
-      ],
-      "match_id": "M_2999CA5B89"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Motorsport",
       "event_name": "Formula 1 vs Formula 1",
       "eventInfo": {
@@ -1144,50 +1164,6 @@
         }
       ],
       "match_id": "M_FB873B59DB"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Kings vs Net",
-      "eventInfo": {
-        "teamA": "Kings",
-        "teamB": "Nets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3436/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2027-01-01 05:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link",
-          "stream_id": "S_B8A69354EE"
-        }
-      ],
-      "match_id": "M_9C306E55DF"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Missouri vs Baylor",
-      "eventInfo": {
-        "teamA": "Missouri",
-        "teamB": "Baylor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4314/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4359/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "2027-01-01 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link",
-          "stream_id": "S_D4D575CEE9"
-        }
-      ],
-      "match_id": "M_76C844928D"
     },
     {
       "status": "UPCOMING",
@@ -1279,28 +1255,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Pelicans vs Laker",
-      "eventInfo": {
-        "teamA": "Pelicans",
-        "teamB": "Lakers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3427/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2027-01-01 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link",
-          "stream_id": "S_361ED1A4B3"
-        }
-      ],
-      "match_id": "M_4C65B18807"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Boxing",
       "event_name": "SmackDown vs SmackDown",
       "eventInfo": {
@@ -1332,62 +1286,6 @@
         }
       ],
       "match_id": "M_E1F87E7DF3"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Suns vs Knick",
-      "eventInfo": {
-        "teamA": "Suns",
-        "teamB": "Knicks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3416/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3421/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2027-01-01 08:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NBA TV FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd",
-          "kid": "84077d18bcf234a42de3745be106a87f",
-          "key": "aee3069c062ec8ee6bfdd32985f287ef",
-          "stream_id": "S_36B0297EDA"
-        },
-        {
-          "channel_name": "NBA FHD (2)",
-          "stream_url": "https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8",
-          "stream_id": "S_BB66BAA54C"
-        },
-        {
-          "channel_name": "5Sport FHD",
-          "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8",
-          "stream_id": "S_18661CC82C"
-        }
-      ],
-      "match_id": "M_4FAA15975C"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Thunder vs Heat",
-      "eventInfo": {
-        "teamA": "Thunder",
-        "teamB": "Heat",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3418/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3435/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "2027-01-01 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link",
-          "stream_id": "S_EFD186290A"
-        }
-      ],
-      "match_id": "M_5C8536F04C"
     },
     {
       "status": "UPCOMING",
@@ -1910,6 +1808,33 @@
     },
     {
       "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Cavaliers vs Clipper",
+      "eventInfo": {
+        "teamA": "Cavaliers",
+        "teamB": "Clippers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3432/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3425/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2027-01-01 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live-ng.kinescopecdn.net/6ef6da13-38b4-493a-9dd3-cd220ee79819/master.m3u8",
+          "stream_id": "S_18B6DC99AC"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.59/hls/SBBBA.m3u8",
+          "stream_id": "S_A8B4FAF717"
+        }
+      ],
+      "match_id": "M_8D751ECB93"
+    },
+    {
+      "status": "ENDED",
       "Category": "Other",
       "event_name": "DARTS PDC vs DARTS PDC",
       "eventInfo": {
@@ -1957,6 +1882,43 @@
     {
       "status": "ENDED",
       "Category": "Basketball",
+      "event_name": "Hawks vs Buck",
+      "eventInfo": {
+        "teamA": "Hawks",
+        "teamB": "Bucks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3423/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3410/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2027-01-01 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63768/load-playlist.m3u8",
+          "stream_id": "S_F327DAF757"
+        },
+        {
+          "channel_name": "NBA LIVE",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63777/load-playlist.m3u8",
+          "stream_id": "S_E511EA7955"
+        },
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://live-ng.kinescopecdn.net/68f88f8e-53e6-4570-b34e-bb5cfe225619/master.m3u8",
+          "stream_id": "S_7A7007CFCF"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.50/hls/SBBB.m3u8",
+          "stream_id": "S_510CF77646"
+        }
+      ],
+      "match_id": "M_BCE5425E98"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
       "event_name": "Hornets vs Spur",
       "eventInfo": {
         "teamA": "Hornets",
@@ -1992,6 +1954,58 @@
         }
       ],
       "match_id": "M_87A5A7DA89"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Kings vs Net",
+      "eventInfo": {
+        "teamA": "Kings",
+        "teamB": "Nets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3436/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2027-01-01 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBA FHD",
+          "stream_url": "https://live-ng.kinescopecdn.net/493808aa-4dab-4672-b9c0-47a85b2a5539/master.m3u8",
+          "stream_id": "S_9964CB44B9"
+        },
+        {
+          "channel_name": "NBA HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63795/load-playlist.m3u8",
+          "stream_id": "S_7CD9F1ED90"
+        },
+        {
+          "channel_name": "SERVER 1",
+          "stream_url": "",
+          "stream_id": "S_73ECAD2B3E"
+        },
+        {
+          "channel_name": "SERVER 2",
+          "stream_url": "",
+          "stream_id": "S_9CC84576F3"
+        },
+        {
+          "channel_name": "SERVER 3",
+          "stream_url": "",
+          "stream_id": "S_A1F5D3AAD7"
+        },
+        {
+          "channel_name": "SERVER 4",
+          "stream_url": "",
+          "stream_id": "S_0C5D737755"
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.41/hls/OPPP.m3u8",
+          "stream_id": "S_210FFA71F8"
+        }
+      ],
+      "match_id": "M_9C306E55DF"
     },
     {
       "status": "ENDED",
@@ -2096,6 +2110,89 @@
         }
       ],
       "match_id": "M_9A121CE712"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "Ole Miss vs USC",
+      "eventInfo": {
+        "teamA": "Ole Miss",
+        "teamB": "USC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4385/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4290/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "2027-01-01 02:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "ESPN DEPORTES FHD",
+          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "kid": "65cb9621899ef1b3815e01f9d441aa9f",
+          "key": "a4fa4d7cb0525057990cd5a34802b0e7",
+          "stream_id": "S_36F6E18FC0"
+        }
+      ],
+      "match_id": "M_DB35235599"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Pacers vs Magic",
+      "eventInfo": {
+        "teamA": "Pacers",
+        "teamB": "Magic",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3419/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3437/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2027-01-01 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63774/load-playlist.m3u8",
+          "stream_id": "S_F9157B5082"
+        },
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://live-ng.kinescopecdn.net/5caa7394-a6fe-479f-9abf-0c99ba0838a5/master.m3u8",
+          "stream_id": "S_E092E65C16"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.44/hls/SBBBAA.m3u8",
+          "stream_id": "S_F256AA84D6"
+        }
+      ],
+      "match_id": "M_1B9DB8F879"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Timberwolves vs Nugget",
+      "eventInfo": {
+        "teamA": "Timberwolves",
+        "teamB": "Nuggets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3426/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3417/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "2027-01-01 03:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live-ng.kinescopecdn.net/37ffcf2c-193d-45c9-ae13-976b3784b51b/master.m3u8",
+          "stream_id": "S_2D2CC857CF"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.41/hls/SBBBAAA.m3u8",
+          "stream_id": "S_77F6BF51BD"
+        }
+      ],
+      "match_id": "M_419E66C828"
     },
     {
       "status": "ENDED",
